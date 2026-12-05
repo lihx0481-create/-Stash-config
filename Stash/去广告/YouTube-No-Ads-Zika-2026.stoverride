@@ -1,25 +1,48 @@
 name: 'YouTube 综合去广告 · Zika'
-desc: 'Zika 自维护的 YouTube 去广告规则，通过改写播放器响应删除广告字段实现；广告与正片共用 googlevideo 域名，不做域名级拦截。服务端缝合广告（SSAI）无字段可删，不在本覆写处理范围'
+desc: 'Zika 自维护的 YouTube 去广告覆写：自写脚本（托管于本仓库）改写 youtubei 接口的 JSON 响应，删除播放器广告字段与信息流、搜索、Shorts 中的广告渲染节点，并拦截广告统计回传与 initplayback 广告请求。参数全部显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮；captionLang、lyricLang 为 zh-Hans，字幕自动译简中。只处理 JSON 响应，非 JSON 响应原样放行；不做域名级拦截。服务端缝合广告（SSAI）无字段可删，不在本覆写处理范围'
 author: 'zika'
 category: '去广告'
 
 http:
   mitm:
+    - "*.googlevideo.com"
     - youtubei.googleapis.com
     - www.youtube.com
     - m.youtube.com
     - music.youtube.com
+    - s.youtube.com
 
   url-rewrite:
 
+    # googlevideo initplayback 广告请求（带 oad 参数）：返回空响应
+    - ^https?:\/\/[\w-]+\.googlevideo\.com\/initplayback.+&oad - reject-200
+
     # YouTube 广告统计回传路径
     - ^https:\/\/(?:www|m|music)\.youtube\.com\/api\/stats\/ads(?:\?.*)?$ - reject
+    - ^https:\/\/s\.youtube\.com\/api\/stats\/ads(?:\?.*)?$ - reject
 
     # YouTube 广告追踪路径
     - ^https:\/\/(?:www|m|music)\.youtube\.com\/pagead\/.*$ - reject
     - ^https:\/\/(?:www|m|music)\.youtube\.com\/ptracking(?:\?.*)?$ - reject
 
-  body-rewrite:
+    # 带广告上下文的 QoE 统计上报
+    - ^https:\/\/s\.youtube\.com\/api\/stats\/qoe\?adcontext.*$ - reject
 
-    # 播放器响应：删除广告位、广告载荷与广告槽字段（字段不存在时 jq 自动跳过，不影响正常播放响应）
-    - ^https:\/\/(?:youtubei\.googleapis\.com|www\.youtube\.com|m\.youtube\.com|music\.youtube\.com)\/youtubei\/v1\/player(?:\?.*)?$ response-jq del(.adPlacements, .playerAds, .adSlots, .adBreakHeartbeatParams)
+  script:
+
+    # youtubei 全接口响应处理：删广告字段与广告节点、字幕轨自动译简中（参数见 argument，全部显式写死）
+    - match: ^https:\/\/youtubei\.googleapis\.com\/youtubei\/v1\/(browse|next|player|search|reel\/reel_watch_sequence|guide|account\/get_setting|get_watch)(?:\?.*)?$
+      name: YouTube去广告
+      type: response
+      require-body: true
+      timeout: 20
+      argument: '{"blockUpload": false, "blockImmersive": false, "blockShorts": false, "captionLang": "zh-Hans", "lyricLang": "zh-Hans", "debug": false}'
+
+rules:
+  - AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,QUIC)),REJECT
+  - AND,((DOMAIN-SUFFIX,youtubei.googleapis.com),(PROTOCOL,QUIC)),REJECT
+
+script-providers:
+  YouTube去广告:
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/youtube-remove-ads.js
+    interval: 86400
