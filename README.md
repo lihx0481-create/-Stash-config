@@ -95,6 +95,7 @@ Zika 原创的 Stash 折叠面板 · 第三方服务可用性检测，适配 Sta
 
 - 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
 - 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
+- 🩺 **节点健康**：[IPPure](https://ippure.com)
 
 ---
 
