@@ -1,0 +1,13 @@
+# NAME: APNs
+# AUTHOR: zika
+# UPDATED: 2026-12-05
+# SOURCE: Apple official APNs domains & address range
+# NOTE: 仅作资产清单：配置侧保留 IP-CIDR 17.0.0.0/8 + DST-PORT 5223 复合规则，不以 RULE-SET 简单替代
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 1
+# IP-CIDR: 1
+# TOTAL: 3
+
+DOMAIN,courier.push.apple.com
+DOMAIN-SUFFIX,push.apple.com
+IP-CIDR,17.0.0.0/8
