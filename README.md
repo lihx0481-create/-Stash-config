@@ -50,9 +50,9 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 
 ## 📊 面板
 
-Zika 原创的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1.0。检测均走当前代理出口，结果反映出口视角；每个格子独立检测，单个失败不影响其他格子。
+Zika 原创的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1.0。检测均走当前代理出口、按正在使用的节点实时判断，结果反映出口视角；每个格子独立检测，单个失败不影响其他格子；点击格子可跳转对应服务，IP 健康格子点击跳转 IPPure 深查。
 
-格子：出口信息、DNS 检测、ChatGPT、Claude、Gemini、Netflix、YouTube、Disney+、TikTok
+格子：出口信息、DNS 检测、IP 健康、ChatGPT、Claude、Gemini、Netflix、YouTube、Disney+、TikTok、Instagram
 
 - 📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
 - 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
