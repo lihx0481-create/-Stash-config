@@ -48,8 +48,8 @@ tiles:
     interval: 86400
     title: "ChatGPT"
     content: "检测中..."
-    icon: "sparkles"
-    backgroundColor: "#FFFFFF24"
+    icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openai-light.png"
+    backgroundColor: "#76A89B"
     collapsed: true
 
 
@@ -61,8 +61,8 @@ tiles:
     interval: 86400
     title: "Claude"
     content: "检测中..."
-    icon: "sun.max.fill"
-    backgroundColor: "#FFFFFF24"
+    icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/claude-light.png"
+    backgroundColor: "#D97757"
     collapsed: true
 
 
@@ -74,8 +74,8 @@ tiles:
     interval: 86400
     title: "Gemini"
     content: "检测中..."
-    icon: "wand.and.stars"
-    backgroundColor: "#FFFFFF24"
+    icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/google-gemini-light.png"
+    backgroundColor: "#4796E3"
     collapsed: true
 
 
@@ -87,8 +87,8 @@ tiles:
     interval: 604800
     title: "Netflix"
     content: "检测中..."
-    icon: "play.tv.fill"
-    backgroundColor: "#FFFFFF24"
+    icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/netflix-light.png"
+    backgroundColor: "#E50914"
     collapsed: true
 
 
@@ -100,8 +100,8 @@ tiles:
     interval: 86400
     title: "YouTube"
     content: "检测中..."
-    icon: "play.rectangle.fill"
-    backgroundColor: "#FFFFFF24"
+    icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/youtube-light.png"
+    backgroundColor: "#FF0000"
     collapsed: true
 
 
@@ -113,8 +113,8 @@ tiles:
     interval: 604800
     title: "Disney+"
     content: "检测中..."
-    icon: "film.fill"
-    backgroundColor: "#FFFFFF24"
+    icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/disney-plus-light.png"
+    backgroundColor: "#0C1B33"
     collapsed: true
 
 
@@ -126,8 +126,8 @@ tiles:
     interval: 86400
     title: "TikTok"
     content: "检测中..."
-    icon: "music.note"
-    backgroundColor: "#FFFFFF24"
+    icon: "https://raw.githubusercontent.com/selfhst/icons/main/png/tiktok-light.png"
+    backgroundColor: "#000000"
     collapsed: true
 
 
@@ -157,9 +157,7 @@ script-providers:
           ) {
 
             $done({
-              content: "✕ 出口检测失败",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
+              content: "出口检测失败",
             });
 
             return;
@@ -178,16 +176,12 @@ script-providers:
                 (x.city || "Unknown") + "\n" +
                 "ISP · " +
                 (x.org || "Unknown"),
-              icon: "checkmark",
-              backgroundColor: "#30D1584D"
             });
 
           } catch (e) {
 
             $done({
-              content: "✕ 出口数据解析失败",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
+              content: "出口数据解析失败",
             });
 
           }
@@ -206,29 +200,21 @@ script-providers:
       var start = Date.now();
       var finished = false;
 
-      function finish(content, icon) {
+      function finish(content) {
         if (finished) {
           return;
         }
         finished = true;
         $done({
-          content: content,
-          icon: icon,
-          backgroundColor:
-            icon == "checkmark"
-              ? "#30D1584D"
-              : (icon == "exclamationmark.triangle"
-                ? "#FFD60A40"
-                : "#FF453A4D")
+          content: content
         });
       }
 
       setTimeout(function() {
         finish(
-          "✕ DNS 查询超时\n" +
+          "DNS 查询超时\n" +
           "DoH · Cloudflare\n" +
-          "点击手动查漏 →",
-          "xmark"
+          "点击手动查漏 →"
         );
       }, 6000);
 
@@ -257,10 +243,9 @@ script-providers:
           ) {
 
             finish(
-              "✕ DNS 查询失败\n" +
+              "DNS 查询失败\n" +
               "DoH · Cloudflare\n" +
-              "点击手动查漏 →",
-              "xmark"
+              "点击手动查漏 →"
             );
 
             return;
@@ -274,31 +259,28 @@ script-providers:
             if (!answers.length) {
 
               finish(
-                "⚠ DNS 无 Answer\n" +
+                "DNS 无 Answer\n" +
                 "查询 · example.com\n" +
                 "耗时 · " + ms + "ms\n" +
-                "点击手动查漏 →",
-                "exclamationmark.triangle"
+                "点击手动查漏 →"
               );
 
               return;
             }
 
             finish(
-              "✓ DNS 查询正常\n" +
+              "DNS 查询正常\n" +
               "DoH · Cloudflare\n" +
               "Answer · " + answers.length + "\n" +
               "耗时 · " + ms + "ms\n" +
-              "点击手动查漏 →",
-              "checkmark"
+              "点击手动查漏 →"
             );
 
           } catch (e) {
 
             finish(
-              "✕ DNS 数据解析失败\n" +
-              "点击手动查漏 →",
-              "xmark"
+              "DNS 数据解析失败\n" +
+              "点击手动查漏 →"
             );
 
           }
@@ -325,9 +307,7 @@ script-providers:
           if (error || !response) {
 
             $done({
-              content: "✕ 不可用",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
+              content: "不可用",
             });
 
             return;
@@ -337,10 +317,8 @@ script-providers:
 
             $done({
               content:
-                "✕ 地区受限\n" +
+                "地区受限\n" +
                 "状态 · 403",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -357,11 +335,8 @@ script-providers:
 
             $done({
               content:
-                "✓ 可用\n" +
-                "地区 · " + loc + "\n" +
+                "可用 · " + loc + "\n" +
                 "延迟 · " + ms + "ms",
-              icon: "checkmark",
-              backgroundColor: "#30D1584D"
             });
 
             return;
@@ -369,10 +344,8 @@ script-providers:
 
           $done({
             content:
-              "✕ 不可用\n" +
+              "不可用\n" +
               "状态 · " + response.status,
-            icon: "xmark",
-            backgroundColor: "#FF453A4D"
           });
         }
       );
@@ -397,9 +370,7 @@ script-providers:
           if (error || !response) {
 
             $done({
-              content: "✕ 不可用",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
+              content: "不可用",
             });
 
             return;
@@ -409,10 +380,8 @@ script-providers:
 
             $done({
               content:
-                "✕ 地区受限\n" +
+                "地区受限\n" +
                 "状态 · 403",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -429,11 +398,8 @@ script-providers:
 
             $done({
               content:
-                "✓ 可用\n" +
-                "地区 · " + loc + "\n" +
+                "可用 · " + loc + "\n" +
                 "延迟 · " + ms + "ms",
-              icon: "checkmark",
-              backgroundColor: "#30D1584D"
             });
 
             return;
@@ -441,70 +407,57 @@ script-providers:
 
           $done({
             content:
-              "✕ 不可用\n" +
+              "不可用\n" +
               "状态 · " + response.status,
-            icon: "xmark",
-            backgroundColor: "#FF453A4D"
           });
         }
       );
 
 
   # ----------------------------------------------------------
-  # Gemini：官网首页可达性 + 受限页面标记匹配
+  # Gemini：按 RegionRestrictionCheck 逻辑，官网标记 45631641 + 地区码判定
   # ----------------------------------------------------------
 
   tile-zika-gemini:
     interval: 86400
     payload: |
-
       var start = Date.now();
 
       $httpClient.get(
-        "https://gemini.google.com/",
+        {
+          url: "https://gemini.google.com",
+          headers: {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+          }
+        },
         function(error, response, data) {
 
           var ms = Date.now() - start;
 
-          if (
-            error ||
-            !response ||
-            response.status < 200 ||
-            response.status >= 400
-          ) {
+          if (error || !response || !data) {
 
             $done({
-              content: "✕ 不可用",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
+              content: "不可用"
             });
 
             return;
           }
 
-          if (
-            data &&
-            (data.indexOf("not available in your country") >= 0 ||
-              data.indexOf("isn't available in your country") >= 0)
-          ) {
+          if (data.indexOf("45631641,null,true") >= 0) {
+
+            var m = /,2,1,200,"([A-Z]{3})"/.exec(data);
 
             $done({
               content:
-                "✕ 地区受限\n" +
-                "官网返回受限页面",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
+                (m ? "可用 · " + m[1] : "可用") + "\n" +
+                "延迟 · " + ms + "ms"
             });
 
             return;
           }
 
           $done({
-            content:
-              "✓ 服务可达\n" +
-              "延迟 · " + ms + "ms",
-            icon: "checkmark",
-            backgroundColor: "#30D1584D"
+            content: "地区受限"
           });
         }
       );
@@ -529,9 +482,7 @@ script-providers:
           if (error || !response) {
 
             $done({
-              content: "✕ 不可用",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
+              content: "不可用",
             });
 
             return;
@@ -541,11 +492,9 @@ script-providers:
 
             $done({
               content:
-                "✓ 已解锁\n" +
+                "已解锁\n" +
                 "自制剧 · 可看\n" +
                 "延迟 · " + ms + "ms",
-              icon: "checkmark",
-              backgroundColor: "#30D1584D"
             });
 
             return;
@@ -555,10 +504,8 @@ script-providers:
 
             $done({
               content:
-                "✕ 地区受限\n" +
+                "地区受限\n" +
                 "状态 · 403",
-              icon: "xmark",
-              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -566,10 +513,8 @@ script-providers:
 
           $done({
             content:
-              "✕ 不可用\n" +
+              "不可用\n" +
               "状态 · " + response.status,
-            icon: "xmark",
-            backgroundColor: "#FF453A4D"
           });
         }
       );
@@ -599,19 +544,15 @@ script-providers:
           ) {
 
             $done({
-              icon: "checkmark",
-              backgroundColor: "#30D1584D",
               content:
-                "✓ 可用\n" +
+                "可用\n" +
                 "延迟 · " + ms + "ms"
             });
 
           } else {
 
             $done({
-              icon: "xmark",
-              backgroundColor: "#FF453A4D",
-              content: "✕ 不可用"
+              content: "不可用"
             });
 
           }
@@ -620,88 +561,230 @@ script-providers:
 
 
   # ----------------------------------------------------------
-  # Disney+：robots.txt 可达性
+  # Disney+：按 RegionRestrictionCheck 逻辑，bamgrid 三步判定（devices → token → GraphQL 地区）
   # ----------------------------------------------------------
 
   tile-zika-disney:
     interval: 604800
     payload: |
-
       var start = Date.now();
 
-      $httpClient.get(
-        "https://www.disneyplus.com/robots.txt",
+      var DEVICES_TOKEN = "ZGlzbmV5JmJyb3dzZXImMS4wLjA.Cu56AgSfBTDag5NiRA81oLHkDZfu5L3CKadnefEAY84";
+      var TOKEN_TOKEN = "ZGlzbmV5JmJyb3dzZXImMS4wLjA.Cu56AgSfBTDag5NiRA81oLHkDZfu5L3CKadnefEAY84";
+      var GQL_AUTH = "ZGlzbmV5JmJyb3dzZXImMS4wLjA.Cu56AgSfBTDag5NiRA81oLHkDZfu5L3CKadnefEAY84";
+      var TOKEN_BODY = "grant_type=urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Atoken-exchange&latitude=0&longitude=0&platform=browser&subject_token=DISNEYASSERTION&subject_token_type=urn%3Abamtech%3Aparams%3Aoauth%3Atoken-type%3Adevice";
+      var GQL_BODY = "{\"query\":\"mutation refreshToken($input: RefreshTokenInput!) {\\n            refreshToken(refreshToken: $input) {\\n                activeSession {\\n                    sessionId\\n                }\\n            }\\n        }\",\"variables\":{\"input\":{\"refreshToken\":\"ILOVEDISNEY\"}}}";
+
+      var UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36";
+
+      $httpClient.post(
+        {
+          url: "https://disney.api.edge.bamgrid.com/devices",
+          headers: {
+            "authorization": "Bearer " + DEVICES_TOKEN,
+            "content-type": "application/json; charset=UTF-8",
+            "User-Agent": UA
+          },
+          body: "{\"deviceFamily\":\"browser\",\"applicationRuntime\":\"chrome\",\"deviceProfile\":\"windows\",\"attributes\":{}}"
+        },
         function(error, response, data) {
 
-          var ms = Date.now() - start;
-
-          if (
-            !error &&
-            response &&
-            response.status >= 200 &&
-            response.status < 400
-          ) {
+          if (error || !response || !data) {
 
             $done({
-              icon: "checkmark",
-              backgroundColor: "#30D1584D",
-              content:
-                "✓ 服务可达\n" +
-                "延迟 · " + ms + "ms"
+              content: "不可用"
             });
 
-          } else {
-
-            $done({
-              icon: "xmark",
-              backgroundColor: "#FF453A4D",
-              content: "✕ 不可用"
-            });
-
+            return;
           }
+
+          if (data.indexOf("403 ERROR") >= 0) {
+
+            $done({
+              content:
+                "不可用\n" +
+                "IP 被 Disney+ 拒绝"
+            });
+
+            return;
+          }
+
+          var am = /"assertion"\s*:\s*"([^"]+)"/.exec(data);
+
+          if (!am) {
+
+            $done({
+              content: "不可用"
+            });
+
+            return;
+          }
+
+          $httpClient.post(
+            {
+              url: "https://disney.api.edge.bamgrid.com/token",
+              headers: {
+                "authorization": "Bearer " + TOKEN_TOKEN,
+                "User-Agent": UA
+              },
+              body: TOKEN_BODY.replace("DISNEYASSERTION", am[1])
+            },
+            function(error2, response2, data2) {
+
+              if (error2 || !response2 || !data2) {
+
+                $done({
+                  content: "不可用"
+                });
+
+                return;
+              }
+
+              if (data2.indexOf("forbidden-location") >= 0) {
+
+                $done({
+                  content: "地区受限"
+                });
+
+                return;
+              }
+
+              if (data2.indexOf("403 ERROR") >= 0) {
+
+                $done({
+                  content:
+                    "不可用\n" +
+                    "IP 被 Disney+ 拒绝"
+                });
+
+                return;
+              }
+
+              var rm = /"refresh_token"\s*:\s*"([^"]+)"/.exec(data2);
+
+              if (!rm) {
+
+                $done({
+                  content: "不可用"
+                });
+
+                return;
+              }
+
+              $httpClient.post(
+                {
+                  url: "https://disney.api.edge.bamgrid.com/graph/v1/device/graphql",
+                  headers: {
+                    "authorization": GQL_AUTH,
+                    "User-Agent": UA
+                  },
+                  body: GQL_BODY.replace("ILOVEDISNEY", rm[1])
+                },
+                function(error3, response3, data3) {
+
+                  var ms = Date.now() - start;
+
+                  if (error3 || !response3 || !data3) {
+
+                    $done({
+                      content: "不可用"
+                    });
+
+                    return;
+                  }
+
+                  var region = /"countryCode"\s*:\s*"([^"]+)"/.exec(data3);
+                  var sup = /"inSupportedLocation"\s*:\s*(true|false)/.exec(data3);
+
+                  if (!region) {
+
+                    $done({
+                      content: "地区受限"
+                    });
+
+                    return;
+                  }
+
+                  if (sup && sup[1] == "true") {
+
+                    $done({
+                      content:
+                        "已解锁 · " + region[1] + "\n" +
+                        "延迟 · " + ms + "ms"
+                    });
+
+                    return;
+                  }
+
+                  $done({
+                    content:
+                      "地区受限\n" +
+                      "地区 · " + region[1] + "（尚未开通）"
+                  });
+                }
+              );
+            }
+          );
         }
       );
 
 
   # ----------------------------------------------------------
-  # TikTok：robots.txt 可达性
+  # TikTok：官网首页 region 字段判定所在区
   # ----------------------------------------------------------
 
   tile-zika-tiktok:
     interval: 86400
     payload: |
-
       var start = Date.now();
 
       $httpClient.get(
-        "https://www.tiktok.com/robots.txt",
+        {
+          url: "https://www.tiktok.com/",
+          headers: {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+          }
+        },
         function(error, response, data) {
 
           var ms = Date.now() - start;
 
-          if (
-            !error &&
-            response &&
-            response.status >= 200 &&
-            response.status < 400
-          ) {
+          if (error || !response) {
 
             $done({
-              icon: "checkmark",
-              backgroundColor: "#30D1584D",
+              content: "不可用"
+            });
+
+            return;
+          }
+
+          var m = data ? /"region":"([A-Z]{2})"/.exec(data) : null;
+
+          if (m) {
+
+            $done({
               content:
-                "✓ 可用\n" +
+                "可用 · " + m[1] + "\n" +
                 "延迟 · " + ms + "ms"
             });
 
-          } else {
+            return;
+          }
+
+          if (response.status >= 200 && response.status < 400) {
 
             $done({
-              icon: "xmark",
-              backgroundColor: "#FF453A4D",
-              content: "✕ 不可用"
+              content: "地区受限"
             });
 
+            return;
           }
+
+          $done({
+            content:
+              "不可用\n" +
+              "状态 · " + response.status
+          });
         }
       );
+
