@@ -189,7 +189,7 @@ Zika 自维护的网易云音乐广告拦截规则
 Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的页面推广、热门搜索等
 
 **🎧 Spotify** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Spotify-No-Ads-Zika-2026.stoverride)<br>
-Zika 自维护的 Spotify 去广告规则（域名版），拦截广告投放与广告追踪专用域名
+Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤信息流广告段、拦截广告投放与追踪接口；音质「超高」不支持
 
 
 </details>
@@ -278,6 +278,11 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 ---
 
 ## 📌 更新记录
+
+### 2026-12-06 · Spotify 覆写升级
+
+- Spotify 覆写由域名版升级为部分解锁 Premium + 去广告：自写脚本改写 bootstrap/customize 账户属性，过滤首页/搜索/滚动流广告段，新增 Premium 校验拦截与 QUIC 拦截
+- 脚本自托管于 Stash/Scripts/（spotify-proto / spotify-feed / spotify-gabo / spotify-json）
 
 ### 2026-12-05 · Stash 5.1.0
 
