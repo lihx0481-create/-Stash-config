@@ -15,14 +15,10 @@
 #   5. STUN 端口（3478/3479/5349/19302）一律 REJECT，
 #      UDP 443 对非 CN 流量兜底 REJECT，堵 WebRTC / QUIC 泄漏。
 #
-# 使用前必改：proxies 里的 4 个节点都是示例占位
-# （example.com / username / password），换成你自己的节点信息。
-# 链式结构示意：
-#   前置-SOCKS5 / 前置-HTTP   —— 你的前置节点（手动选择组）
-#   出口-SOCKS5  → dialer-proxy: 前置-SOCKS5
-#   出口-HTTP    → dialer-proxy: 前置-HTTP
-# 即：手机 → 前置节点 → 出口节点 → 目标网站。
-# Meta / Google / 自动选择组只放两个链式出口。
+# 使用方法：把 proxy-providers 里「订阅节点」的 url
+# 换成你自己的订阅链接即可，节点会从订阅自动拉取；
+# 手动选择 / 自动选择 / Meta / Google 等分组都走这份订阅，
+# 不需要再手动添加任何节点。
 # ================================================================
 name: Stash 配置模板（DNS 防泄漏）
 mode: rule
@@ -293,37 +289,15 @@ dns:
     - aqqmusic.tc.qq.com
     - music.migu.cn
 
-proxies:
-  - name: 前置-SOCKS5
-    type: socks5
-    server: proxy.example.com
-    port: 10001
-    username: username
-    password: password
-    udp: true
-  - name: 前置-HTTP
+proxy-providers:
+  订阅节点:
     type: http
-    server: proxy.example.com
-    port: 10002
-    username: username
-    password: password
-  - name: 出口-SOCKS5
-    type: socks5
-    server: exit.example.com
-    port: 10003
-    username: username
-    password: password
-    tfo: true
-    udp: true
-    dialer-proxy: 前置-SOCKS5
-  - name: 出口-HTTP
-    type: http
-    server: exit.example.com
-    port: 10004
-    username: username
-    password: password
-    tfo: true
-    dialer-proxy: 前置-HTTP
+    url: "https://example.com/your-subscription-link"
+    interval: 86400
+    health-check:
+      enable: true
+      url: "https://www.gstatic.com/generate_204"
+      interval: 300
 proxy-groups:
   - name: 默认代理
     type: select
@@ -332,27 +306,25 @@ proxy-groups:
       - 自动选择
   - name: 手动选择
     type: select
-    proxies:
-      - 前置-SOCKS5
-      - 前置-HTTP
+    use:
+      - 订阅节点
   - name: 自动选择
     type: url-test
-    proxies:
-      - 出口-SOCKS5
-      - 出口-HTTP
+    use:
+      - 订阅节点
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
   - name: Meta
     type: select
     proxies:
-      - 出口-SOCKS5
-      - 出口-HTTP
+      - 自动选择
+      - 手动选择
   - name: Google
     type: select
     proxies:
-      - 出口-SOCKS5
-      - 出口-HTTP
+      - 自动选择
+      - 手动选择
   - name: AI
     type: select
     proxies:
