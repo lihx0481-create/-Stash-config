@@ -1,5 +1,5 @@
 # ================================================================
-# Stash 配置模板（DNS 防泄漏）
+# Stash 配置模板 · 手动版（DNS 防泄漏）
 #
 # 设计要点（真防泄漏，不是把检测网站写进代理规则装干净）：
 #   1. dns.follow-rule: true —— DNS 查询跟随分流规则，
@@ -15,12 +15,13 @@
 #   5. STUN 端口（3478/3479/5349/19302）一律 REJECT，
 #      UDP 443 对非 CN 流量兜底 REJECT，堵 WebRTC / QUIC 泄漏。
 #
-# 使用方法：把 proxy-providers 里「订阅节点」的 url
-# 换成你自己的订阅链接即可，节点会从订阅自动拉取；
-# 手动选择 / 自动选择 / Meta / Google 等分组都走这份订阅，
-# 不需要再手动添加任何节点。
+# 使用方法（手动版，面向自建节点用户）：把 proxies 里
+# 的示例条目换成你自己的节点即可——协议不限，vless /
+# hysteria2 / trojan / socks5 等，按自己的节点信息填；
+# 手动选择 / 自动选择引用 proxies 里的节点，
+# 其余分组再引用这两个分组。
 # ================================================================
-name: Stash 配置模板（DNS 防泄漏）
+name: Stash 配置模板 · 手动版（DNS 防泄漏）
 mode: rule
 log-level: info
 ipv6: false
@@ -289,15 +290,33 @@ dns:
     - aqqmusic.tc.qq.com
     - music.migu.cn
 
-proxy-providers:
-  订阅节点:
+proxies:
+  - name: 节点1
+    type: socks5
+    server: proxy.example.com
+    port: 10001
+    username: username
+    password: password
+    udp: true
+  - name: 节点2
     type: http
-    url: "https://example.com/your-subscription-link"
-    interval: 86400
-    health-check:
-      enable: true
-      url: "https://www.gstatic.com/generate_204"
-      interval: 300
+    server: proxy.example.com
+    port: 10002
+    username: username
+    password: password
+  - name: 节点3
+    type: socks5
+    server: proxy2.example.com
+    port: 10003
+    username: username
+    password: password
+    udp: true
+  - name: 节点4
+    type: http
+    server: proxy2.example.com
+    port: 10004
+    username: username
+    password: password
 proxy-groups:
   - name: 默认代理
     type: select
@@ -306,12 +325,18 @@ proxy-groups:
       - 自动选择
   - name: 手动选择
     type: select
-    use:
-      - 订阅节点
+    proxies:
+      - 节点1
+      - 节点2
+      - 节点3
+      - 节点4
   - name: 自动选择
     type: url-test
-    use:
-      - 订阅节点
+    proxies:
+      - 节点1
+      - 节点2
+      - 节点3
+      - 节点4
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
