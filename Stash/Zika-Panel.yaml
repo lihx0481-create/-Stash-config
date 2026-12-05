@@ -446,7 +446,7 @@ script-providers:
 
           var ms = Date.now() - start;
 
-          if (error || !response || !data) {
+          if (error || !response) {
 
             $done({
               content: "不可用"
@@ -455,13 +455,35 @@ script-providers:
             return;
           }
 
-          if (data.indexOf("45631641,null,true") >= 0) {
-
-            var m = /,2,1,200,"([A-Z]{3})"/.exec(data);
+          if (response.status < 200 || response.status >= 300 || !data) {
 
             $done({
               content:
-                (m ? "可用 · " + m[1] : "可用") + "\n" +
+                "不可用\n" +
+                "状态 · " + response.status
+            });
+
+            return;
+          }
+
+          var m = /,2,1,200,"([A-Z]{3})"/.exec(data);
+
+          if (m) {
+
+            $done({
+              content:
+                "可用 · " + m[1] + "\n" +
+                "延迟 · " + ms + "ms"
+            });
+
+            return;
+          }
+
+          if (data.indexOf("45631641,null,true") >= 0) {
+
+            $done({
+              content:
+                "可用\n" +
                 "延迟 · " + ms + "ms"
             });
 
@@ -469,7 +491,9 @@ script-providers:
           }
 
           $done({
-            content: "地区受限"
+            content:
+              "检测异常\n" +
+              "标记未命中"
           });
         }
       );
@@ -750,16 +774,24 @@ script-providers:
     payload: |
       var start = Date.now();
 
+      var UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36";
+
+      function regionOf(data) {
+        if (!data) {
+          return null;
+        }
+        var m = /"region":"([A-Z]{2})"/.exec(data);
+        return m ? m[1] : null;
+      }
+
       $httpClient.get(
         {
           url: "https://www.tiktok.com/",
           headers: {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+            "User-Agent": UA
           }
         },
         function(error, response, data) {
-
-          var ms = Date.now() - start;
 
           if (error || !response) {
 
@@ -770,33 +802,55 @@ script-providers:
             return;
           }
 
-          var m = data ? /"region":"([A-Z]{2})"/.exec(data) : null;
+          var region = regionOf(data);
 
-          if (m) {
+          if (region) {
+
+            var ms = Date.now() - start;
 
             $done({
               content:
-                "可用 · " + m[1] + "\n" +
+                "可用 · " + region + "\n" +
                 "延迟 · " + ms + "ms"
             });
 
             return;
           }
 
-          if (response.status >= 200 && response.status < 400) {
+          $httpClient.get(
+            {
+              url: "https://www.tiktok.com/",
+              headers: {
+                "User-Agent": UA,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
+                "Accept-Language": "en",
+                "Accept-Encoding": "gzip, deflate"
+              }
+            },
+            function(error2, response2, data2) {
 
-            $done({
-              content: "地区受限"
-            });
+              var ms2 = Date.now() - start;
 
-            return;
-          }
+              var region2 = error2 ? null : regionOf(data2);
 
-          $done({
-            content:
-              "不可用\n" +
-              "状态 · " + response.status
-          });
+              if (region2) {
+
+                $done({
+                  content:
+                    "可用 · " + region2 + "\n" +
+                    "延迟 · " + ms2 + "ms"
+                });
+
+                return;
+              }
+
+              $done({
+                content:
+                  "检测异常\n" +
+                  "未取到地区字段"
+              });
+            }
+          );
         }
       );
 
