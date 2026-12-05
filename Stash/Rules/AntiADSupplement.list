@@ -1,0 +1,22 @@
+# NAME: AntiADSupplement
+# AUTHOR: zika
+# UPDATED: 2026-12-05
+# SOURCE: own original ad-block overrides (Stash/去广告/), hand-picked ad/tracking-only hosts
+# NOTE: 仅收录可整域拦截的广告/追踪专用域名；覆写中的功能性 API 域名不在此列（整域拦截会误伤 App）
+# DOMAIN: 10
+# DOMAIN-SUFFIX: 3
+# TOTAL: 13
+
+DOMAIN,bdsp-x.jd.com
+DOMAIN,cpro.baidustatic.com
+DOMAIN,dig.bdurl.net
+DOMAIN,dsp-x.jd.com
+DOMAIN,mcs.snssdk.com
+DOMAIN,mobads-logs.baidu.com
+DOMAIN,mobads.baidu.com
+DOMAIN,nex.163.com
+DOMAIN,p6-ad-sign.byteimg.com
+DOMAIN,p9-ad-sign.byteimg.com
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com
+DOMAIN-SUFFIX,pglstatp-toutiao.com
+DOMAIN-SUFFIX,tanx.com
