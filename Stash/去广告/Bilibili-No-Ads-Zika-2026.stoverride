@@ -117,5 +117,5 @@ http:
 
 script-providers:
     bilibili:
-        url: https://raw.githubusercontent.com/qsoyq/stash/main/script/ad/bilibili.js
+        url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/bilibili-live.js
         interval: 86400
