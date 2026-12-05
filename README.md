@@ -169,7 +169,7 @@ Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广
 Zika 自维护的斗鱼去广告规则，针对优量汇 SDK 投放通道，不处理斗鱼业务接口
 
 **▶️ YouTube** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/YouTube-No-Ads-Zika-2026.stoverride)<br>
-Zika 自维护的 YouTube 去广告规则，通过改写播放器响应删除广告字段实现，不做域名级拦截
+Zika 自维护的 YouTube 去广告覆写：自写脚本改写 youtubei 全接口 JSON 响应，删除广告字段与广告渲染节点，拦截广告统计回传与 initplayback 广告请求，字幕自动译简中；参数全部显式写死，不隐藏任何按钮，不做域名级拦截
 
 **🎮 Twitch** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Twitch-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
@@ -278,6 +278,12 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 ---
 
 ## 📌 更新记录
+
+### 2026-12-06 · YouTube 覆写升级
+
+- YouTube 覆写由播放器 jq 版升级为全接口脚本版：自写脚本改写 youtubei 八类接口（browse / next / player / search / reel / guide / get_setting / get_watch）的 JSON 响应，删除广告字段与广告渲染节点，拦截广告统计回传与 initplayback 广告请求，字幕自动译简中
+- 全部参数显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮
+- 脚本自托管于 Stash/Scripts/（youtube-remove-ads）
 
 ### 2026-12-06 · Bilibili 脚本自托管
 
