@@ -8,6 +8,19 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 
 ---
 
+## 🧭 目录
+
+- [📦 配置文件](#-配置文件)
+- [✨ 通用特性](#-通用特性)
+- [🎛️ 面板](#-面板)
+- [🚫 去广告](#-去广告)
+- [🌐 网络检测](#-网络检测)
+- [📌 更新记录](#-更新记录)
+- [🧩 Zika 自维护原则](#-zika-自维护原则)
+- [⚠️ 面板真实性说明](#-面板真实性说明)
+
+---
+
 ## 📦 配置文件
 
 ### 📡 订阅版 · Stash 5.1.0
@@ -32,6 +45,19 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 - 🌐 DNS 分流与防泄漏
 - 🚫 QUIC 控制
 - 📊 网络检测 Tiles
+
+---
+
+## 🎛️ 面板
+
+Zika 原创的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1.0。检测均走当前代理出口，结果反映出口视角；每个格子独立检测，单个失败不影响其他格子。
+
+格子：出口信息、DNS 检测、ChatGPT、Claude、Gemini、Netflix、YouTube、Disney+、TikTok
+
+- 📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
+- 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
+
+---
 
 ## 🚫 去广告
 
@@ -63,10 +89,30 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 | 🥤 汽水音乐 | Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的页面推广、热门搜索等 | [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Qishui-No-Ads-Zika-2026.stoverride) |
 | 💬 微信 | Zika 自维护｜微信朋友圈与小程序广告过滤｜2026 | [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/WeChat-Zika-2026.stoverride) |
 
+---
+
 ## 🌐 网络检测
 
 - 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
 - 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
+
+---
+
+## 📌 更新记录
+
+### 2026-12-05 · Stash 5.1.0
+
+- 整套配置重构上线（订阅版＋手动版）
+- DNS 改 follow-rule 真防泄漏设计
+- 订阅版新增国家地区分组
+- 原创折叠面板 Zika Panel 上线（出口信息、DNS 检测与第三方服务可用性检测）
+
+持续维护中：
+
+- Stash 配置（订阅版 / 手动版）
+- 去广告复写与规则集
+- 国内软件分流
+- DNS / WebRTC 检测工具
 
 ---
 
@@ -76,6 +122,8 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 - 不伪造检测结果，不隐藏未知问题
 - 规则尽量针对实际请求编写
 - 保持配置结构清晰
+
+---
 
 ## ⚠️ 面板真实性说明
 
@@ -87,20 +135,3 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 因此 DNS 和 WebRTC 检测均保留「手动检测」方式。无法可靠检测的项目不会伪造结果。
 
 检测结果受当前网络、节点、DNS 和目标服务器影响，仅代表检测时的实际状态。
-
----
-
-## 📌 更新记录
-
-### 2026-12-05 · Stash 5.1.0
-
-- 整套配置重构上线（订阅版＋手动版）
-- DNS 改 follow-rule 真防泄漏设计
-- 订阅版新增国家地区分组
-
-持续维护中：
-
-- Stash 配置（订阅版 / 手动版）
-- 去广告复写与规则集
-- 国内软件分流
-- DNS / WebRTC 检测工具
