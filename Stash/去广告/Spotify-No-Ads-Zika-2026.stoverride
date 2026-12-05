@@ -1,5 +1,5 @@
 name: 'Spotify 部分解锁 Premium + 去广告 · Zika'
-desc: 'Zika 自维护。部分解锁 Premium + 去广告：改写 bootstrap/customize 返回的账户属性为 Premium 状态，过滤首页/搜索/滚动流的广告段，拦截广告投放、广告追踪与 Premium 校验接口。建议启用后重新登录 Spotify 再使用；音质「超高」由服务端控制，本覆写不支持'
+desc: 'Zika 自维护。部分解锁 Premium + 去广告：对 bootstrap/customize 与 remote-config/nebula 配置接口的返回做 Premium 配置改写，过滤首页/搜索/滚动流的广告段，拦截广告投放、广告追踪与 Premium 校验接口。建议启用后重新登录 Spotify 再使用；音质「超高」由服务端控制，本覆写不支持'
 author: 'zika'
 category: '去广告'
 
@@ -18,9 +18,9 @@ http:
 
   header-rewrite:
     # 删掉条件请求头，强制服务器回源返回完整新配置（否则 304 时客户端继续用未改写的缓存配置）
-    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/user-customization-service\/v1\/customize$ request-del if-none-match
-    # 9.1.98 起配置与账户属性改走这两个接口刷新，同样删条件请求头防 304
-    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?.*)?$ request-del if-none-match
+    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/user-customization-service\/v1\/customize request-del if-none-match
+    # 配置与账户属性刷新接口同样删条件请求头防 304
+    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$ request-del if-none-match
 
   url-rewrite:
 
@@ -37,9 +37,17 @@ http:
     - ^https?:\/\/adeventtracker\.spotify\.com\/.*$ - reject
 
   script:
-    # 账户属性改写：bootstrap / customize（protobuf）
+    # 配置与账户属性改写：bootstrap / customize（protobuf，内置 Premium 配置快照按版本选档）
     - name: spotify-proto
-      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(?:\?.*)?$
+      match: ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/(bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(\?.*)?$
+      type: response
+      require-body: true
+      binary-mode: true
+      timeout: 10
+
+    # 配置与账户属性改写：remote-config / nebula 刷新接口（与上同一脚本，按 URL 分路处理）
+    - name: spotify-proto
+      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?[^#]*)?$
       type: response
       require-body: true
       binary-mode: true
@@ -47,7 +55,7 @@ http:
 
     # 搜索/浏览页广告段过滤
     - name: spotify-feed
-      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/browsita\/v\d+\/browse(?:\?.*)?$
+      match: ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/browsita\/v.\/browse
       type: response
       require-body: true
       binary-mode: true
@@ -55,7 +63,7 @@ http:
 
     # 首页广告段过滤
     - name: spotify-feed
-      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/casita\/v\d+\/home\/.*$
+      match: ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/casita\/v.\/home\/
       type: response
       require-body: true
       binary-mode: true
@@ -63,7 +71,7 @@ http:
 
     # 滚动流广告段过滤
     - name: spotify-feed
-      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/scrollsita\/v\d+\/scroll\/spotify(?:\?.*)?$
+      match: ^https:\/\/(spclient\.wg\.spotify\.com|.*-spclient\.spotify\.com(:443)?)\/scrollsita\/v.\/scroll\/spotify
       type: response
       require-body: true
       binary-mode: true
@@ -71,7 +79,7 @@ http:
 
     # gabo 事件回传本地应答
     - name: spotify-gabo
-      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/gabo-receiver-service(?:\/.*)?$
+      match: ^https:\/\/(.*-spclient\.spotify\.com(:443)?|spclient\.wg\.spotify\.com)\/gabo-receiver-service
       type: request
       require-body: false
       timeout: 10
@@ -85,14 +93,14 @@ http:
 
 script-providers:
   spotify-proto:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-proto-v2.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-proto-v3.js
     interval: 86400
   spotify-feed:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-feed-v2.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-feed-v3.js
     interval: 86400
   spotify-gabo:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-gabo-v2.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-gabo-v3.js
     interval: 86400
   spotify-json:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-json-v2.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-json-v3.js
     interval: 86400
