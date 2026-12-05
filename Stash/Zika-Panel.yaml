@@ -9,7 +9,7 @@
 # 说明：
 # - 出口信息与服务检测均走当前代理出口，结果反映出口视角。
 # - 每个格子的检测脚本互相独立，单个失败不影响其他格子。
-# - 视觉为 iOS 原生风（系统卡片底色 + 状态色）。
+# - 视觉为 iOS 27 Liquid Glass 风（半透明玻璃底色 + 状态色）。
 # ============================================================
 
 
@@ -24,7 +24,7 @@ tiles:
     title: "出口信息"
     content: "检测中..."
     icon: "globe.americas.fill"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
 
 
   # ----------------------------------------------------------
@@ -36,7 +36,7 @@ tiles:
     title: "DNS 检测"
     content: "检测中..."
     icon: "network.badge.shield.half.filled"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     url: "https://www.dnsleaktest.com/"
 
 
@@ -49,7 +49,7 @@ tiles:
     title: "ChatGPT"
     content: "检测中..."
     icon: "sparkles"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     collapsed: true
 
 
@@ -62,7 +62,7 @@ tiles:
     title: "Claude"
     content: "检测中..."
     icon: "sun.max.fill"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     collapsed: true
 
 
@@ -75,7 +75,7 @@ tiles:
     title: "Gemini"
     content: "检测中..."
     icon: "wand.and.stars"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     collapsed: true
 
 
@@ -88,7 +88,7 @@ tiles:
     title: "Netflix"
     content: "检测中..."
     icon: "play.tv.fill"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     collapsed: true
 
 
@@ -101,7 +101,7 @@ tiles:
     title: "YouTube"
     content: "检测中..."
     icon: "play.rectangle.fill"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     collapsed: true
 
 
@@ -114,7 +114,7 @@ tiles:
     title: "Disney+"
     content: "检测中..."
     icon: "film.fill"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     collapsed: true
 
 
@@ -127,7 +127,7 @@ tiles:
     title: "TikTok"
     content: "检测中..."
     icon: "music.note"
-    backgroundColor: "#2C2C2E"
+    backgroundColor: "#FFFFFF24"
     collapsed: true
 
 
@@ -159,7 +159,7 @@ script-providers:
             $done({
               content: "✕ 出口检测失败",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -179,7 +179,7 @@ script-providers:
                 "ISP · " +
                 (x.org || "Unknown"),
               icon: "checkmark",
-              backgroundColor: "#14532D"
+              backgroundColor: "#30D1584D"
             });
 
           } catch (e) {
@@ -187,7 +187,7 @@ script-providers:
             $done({
               content: "✕ 出口数据解析失败",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
           }
@@ -216,10 +216,10 @@ script-providers:
           icon: icon,
           backgroundColor:
             icon == "checkmark"
-              ? "#14532D"
+              ? "#30D1584D"
               : (icon == "exclamationmark.triangle"
-                ? "#665214"
-                : "#6E1E1E")
+                ? "#FFD60A40"
+                : "#FF453A4D")
         });
       }
 
@@ -327,7 +327,7 @@ script-providers:
             $done({
               content: "✕ 不可用",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -340,7 +340,7 @@ script-providers:
                 "✕ 地区受限\n" +
                 "状态 · 403",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -361,7 +361,7 @@ script-providers:
                 "地区 · " + loc + "\n" +
                 "延迟 · " + ms + "ms",
               icon: "checkmark",
-              backgroundColor: "#14532D"
+              backgroundColor: "#30D1584D"
             });
 
             return;
@@ -372,7 +372,7 @@ script-providers:
               "✕ 不可用\n" +
               "状态 · " + response.status,
             icon: "xmark",
-            backgroundColor: "#6E1E1E"
+            backgroundColor: "#FF453A4D"
           });
         }
       );
@@ -399,7 +399,7 @@ script-providers:
             $done({
               content: "✕ 不可用",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -412,7 +412,7 @@ script-providers:
                 "✕ 地区受限\n" +
                 "状态 · 403",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -433,7 +433,7 @@ script-providers:
                 "地区 · " + loc + "\n" +
                 "延迟 · " + ms + "ms",
               icon: "checkmark",
-              backgroundColor: "#14532D"
+              backgroundColor: "#30D1584D"
             });
 
             return;
@@ -444,7 +444,7 @@ script-providers:
               "✕ 不可用\n" +
               "状态 · " + response.status,
             icon: "xmark",
-            backgroundColor: "#6E1E1E"
+            backgroundColor: "#FF453A4D"
           });
         }
       );
@@ -476,7 +476,7 @@ script-providers:
             $done({
               content: "✕ 不可用",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -493,7 +493,7 @@ script-providers:
                 "✕ 地区受限\n" +
                 "官网返回受限页面",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -504,7 +504,7 @@ script-providers:
               "✓ 服务可达\n" +
               "延迟 · " + ms + "ms",
             icon: "checkmark",
-            backgroundColor: "#14532D"
+            backgroundColor: "#30D1584D"
           });
         }
       );
@@ -531,7 +531,7 @@ script-providers:
             $done({
               content: "✕ 不可用",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -545,7 +545,7 @@ script-providers:
                 "自制剧 · 可看\n" +
                 "延迟 · " + ms + "ms",
               icon: "checkmark",
-              backgroundColor: "#14532D"
+              backgroundColor: "#30D1584D"
             });
 
             return;
@@ -558,7 +558,7 @@ script-providers:
                 "✕ 地区受限\n" +
                 "状态 · 403",
               icon: "xmark",
-              backgroundColor: "#6E1E1E"
+              backgroundColor: "#FF453A4D"
             });
 
             return;
@@ -569,7 +569,7 @@ script-providers:
               "✕ 不可用\n" +
               "状态 · " + response.status,
             icon: "xmark",
-            backgroundColor: "#6E1E1E"
+            backgroundColor: "#FF453A4D"
           });
         }
       );
@@ -600,7 +600,7 @@ script-providers:
 
             $done({
               icon: "checkmark",
-              backgroundColor: "#14532D",
+              backgroundColor: "#30D1584D",
               content:
                 "✓ 可用\n" +
                 "延迟 · " + ms + "ms"
@@ -610,7 +610,7 @@ script-providers:
 
             $done({
               icon: "xmark",
-              backgroundColor: "#6E1E1E",
+              backgroundColor: "#FF453A4D",
               content: "✕ 不可用"
             });
 
@@ -644,7 +644,7 @@ script-providers:
 
             $done({
               icon: "checkmark",
-              backgroundColor: "#14532D",
+              backgroundColor: "#30D1584D",
               content:
                 "✓ 服务可达\n" +
                 "延迟 · " + ms + "ms"
@@ -654,7 +654,7 @@ script-providers:
 
             $done({
               icon: "xmark",
-              backgroundColor: "#6E1E1E",
+              backgroundColor: "#FF453A4D",
               content: "✕ 不可用"
             });
 
@@ -688,7 +688,7 @@ script-providers:
 
             $done({
               icon: "checkmark",
-              backgroundColor: "#14532D",
+              backgroundColor: "#30D1584D",
               content:
                 "✓ 可用\n" +
                 "延迟 · " + ms + "ms"
@@ -698,7 +698,7 @@ script-providers:
 
             $done({
               icon: "xmark",
-              backgroundColor: "#6E1E1E",
+              backgroundColor: "#FF453A4D",
               content: "✕ 不可用"
             });
 
