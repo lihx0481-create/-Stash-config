@@ -27,8 +27,8 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 
 | 版本 | 说明 | 一键导入 |
 | --- | --- | --- |
-| 📡 订阅版 · Stash 5.1.0 | 填入自己的订阅链接即可使用；按服务分流，并按国家地区自动分组，DNS 为 follow-rule 真防泄漏设计。 | [![一键导入 Stash](https://img.shields.io/badge/一键导入%20Stash-订阅版-5865F2?style=for-the-badge)](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
-| 🖥️ 手动版 · Stash 5.1.0 | 在配置文件里手动填写自己的节点（适合自建节点），不使用订阅、不使用国家策略组。 | [![一键导入 Stash](https://img.shields.io/badge/一键导入%20Stash-手动版-5865F2?style=for-the-badge)](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
+| 📡 订阅版 · Stash 5.1.0 | 填入自己的订阅链接即可使用；按服务分流，并按国家地区自动分组，DNS 为 follow-rule 真防泄漏设计。 | [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
+| 🖥️ 手动版 · Stash 5.1.0 | 在配置文件里手动填写自己的节点（适合自建节点），不使用订阅、不使用国家策略组。 | [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
 
 ---
 
