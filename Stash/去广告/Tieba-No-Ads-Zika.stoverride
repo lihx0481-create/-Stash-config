@@ -8,6 +8,8 @@ http:
     - tiebac.baidu.com
     - c.tieba.baidu.com
     - tieba.baidu.com
+    - afd.baidu.com
+    - mobads.baidu.com
 
   url-rewrite:
 

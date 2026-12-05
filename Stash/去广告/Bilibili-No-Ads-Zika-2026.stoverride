@@ -1,4 +1,5 @@
 name: 哔哩哔哩
+author: zika
 desc: |-
     Zika Bilibili 去广告
     - 开屏广告
@@ -16,7 +17,7 @@ desc: |-
     - 特定推广图片
     - 直播网页广告及干扰内容
 
-category: ad
+category: 去广告
 
 icon: https://appicons.co/icons/147654
 

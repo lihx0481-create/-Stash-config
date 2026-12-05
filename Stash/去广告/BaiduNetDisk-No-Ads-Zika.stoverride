@@ -9,6 +9,9 @@ http:
     - mobads.baidu.com
     - mobads-logs.baidu.com
     - cpro.baidustatic.com
+    - wn.pos.baidu.com
+    - bgg.baidu.com
+    - als.baidu.com
 
   url-rewrite:
 

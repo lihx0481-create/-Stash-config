@@ -1,0 +1,26 @@
+name: 'NGA 综合去广告 · Zika'
+desc: 'Zika 自维护的 NGA 去广告规则。NGA 广告由聚合 SDK 经穿山甲、优量汇、百度联盟等通道轮换投放（NGA 官方信息收集说明），本覆写只处理已有实证的联盟广告接口，论坛内容域不做处理'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - api-access.pangolin-sdk-toutiao.com
+    - mi.gdt.qq.com
+    - sdk.e.qq.com
+    - mobads.baidu.com
+
+  url-rewrite:
+
+    # 穿山甲广告 SDK：广告请求
+    - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/get_ads(?:\?.*)?$ - reject
+    - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/server_bidding\/pre_fetch\/.*$ - reject
+
+    # 优量汇广告请求接口
+    - ^https?:\/\/mi\.gdt\.qq\.com\/api\/v3(?:\?.*)?$ - reject
+
+    # 优量汇 SDK 请求域（广告 SDK 专用）
+    - ^https?:\/\/sdk\.e\.qq\.com\/.*$ - reject
+
+    # 百度联盟移动广告服务
+    - ^https?:\/\/mobads\.baidu\.com\/.*$ - reject

@@ -5,6 +5,14 @@ icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Youku
 category: '去广告'
 
 http:
+  mitm:
+    - iyes.youku.com
+    - acs.youku.com
+    - ad.api.3g.youku.com
+    - api.appsdk.soku.com
+    - vali.cp31.ott.cibntv.net
+    - r.l.youku.com
+    - r1.ykimg.com
   url-rewrite:
     # 1. 开屏 / 启动广告
     - ^https?:\/\/iyes\.youku\.com\/uts\/v\d+\/start.*$ - reject
@@ -16,9 +24,6 @@ http:
     - ^https?:\/\/acs\.youku\.com\/gw\/mtop\.youku\.xspace\.play\.position\.preload\.query.*$ - reject-dict
 
     # 4. Banner / 页面广告
-    - ^https?:\/\/acs\.youku\.com\/gw\/mtop\.youku\.xspace\.poplayer\.position\.query.*$ - reject-dict
-
-    # 5. 弹窗 / PopLayer
     - ^https?:\/\/acs\.youku\.com\/gw\/mtop\.youku\.xspace\.poplayer\.position\.query.*$ - reject-dict
 
     # 6. 广告配置 / 广告请求

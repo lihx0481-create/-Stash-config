@@ -1,0 +1,13 @@
+name: 'X（Twitter）综合去广告 · Zika'
+desc: 'Zika 自维护的 X 去广告规则。仅适用于浏览器 / PWA 打开的 x.com：过滤主页时间线响应中的推广条目。原生 App 存在证书锁定，本覆写对其无效'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - x.com
+
+  body-rewrite:
+
+    # 主页时间线（关注 / 推荐）：删除带 promotedMetadata 的推广条目及 promoted 开头条目，结构不符时原样返回
+    - ^https:\/\/x\.com\/i\/api\/graphql\/[^\/]+\/(?:HomeTimeline|HomeLatestTimeline)(?:\?.*)?$ response-jq if .data.home.home_timeline_urt.instructions then .data.home.home_timeline_urt.instructions |= map(if .entries then .entries |= map(select((.entryId | startswith("promoted") | not) and (.content.itemContent.promotedMetadata == null))) else . end) else . end

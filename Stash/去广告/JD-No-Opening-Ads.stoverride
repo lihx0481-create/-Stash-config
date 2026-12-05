@@ -5,15 +5,13 @@ icon: 'https://raw.githubusercontent.com/NobyDa/mini/master/Color/jd.png'
 category: '去广告'
 
 http:
+  mitm:
+    - api.m.jd.com
+    - lop-proxy.jd.com
+    - bdsp-x.jd.com
+    - dsp-x.jd.com
   url-rewrite:
     - ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=start(?:&.*)?$ - reject
     - ^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=home_launchConfig(?:&.*)?$ - reject
     - ^https?:\/\/lop-proxy\.jd\.com\/queryAppHomePageMarketingRecommendRuleConfigInfo(?:\?.*)?$ - reject
     - ^https?:\/\/(?:bdsp-x|dsp-x)\.jd\.com\/adx\/.*$ - reject
-
-mitm:
-  host:
-    - api.m.jd.com
-    - lop-proxy.jd.com
-    - bdsp-x.jd.com
-    - dsp-x.jd.com

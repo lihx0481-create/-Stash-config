@@ -4,6 +4,9 @@ author: 'zika'
 category: '去广告'
 
 http:
+  mitm:
+    - api-access.pangolin-sdk-toutiao.com
+    - sf3-fe-tos.pglstatp-toutiao.com
   url-rewrite:
 
     # 今日头条广告联盟：广告请求

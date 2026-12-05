@@ -1,0 +1,22 @@
+name: 'Reddit 综合去广告 · Zika'
+desc: 'Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中 promoted 标记的推广帖，并拦截第一方追踪上报。GraphQL 形态的信息流不在本覆写覆盖内'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - oauth.reddit.com
+    - alb.reddit.com
+
+  url-rewrite:
+
+    # Reddit 第一方追踪上报（仅追踪，不影响内容）
+    - ^https?:\/\/alb\.reddit\.com\/.*$ - reject
+
+  body-rewrite:
+
+    # 首页 Listing：删除 promoted 为 true 的推广帖（无 children 字段时原样返回）
+    - ^https:\/\/oauth\.reddit\.com\/(?:hot|best|new|top|rising|controversial)?(?:\?.*)?$ response-jq if .data.children then .data.children |= map(select(.data.promoted != true)) end
+
+    # 子版块 Listing：删除 promoted 为 true 的推广帖
+    - ^https:\/\/oauth\.reddit\.com\/r\/[^\/]+\/(?:hot|new|top|rising|controversial)(?:[/?].*)?$ response-jq if .data.children then .data.children |= map(select(.data.promoted != true)) end

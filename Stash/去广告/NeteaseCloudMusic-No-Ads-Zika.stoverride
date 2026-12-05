@@ -4,6 +4,8 @@ author: 'zika'
 category: '去广告'
 
 http:
+  mitm:
+    - ad-effect.music.163.com
   url-rewrite:
 
     # 网易云音乐广告效果回传

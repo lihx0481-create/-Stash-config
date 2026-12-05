@@ -5,6 +5,10 @@ icon: 'https://raw.githubusercontent.com/Toperlock/Quantumult/main/icon/meituan.
 category: '去广告'
 
 http:
+  mitm:
+    - wmapi.meituan.com
+    - www.meituan.com
+    - img.meituan.net
   url-rewrite:
     # 1. 开屏广告
     - ^https?:\/\/wmapi\.meituan\.com\/api\/v\d+\/loadInfo\?.*$ - reject
@@ -20,6 +24,3 @@ http:
     - ^https?:\/\/img\.meituan\.net\/dpmobile\/.*$ - reject
     - ^https?:\/\/img\.meituan\.net\/midas\/.*$ - reject
     - ^https?:\/\/img\.meituan\.net\/bizad\/bizad_brandCpt_\d+\.jpg$ - reject
-
-    # 7. 广告图片 / 视频资源
-    - ^https?:\/\/img\.meituan\.net\/(adunion|display|dpmobile|midas)\/.*$ - reject

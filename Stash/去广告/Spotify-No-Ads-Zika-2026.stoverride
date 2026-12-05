@@ -1,0 +1,22 @@
+name: 'Spotify 综合去广告 · Zika'
+desc: 'Zika 自维护的 Spotify 去广告规则（域名版）。拦截广告投放与广告追踪专用域名；音频广告主体经 Spotify 自有协议通道下发，不在网络层可见范围，本覆写仅处理 HTTP 侧广告接口'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - spclient.wg.spotify.com
+    - ads-fa.spotify.com
+    - adeventtracker.spotify.com
+
+  url-rewrite:
+
+    # Spotify 广告接口路径（桌面客户端实证路径，移动端同宿主尝试拦截；只拦广告路径，不整域处理 spclient）
+    - ^https:\/\/spclient\.wg\.spotify\.com\/ads\/.*$ - reject
+    - ^https:\/\/spclient\.wg\.spotify\.com\/ad-logic\/.*$ - reject
+
+    # Spotify 广告音频投放域
+    - ^https?:\/\/ads-fa\.spotify\.com\/.*$ - reject
+
+    # Spotify 广告事件追踪上报
+    - ^https?:\/\/adeventtracker\.spotify\.com\/.*$ - reject

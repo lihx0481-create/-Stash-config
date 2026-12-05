@@ -1,0 +1,21 @@
+name: '虎牙直播综合去广告 · Zika'
+desc: 'Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广告素材接口与广告监测上报，不处理拉流与业务接口'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - live-ads.huya.com
+    - business.msstatic.com
+    - e-ad-monitor.huya.com
+
+  url-rewrite:
+
+    # 虎牙自有广告域
+    - ^https?:\/\/live-ads\.huya\.com\/.*$ - reject
+
+    # 虎牙广告主素材接口（msstatic 为静态资源共用域，仅按广告路径处理）
+    - ^https?:\/\/business\.msstatic\.com\/advertiser\/material.*$ - reject
+
+    # 虎牙广告监测上报
+    - ^https?:\/\/e-ad-monitor\.huya\.com\/.*$ - reject

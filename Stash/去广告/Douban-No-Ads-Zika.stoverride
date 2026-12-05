@@ -4,6 +4,12 @@ author: 'zika'
 category: '去广告'
 
 http:
+  mitm:
+    - api.douban.com
+    - frodo.douban.com
+    - opehs.tanx.com
+    - sdk-config.tanx.com
+    - dsp-x.jd.com
   url-rewrite:
 
     # 豆瓣 App 广告接口
@@ -20,11 +26,3 @@ http:
 
     # 豆瓣广告联盟请求
     - ^https?:\/\/dsp-x\.jd\.com\/adx\/sdk(?:\?.*)?$ - reject
-
-mitm:
-  host:
-    - api.douban.com
-    - frodo.douban.com
-    - opehs.tanx.com
-    - sdk-config.tanx.com
-    - dsp-x.jd.com

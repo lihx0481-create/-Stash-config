@@ -5,11 +5,13 @@ icon: 'https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/apps/pin
 category: '去广告'
 
 http:
+  mitm:
+    - api.pinduoduo.com
+    - images.pinduoduo.com
+    - social.pinduoduo.com
   url-rewrite:
     # 广告/活动相关请求
     - ^https?:\/\/api\.pinduoduo\.com\/.*\/ad.*$ - reject
-    - ^https?:\/\/api\.pinduoduo\.com\/.*\/advert.*$ - reject
-    - ^https?:\/\/api\.pinduoduo\.com\/.*\/ads.*$ - reject
 
     # 广告资源
     - ^https?:\/\/images\.pinduoduo\.com\/.*\/ad[s]?\/.*$ - reject

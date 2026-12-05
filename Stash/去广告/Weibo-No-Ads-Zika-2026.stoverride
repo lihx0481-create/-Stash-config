@@ -13,6 +13,10 @@ http:
     - mapi.weibo.com
     - card.weibo.com
     - weibo.com
+    - biz.weibo.com
+    - adimg.uve.weibo.com
+    - alitui.weibo.com
+    - alitui.weibo.cn
 
   url-rewrite:
 
@@ -87,4 +91,4 @@ http:
     # ⑥ 微博广告/推广素材
     # ==========================================
 
-    - ^https:\/\/[^\/]*\.(?:uve|vue)\.weibo\.com\/.*(?:ad|ads|advert|promotion).*$ - reject
+    - ^https:\/\/[^\/]*\.uve\.weibo\.com\/.*(?:ad|ads|advert|promotion).*$ - reject

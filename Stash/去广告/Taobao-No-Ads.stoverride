@@ -5,6 +5,9 @@ icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taoba
 category: '去广告'
 
 http:
+  mitm:
+    - acs.m.taobao.com
+    - guide-acs.m.taobao.com
   url-rewrite:
     # 1. 开屏 / 启动广告
     - ^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.etao\.noah\.query\/.+tao_splash$ - reject-dict

@@ -1,0 +1,25 @@
+name: 'YouTube 综合去广告 · Zika'
+desc: 'Zika 自维护的 YouTube 去广告规则，通过改写播放器响应删除广告字段实现；广告与正片共用 googlevideo 域名，不做域名级拦截。服务端缝合广告（SSAI）无字段可删，不在本覆写处理范围'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - youtubei.googleapis.com
+    - www.youtube.com
+    - m.youtube.com
+    - music.youtube.com
+
+  url-rewrite:
+
+    # YouTube 广告统计回传路径
+    - ^https:\/\/(?:www|m|music)\.youtube\.com\/api\/stats\/ads(?:\?.*)?$ - reject
+
+    # YouTube 广告追踪路径
+    - ^https:\/\/(?:www|m|music)\.youtube\.com\/pagead\/.*$ - reject
+    - ^https:\/\/(?:www|m|music)\.youtube\.com\/ptracking(?:\?.*)?$ - reject
+
+  body-rewrite:
+
+    # 播放器响应：删除广告位、广告载荷与广告槽字段（字段不存在时 jq 自动跳过，不影响正常播放响应）
+    - ^https:\/\/(?:youtubei\.googleapis\.com|www\.youtube\.com|m\.youtube\.com|music\.youtube\.com)\/youtubei\/v1\/player(?:\?.*)?$ response-jq del(.adPlacements, .playerAds, .adSlots, .adBreakHeartbeatParams)

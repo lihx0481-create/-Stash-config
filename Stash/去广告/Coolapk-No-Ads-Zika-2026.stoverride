@@ -1,0 +1,26 @@
+name: '酷安综合去广告 · Zika'
+desc: 'Zika 自维护的酷安去广告规则。酷安广告由穿山甲、优量汇等联盟 SDK 投放（酷安官方隐私政策），本覆写只处理联盟 SDK 的广告接口；酷安自有 API 的广告策略与初始化配置同接口下发，不做处理以免影响功能'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - api-access.pangolin-sdk-toutiao.com
+    - mi.gdt.qq.com
+    - sdk.e.qq.com
+    - pgdt.gtimg.com
+
+  url-rewrite:
+
+    # 穿山甲广告 SDK：广告请求
+    - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/get_ads(?:\?.*)?$ - reject
+    - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/server_bidding\/pre_fetch\/.*$ - reject
+
+    # 优量汇广告请求接口
+    - ^https?:\/\/mi\.gdt\.qq\.com\/api\/v3(?:\?.*)?$ - reject
+
+    # 优量汇 SDK 请求域（广告 SDK 专用）
+    - ^https?:\/\/sdk\.e\.qq\.com\/.*$ - reject
+
+    # 优量汇广告素材 CDN
+    - ^https?:\/\/pgdt\.gtimg\.com\/.*$ - reject

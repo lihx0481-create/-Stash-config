@@ -4,6 +4,10 @@ author: 'zika'
 category: '去广告'
 
 http:
+  mitm:
+    - webcast-open.douyin.com
+    - api-access.pangolin-sdk-toutiao.com
+    - sf3-fe-tos.pglstatp-toutiao.com
   url-rewrite:
     - ^https?:\/\/webcast-open\.douyin\.com\/webcast\/openapi\/feed\/\?.*$ - reject
 
@@ -11,8 +15,3 @@ http:
     - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/get_ads(?:\?.*)?$ - reject
     - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/server_bidding\/pre_fetch\/.*$ - reject
     - ^https?:\/\/sf3-fe-tos\.pglstatp-toutiao\.com\/obj\/ad-pattern\/renderer\/.*$ - reject
-
-mitm:
-  host:
-    - webcast-open.douyin.com
-    - api-access.pangolin-sdk-toutiao.com

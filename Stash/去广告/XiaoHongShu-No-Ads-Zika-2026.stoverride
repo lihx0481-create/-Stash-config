@@ -62,4 +62,4 @@ http:
     # ==========================================
 
     # 小红书广告图片/视频资源
-    - ^https:\/\/[^\/]*xiaohongshu\.com\/.*(?:\/ads?\/|\/advert(?:isement)?\/).*$ - reject
+    - ^https:\/\/(?:edith|www|referee)\.xiaohongshu\.com\/.*(?:\/ads?\/|\/advert(?:isement)?\/).*$ - reject

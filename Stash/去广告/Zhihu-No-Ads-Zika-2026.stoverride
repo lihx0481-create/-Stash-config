@@ -46,4 +46,4 @@ http:
     # ⑤ 明确广告素材
     # ==========================================
 
-    - ^https:\/\/[^\/]*zhihu\.com\/.*(?:\/ad\/|\/ads\/|\/advertisement\/).*$ - reject
+    - ^https:\/\/(?:api|www)\.zhihu\.com\/.*(?:\/ad\/|\/ads\/|\/advertisement\/).*$ - reject

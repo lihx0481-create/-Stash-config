@@ -2,7 +2,7 @@
 
 # 🚀 Zika Nexus · Stash 配置中心
 
-Zika 自维护的 Stash 配置模板、分流规则集、国内 App 去广告覆写与网络检测面板集合。
+Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网络检测面板集合。
 
 ![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?style=flat-square)
 
@@ -134,10 +134,10 @@ Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，均为�
 
 ## 🚫 去广告
 
-以下为 Zika 自维护的国内 App 去广告覆写，按分类折叠，点击分类展开，点「一键导入」即可直接装进 Stash：
+以下为 Zika 自维护的去广告覆写，按分类折叠，点击分类展开，点「一键导入」即可直接装进 Stash：
 
 <details>
-<summary><strong>🎬 视频娱乐（7 个）</strong></summary>
+<summary><strong>🎬 视频娱乐（11 个）</strong></summary>
 
 <br>
 
@@ -162,11 +162,23 @@ Zika 自维护的抖音去广告规则
 **⚡ 快手** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Kuaishou-No-Ads-Zika.stoverride)<br>
 Zika 自维护的快手去广告规则，拦截明确广告请求及广告素材，避免影响正常视频、直播与内容加载
 
+**🐯 虎牙直播** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Huya-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广告素材接口与广告监测上报，不处理拉流与业务接口
+
+**🐟 斗鱼** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douyu-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的斗鱼去广告规则，针对优量汇 SDK 投放通道，不处理斗鱼业务接口
+
+**▶️ YouTube** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/YouTube-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 YouTube 去广告规则，通过改写播放器响应删除广告字段实现，不做域名级拦截
+
+**🎮 Twitch** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Twitch-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
+
 
 </details>
 
 <details>
-<summary><strong>🎵 音乐（2 个）</strong></summary>
+<summary><strong>🎵 音乐（3 个）</strong></summary>
 
 <br>
 
@@ -176,11 +188,14 @@ Zika 自维护的网易云音乐广告拦截规则
 **🥤 汽水音乐** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Qishui-No-Ads-Zika-2026.stoverride)<br>
 Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的页面推广、热门搜索等
 
+**🎧 Spotify** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Spotify-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 Spotify 去广告规则（域名版），拦截广告投放与广告追踪专用域名
+
 
 </details>
 
 <details>
-<summary><strong>💬 社交资讯（8 个）</strong></summary>
+<summary><strong>💬 社交资讯（13 个）</strong></summary>
 
 <br>
 
@@ -207,6 +222,21 @@ Zika 自维护的豆瓣去广告规则，拦截已确认的广告请求，尽量
 
 **💬 微信** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/WeChat-Zika-2026.stoverride)<br>
 Zika 自维护｜微信朋友圈与小程序广告过滤｜2026
+
+**🆒 酷安** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Coolapk-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的酷安去广告规则，只处理联盟 SDK 的广告接口，酷安自有 API 不做处理以免影响功能
+
+**🗡️ NGA** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NGA-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 NGA 去广告规则，只处理已有实证的联盟广告接口，论坛内容域不做处理
+
+**💜 Soul** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Soul-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 Soul 去广告规则，拦截已确认的 Soul 自有广告域名与广告接口，避免影响广场、聊天等正常功能
+
+**𝕏 X** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/X-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 X 去广告规则，仅适用于浏览器 / PWA 打开的 x.com；原生 App 存在证书锁定，对其无效
+
+**👽 Reddit** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Reddit-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推广帖，并拦截第一方追踪上报
 
 
 </details>
@@ -257,10 +287,16 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 - Zika 的折叠面板 Zika Panel 上线（出口信息、DNS 检测、IP 健康与第三方服务可用性检测）
 - 自建分流规则集 31 份上线（Stash/Rules/）
 
+### 2026-12-05 · 去广告覆写修复与扩充
+
+- 修复 21 个已有覆写的 MITM 配套问题：补齐 http.mitm 名单、纠正 mitm 位置与格式、清理重复与冗余规则
+- 新增 10 个覆写：虎牙、斗鱼、酷安、NGA、Soul、YouTube、X、Reddit、Spotify、Twitch
+- 覆写总数增至 33 个
+
 持续维护中：
 
 - Stash 配置（订阅版 / 手动版）
-- 国内 App 去广告复写（23 个）
+- 去广告复写（33 个）
 - 国内流量直连分流（两份配置内置规则）
 - 检测链接整理（DNS / WebRTC / 节点健康，均为外部站点）
 

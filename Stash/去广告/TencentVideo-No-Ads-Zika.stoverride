@@ -4,6 +4,17 @@ author: 'zika'
 category: '去广告'
 
 http:
+  mitm:
+    - appcfg.v.qq.com
+    - rdeliver.qq.com
+    - pgdt.gtimg.cn
+    - adsmind.gdtimg.com
+    - c.gdt.qq.com
+    - v.gdt.qq.com
+    - rpt.gdt.qq.com
+    - wa.gtimg.com
+    - video.dispatch.tc.qq.com
+    - vmind.qqvideo.tc.qq.com
   url-rewrite:
 
     # 腾讯视频广告配置请求

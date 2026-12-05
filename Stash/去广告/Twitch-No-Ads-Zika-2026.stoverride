@@ -1,0 +1,13 @@
+name: 'Twitch 综合去广告 · Zika'
+desc: 'Zika 自维护的 Twitch 去广告规则（域名版）。直播流内广告为服务端缝合（SSAI），与正片同 CDN 不可区分，网络层不可拦截；本覆写只处理站内显示类广告边缘域，不动播放列表与分片域名'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - edge.ads.twitch.tv
+
+  url-rewrite:
+
+    # Twitch 显示类广告边缘域
+    - ^https?:\/\/edge\.ads\.twitch\.tv\/.*$ - reject

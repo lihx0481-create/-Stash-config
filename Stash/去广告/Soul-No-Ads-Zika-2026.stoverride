@@ -1,0 +1,42 @@
+name: 'Soul 综合去广告 · Zika'
+desc: 'Zika 自维护的 Soul 去广告规则，拦截已确认的 Soul 自有广告域名与广告接口，避免影响广场、聊天等正常功能'
+author: 'zika'
+category: '去广告'
+
+http:
+  mitm:
+    - ssp.soulapp.cn
+    - ad.soulapp.cn
+    - soul-ad.soulapp.cn
+    - ad-reward.soulapp.cn
+    - soul-commercial.soulapp.cn
+    - increase-openapi.soulapp.cn
+    - api-access.pangolin-sdk-toutiao.com
+    - mi.gdt.qq.com
+
+  url-rewrite:
+
+    # Soul SSP 广告竞价（开屏 / 信息流的 SDK 广告源）
+    - ^https?:\/\/ssp\.soulapp\.cn\/.*$ - reject
+
+    # Soul 广告投放域
+    - ^https?:\/\/ad\.soulapp\.cn\/.*$ - reject
+
+    # Soul 广告服务域
+    - ^https?:\/\/soul-ad\.soulapp\.cn\/.*$ - reject
+
+    # Soul 激励视频广告域
+    - ^https?:\/\/ad-reward\.soulapp\.cn\/.*$ - reject
+
+    # Soul 商业化接口中的广告策略 / 槽位配置路径（仅拦 /api/ad/ 路径，不整域处理）
+    - ^https?:\/\/soul-commercial\.soulapp\.cn\/api\/ad\/.*$ - reject
+
+    # Soul 开屏策略接口
+    - ^https?:\/\/increase-openapi\.soulapp\.cn\/increase\/startup\/policy(?:\?.*)?$ - reject
+
+    # 穿山甲广告 SDK（Soul 集成）：广告请求
+    - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/get_ads(?:\?.*)?$ - reject
+    - ^https?:\/\/api-access\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/server_bidding\/pre_fetch\/.*$ - reject
+
+    # 优量汇（Soul 集成）：广告请求接口
+    - ^https?:\/\/mi\.gdt\.qq\.com\/api\/v3(?:\?.*)?$ - reject

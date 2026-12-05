@@ -5,14 +5,12 @@ icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/iQIYI
 category: '去广告'
 
 http:
+  mitm:
+    - iface.iqiyi.com
+    - iface2.iqiyi.com
   url-rewrite:
     - ^https?:\/\/iface\.iqiyi\.com\/api\/getNewAdInfo.*$ - reject
     - ^https?:\/\/iface2\.iqiyi\.com\/fusion\/3\.0\/fusion_switch.*$ - reject
     - ^https?:\/\/iface2\.iqiyi\.com\/ivos\/interact\/video\/data\?.*$ - reject
     - ^https?:\/\/iface2\.iqiyi\.com\/video\/3\.0\/v_interface_proxy\?.*$ - reject
     - ^https?:\/\/iface2\.iqiyi\.com\/views_pop\/3\.0\/pop_control\?.*$ - reject
-
-mitm:
-  host:
-    - iface.iqiyi.com
-    - iface2.iqiyi.com
