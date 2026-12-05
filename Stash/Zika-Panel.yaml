@@ -44,6 +44,17 @@ tiles:
 
 
   # ----------------------------------------------------------
+  # IP 健康（出口 IP 画像 + 黑名单）
+  # ----------------------------------------------------------
+
+  - name: tile-zika-health
+    title: "IP 健康"
+    content: "检测中..."
+    icon: "waveform.path.ecg"
+    backgroundColor: "#FFFFFF24"
+
+
+  # ----------------------------------------------------------
   # ChatGPT
   # ----------------------------------------------------------
 
@@ -296,6 +307,250 @@ script-providers:
               "点击手动查漏 →"
             );
 
+          }
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # IP 健康：ipinfo 取出口 IP → proxycheck / ip-api 画像 → SpamCop / Barracuda 黑名单
+  # ----------------------------------------------------------
+
+  tile-zika-health:
+    payload: |
+
+      var finished = false;
+
+      var ip = null;
+      var proxyMark = null;
+      var abuseMark = null;
+      var typeText = null;
+      var blHits = 0;
+      var blKnown = 0;
+      var pending = 0;
+
+      function finish() {
+        if (finished) {
+          return;
+        }
+        finished = true;
+
+        var risk =
+          proxyMark == "有" ||
+          abuseMark == "有" ||
+          typeText == "机房" ||
+          blHits > 0;
+
+        var incomplete =
+          !ip ||
+          proxyMark == null ||
+          abuseMark == null ||
+          typeText == null ||
+          blKnown < 2;
+
+        var verdict = "健康";
+        if (risk) {
+          verdict = "有风险";
+        } else if (incomplete) {
+          verdict = "检测异常";
+        }
+
+        var blText;
+        if (blKnown == 2) {
+          blText = blHits + "/2 命中";
+        } else if (blHits > 0) {
+          blText = blHits + " 命中 · 部分未查成";
+        } else {
+          blText = "未知";
+        }
+
+        $done({
+          content:
+            verdict + "\n" +
+            "IP · " + (ip || "未知") + "\n" +
+            "类型 · " + (typeText || "未知") + "\n" +
+            "代理标记 · " + (proxyMark || "未知") + "\n" +
+            "滥用标记 · " + (abuseMark || "未知") + "\n" +
+            "黑名单 · " + blText
+        });
+      }
+
+      function settle() {
+        pending--;
+        if (pending <= 0) {
+          finish();
+        }
+      }
+
+      setTimeout(function() {
+        finish();
+      }, 30000);
+
+      $httpClient.get(
+        {
+          url: "https://ipinfo.io/json",
+          timeout: 8
+        },
+        function(error, response, data) {
+
+          if (finished) {
+            return;
+          }
+
+          if (
+            error ||
+            !response ||
+            response.status != 200 ||
+            !data
+          ) {
+            finish();
+            return;
+          }
+
+          try {
+            ip = JSON.parse(data).ip;
+          } catch (e) {
+            ip = null;
+          }
+
+          if (!ip) {
+            finish();
+            return;
+          }
+
+          pending = 4;
+
+          $httpClient.get(
+            {
+              url:
+                "https://proxycheck.io/v2/" + ip +
+                "?vpn=1&asn=1&risk=1",
+              timeout: 8
+            },
+            function(e1, r1, d1) {
+
+              try {
+
+                var v = JSON.parse(d1)[ip];
+
+                if (v) {
+
+                  if (v.proxy == "yes") {
+                    proxyMark = "有";
+                  } else if (v.proxy == "no") {
+                    proxyMark = "无";
+                  }
+
+                  if (typeof v.risk == "number") {
+                    abuseMark = v.risk >= 67 ? "有" : "无";
+                  }
+
+                  if (typeText == null) {
+                    if (v.type == "Hosting") {
+                      typeText = "机房";
+                    } else if (v.type == "Residential") {
+                      typeText = "住宅";
+                    }
+                  }
+                }
+
+              } catch (err) {}
+
+              settle();
+            }
+          );
+
+          $httpClient.get(
+            {
+              url:
+                "http://ip-api.com/json/" + ip +
+                "?fields=status,proxy,hosting",
+              timeout: 8
+            },
+            function(e2, r2, d2) {
+
+              try {
+
+                var j2 = JSON.parse(d2);
+
+                if (j2 && j2.status == "success") {
+
+                  if (typeof j2.hosting == "boolean") {
+                    typeText = j2.hosting ? "机房" : "住宅";
+                  }
+
+                  if (
+                    proxyMark == null &&
+                    typeof j2.proxy == "boolean"
+                  ) {
+                    proxyMark = j2.proxy ? "有" : "无";
+                  }
+                }
+
+              } catch (err) {}
+
+              settle();
+            }
+          );
+
+          var rev = null;
+
+          if (/^\d+\.\d+\.\d+\.\d+$/.test(ip)) {
+            rev = ip.split(".").reverse().join(".");
+          }
+
+          if (rev) {
+
+            var zones = [
+              "bl.spamcop.net",
+              "b.barracudacentral.org"
+            ];
+
+            for (var zi = 0; zi < zones.length; zi++) {
+
+              $httpClient.get(
+                {
+                  url:
+                    "https://cloudflare-dns.com/dns-query?name=" +
+                    rev + "." + zones[zi] + "&type=A",
+                  headers: {
+                    "Accept": "application/dns-json"
+                  },
+                  timeout: 8
+                },
+                function(e3, r3, d3) {
+
+                  try {
+
+                    var ans = JSON.parse(d3).Answer || [];
+                    var hit = false;
+
+                    for (var i = 0; i < ans.length; i++) {
+                      if (
+                        ans[i].data &&
+                        ans[i].data.indexOf("127.0.0.") == 0
+                      ) {
+                        hit = true;
+                      }
+                    }
+
+                    blKnown++;
+
+                    if (hit) {
+                      blHits++;
+                    }
+
+                  } catch (err) {}
+
+                  settle();
+                }
+              );
+            }
+
+          } else {
+
+            settle();
+            settle();
           }
         }
       );
