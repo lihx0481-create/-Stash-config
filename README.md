@@ -1,10 +1,14 @@
+<div align="center">
+
 # 🚀 Zika Nexus · Stash 配置中心
 
 Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合。
 
-![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?style=flat) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?style=flat) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?style=flat) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?style=flat)
+![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?style=flat-square)
 
 ![Stash Network Diagnostic](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/copy_DBB6470D-277A-44D3-9CDD-8EDCC0AC8DFC.GIF)
+
+</div>
 
 ---
 
@@ -14,26 +18,17 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 - [✨ 通用特性](#-通用特性)
 - [📊 面板](#-面板)
 - [🚫 去广告](#-去广告)
-- [🌐 网络检测](#-网络检测)
 - [📌 更新记录](#-更新记录)
 - [🧩 Zika 自维护原则](#-zika-自维护原则)
-- [⚠️ 面板真实性说明](#️-面板真实性说明)
 
 ---
 
 ## 📦 配置文件
 
-### 📡 订阅版 · Stash 5.1.0
-
-[![一键导入 Stash](https://img.shields.io/badge/一键导入%20Stash-订阅版-5865F2?style=for-the-badge)](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml)
-
-> 填入自己的订阅链接即可使用；按服务分流，并按国家地区自动分组，DNS 为 follow-rule 真防泄漏设计。
-
-### 🖥️ 手动版 · Stash 5.1.0
-
-[![一键导入 Stash](https://img.shields.io/badge/一键导入%20Stash-手动版-5865F2?style=for-the-badge)](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml)
-
-> 在配置文件里手动填写自己的节点（适合自建节点），不使用订阅、不使用国家策略组。
+| 版本 | 说明 | 一键导入 |
+| --- | --- | --- |
+| 📡 订阅版 · Stash 5.1.0 | 填入自己的订阅链接即可使用；按服务分流，并按国家地区自动分组，DNS 为 follow-rule 真防泄漏设计。 | [![一键导入 Stash](https://img.shields.io/badge/一键导入%20Stash-订阅版-5865F2?style=for-the-badge)](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
+| 🖥️ 手动版 · Stash 5.1.0 | 在配置文件里手动填写自己的节点（适合自建节点），不使用订阅、不使用国家策略组。 | [![一键导入 Stash](https://img.shields.io/badge/一键导入%20Stash-手动版-5865F2?style=for-the-badge)](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
 
 ---
 
@@ -56,6 +51,24 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 
 - 📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
 - 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
+
+### 配套检测链接
+
+- 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
+- 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
+- 🩺 **节点健康**：[IPPure](https://ippure.com)
+
+> [!NOTE]
+> **面板真实性说明**
+>
+> 本项目只显示实际请求、实际检测以及实际存在的数据。
+>
+> - DNS 查询成功 ≠ DNS 无泄漏
+> - WebRTC 服务可访问 ≠ WebRTC 无泄漏
+>
+> 因此 DNS 和 WebRTC 检测均保留「手动检测」方式。无法可靠检测的项目不会伪造结果。
+>
+> 检测结果受当前网络、节点、DNS 和目标服务器影响，仅代表检测时的实际状态。
 
 ---
 
@@ -91,14 +104,6 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 
 ---
 
-## 🌐 网络检测
-
-- 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
-- 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
-- 🩺 **节点健康**：[IPPure](https://ippure.com)
-
----
-
 ## 📌 更新记录
 
 ### 2026-12-05 · Stash 5.1.0
@@ -123,16 +128,3 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 - 不伪造检测结果，不隐藏未知问题
 - 规则尽量针对实际请求编写
 - 保持配置结构清晰
-
----
-
-## ⚠️ 面板真实性说明
-
-本项目只显示实际请求、实际检测以及实际存在的数据。
-
-- DNS 查询成功 ≠ DNS 无泄漏
-- WebRTC 服务可访问 ≠ WebRTC 无泄漏
-
-因此 DNS 和 WebRTC 检测均保留「手动检测」方式。无法可靠检测的项目不会伪造结果。
-
-检测结果受当前网络、节点、DNS 和目标服务器影响，仅代表检测时的实际状态。
