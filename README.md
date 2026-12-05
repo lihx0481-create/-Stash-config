@@ -279,6 +279,10 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 ## 📌 更新记录
 
+### 2026-12-06 · Bilibili 脚本自托管
+
+- Bilibili 覆写的直播间网页脚本改为自写并自托管于 Stash/Scripts/（bilibili-live）：直播间网页版自动切最高画质，覆写不再依赖任何外部脚本
+
 ### 2026-12-06 · Spotify 覆写升级
 
 - Spotify 覆写由域名版升级为部分解锁 Premium + 去广告：自写脚本改写 bootstrap/customize 账户属性，过滤首页/搜索/滚动流广告段，新增 Premium 校验拦截与 QUIC 拦截
