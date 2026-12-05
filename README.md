@@ -2,7 +2,7 @@
 
 # 🚀 Zika Nexus · Stash 配置中心
 
-Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合。
+Zika 自维护的 Stash 配置、复写与网络检测工具集合。
 
 ![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?style=flat-square)
 
@@ -116,7 +116,7 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 持续维护中：
 
 - Stash 配置（订阅版 / 手动版）
-- 去广告复写与规则集
+- 去广告复写
 - 国内软件分流
 - DNS / WebRTC 检测工具
 
