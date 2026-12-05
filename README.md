@@ -50,7 +50,7 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 - 🩺 **节点健康**：[IPPure](https://ippure.com)
 
 <details>
-<summary>面板真实性说明（点开看）</summary>
+<summary><strong>面板真实性说明（点开看）</strong></summary>
 
 <br>
 
@@ -74,7 +74,7 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 以下为 Zika 自维护的国内 App 去广告覆写，按分类折叠，点击分类展开，点「一键导入」即可直接装进 Stash：
 
 <details>
-<summary>🎬 视频娱乐（7 个）</summary>
+<summary><strong>🎬 视频娱乐（7 个）</strong></summary>
 
 <br>
 
@@ -103,7 +103,7 @@ Zika 自维护的快手去广告规则，拦截明确广告请求及广告素材
 </details>
 
 <details>
-<summary>🎵 音乐（2 个）</summary>
+<summary><strong>🎵 音乐（2 个）</strong></summary>
 
 <br>
 
@@ -117,7 +117,7 @@ Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的
 </details>
 
 <details>
-<summary>💬 社交资讯（8 个）</summary>
+<summary><strong>💬 社交资讯（8 个）</strong></summary>
 
 <br>
 
@@ -149,7 +149,7 @@ Zika 自维护｜微信朋友圈与小程序广告过滤｜2026
 </details>
 
 <details>
-<summary>🛒 购物生活（4 个）</summary>
+<summary><strong>🛒 购物生活（4 个）</strong></summary>
 
 <br>
 
@@ -169,7 +169,7 @@ Zika 自维护｜微信朋友圈与小程序广告过滤｜2026
 </details>
 
 <details>
-<summary>🧰 工具（2 个）</summary>
+<summary><strong>🧰 工具（2 个）</strong></summary>
 
 <br>
 
