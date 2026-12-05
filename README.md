@@ -2,7 +2,7 @@
 
 # 🚀 Zika Nexus · Stash 配置中心
 
-Zika 自维护的 Stash 配置、复写与网络检测工具集合。
+Zika 自维护的 Stash 配置模板、国内 App 去广告覆写与网络检测面板集合。
 
 ![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?style=flat-square)
 
@@ -34,12 +34,12 @@ Zika 自维护的 Stash 配置、复写与网络检测工具集合。
 
 ## ✨ 通用特性
 
-- 🇨🇳 中国大陆直连
+- 🇨🇳 中国大陆域名与 IP 直连
 - 🌎 国际服务分流
-- 🍎 Apple / APNs 兼容
-- 🌐 DNS 分流与防泄漏
-- 🚫 QUIC 控制
-- 📊 网络检测 Tiles
+- 🍎 Apple 服务与 APNs 推送分流
+- 🌐 DNS 分流与防泄漏（follow-rule）
+- 🚫 QUIC 拦截（非国内 UDP 443 默认 REJECT）
+- 📊 网络检测面板（Zika Panel）
 
 ---
 
@@ -111,14 +111,14 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 - 整套配置重构上线（订阅版＋手动版）
 - DNS 改 follow-rule 真防泄漏设计
 - 订阅版新增国家地区分组
-- Zika 的折叠面板 Zika Panel 上线（出口信息、DNS 检测与第三方服务可用性检测）
+- Zika 的折叠面板 Zika Panel 上线（出口信息、DNS 检测、IP 健康与第三方服务可用性检测）
 
 持续维护中：
 
 - Stash 配置（订阅版 / 手动版）
-- 去广告复写
-- 国内软件分流
-- DNS / WebRTC 检测工具
+- 国内 App 去广告复写（23 个）
+- 国内流量直连分流（两份配置内置规则）
+- 检测链接整理（DNS / WebRTC / 节点健康，均为外部站点）
 
 ---
 
