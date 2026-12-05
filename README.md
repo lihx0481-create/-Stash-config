@@ -113,13 +113,13 @@ Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，均为�
 <br>
 
 **国内域名与 IP**<br>
-[ChinaDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaDomain.list)（128 条，精简版） · [ChinaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaIP.list)（5,402 条）
+[ChinaDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaDomain.list)（128 条，精简版） · [ChinaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaIP.list)（5,402 条） · [Douyin.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Douyin.list)（81 条）
 
 **国内分区**<br>
 [AppleCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AppleCN.list)（302 条） · [MicrosoftCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/MicrosoftCN.list)（189 条） · [SteamCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/SteamCN.list)（19 条）
 
-**抖音与局域网**<br>
-[Douyin.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Douyin.list)（81 条） · [LanDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanDomain.list)（132 条） · [LanIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanIP.list)（28 条）
+**局域网**<br>
+[LanDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanDomain.list)（132 条） · [LanIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanIP.list)（28 条）
 
 </details>
 
