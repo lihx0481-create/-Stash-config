@@ -89,14 +89,14 @@ http:
 
 script-providers:
   spotify-proto:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-proto.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-proto-v2.js
     interval: 86400
   spotify-feed:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-feed.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-feed-v2.js
     interval: 86400
   spotify-gabo:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-gabo.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-gabo-v2.js
     interval: 86400
   spotify-json:
-    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-json.js
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-json-v2.js
     interval: 86400
