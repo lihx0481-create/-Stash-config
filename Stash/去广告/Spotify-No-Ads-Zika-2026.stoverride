@@ -1,22 +1,102 @@
-name: 'Spotify 综合去广告 · Zika'
-desc: 'Zika 自维护的 Spotify 去广告规则（域名版）。拦截广告投放与广告追踪专用域名；音频广告主体经 Spotify 自有协议通道下发，不在网络层可见范围，本覆写仅处理 HTTP 侧广告接口'
+name: 'Spotify 部分解锁 Premium + 去广告 · Zika'
+desc: 'Zika 自维护。部分解锁 Premium + 去广告：改写 bootstrap/customize 返回的账户属性为 Premium 状态，过滤首页/搜索/滚动流的广告段，拦截广告投放、广告追踪与 Premium 校验接口。建议启用后重新登录 Spotify 再使用；音质「超高」由服务端控制，本覆写不支持'
 author: 'zika'
 category: '去广告'
+
+rules:
+  # 强制 Spotify 客户端走 TCP，QUIC(UDP/443) 不经 HTTP 引擎、无从改写
+  - AND,((DOMAIN-SUFFIX,spotify.com),(PROTOCOL,QUIC)),REJECT
+  # 广告事件追踪域名
+  - DOMAIN,aet.spotify.com,REJECT
 
 http:
   mitm:
     - spclient.wg.spotify.com
+    - '*spclient.spotify.com'
     - ads-fa.spotify.com
     - adeventtracker.spotify.com
 
+  header-rewrite:
+    # 删掉条件请求头，强制服务器回源返回完整新配置（否则 304 时客户端继续用未改写的缓存配置）
+    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/user-customization-service\/v1\/customize$ request-del if-none-match
+    # 9.1.98 起配置与账户属性改走这两个接口刷新，同样删条件请求头防 304
+    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:remote-config-resolver\/v\d+\/configuration|nebula\/v\d+\/configuration\/attributes)(?:\?.*)?$ request-del if-none-match
+
   url-rewrite:
 
-    # Spotify 广告接口路径（桌面客户端实证路径，移动端同宿主尝试拦截；只拦广告路径，不整域处理 spclient）
-    - ^https:\/\/spclient\.wg\.spotify\.com\/ads\/.*$ - reject
-    - ^https:\/\/spclient\.wg\.spotify\.com\/ad-logic\/.*$ - reject
+    # Premium 校验服务：返回空字典，让校验拿不到限制数据
+    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/pendragon\/.*$ - reject-dict
+
+    # 广告投放接口（播放器核心与首页横幅）与 Premium 升级推销：请求失败即跳过广告段
+    - ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:ads\/|ad-logic\/|[^?#]*\/ad-on-app-open|premium-marketing\/upsellOffer).*$ - reject
 
     # Spotify 广告音频投放域
     - ^https?:\/\/ads-fa\.spotify\.com\/.*$ - reject
 
     # Spotify 广告事件追踪上报
     - ^https?:\/\/adeventtracker\.spotify\.com\/.*$ - reject
+
+  script:
+    # 账户属性改写：bootstrap / customize（protobuf）
+    - name: spotify-proto
+      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:bootstrap\/v1\/bootstrap|user-customization-service\/v1\/customize)(?:\?.*)?$
+      type: response
+      require-body: true
+      binary-mode: true
+      max-size: 0
+      timeout: 10
+
+    # 搜索/浏览页广告段过滤
+    - name: spotify-feed
+      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/browsita\/v\d+\/browse(?:\?.*)?$
+      type: response
+      require-body: true
+      binary-mode: true
+      max-size: 0
+      timeout: 10
+
+    # 首页广告段过滤
+    - name: spotify-feed
+      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/casita\/v\d+\/home\/.*$
+      type: response
+      require-body: true
+      binary-mode: true
+      max-size: 0
+      timeout: 10
+
+    # 滚动流广告段过滤
+    - name: spotify-feed
+      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/scrollsita\/v\d+\/scroll\/spotify(?:\?.*)?$
+      type: response
+      require-body: true
+      binary-mode: true
+      max-size: 0
+      timeout: 10
+
+    # gabo 事件回传本地应答
+    - name: spotify-gabo
+      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/gabo-receiver-service(?:\/.*)?$
+      type: request
+      require-body: false
+      timeout: 10
+
+    # 艺人/专辑页 platform 改 ipad 形态
+    - name: spotify-json
+      match: ^https:\/\/(?:spclient\.wg|[\w-]+-spclient)\.spotify\.com(?::443)?\/(?:artistview\/v1\/artist|album-entity-view\/v2\/album)\/.*$
+      type: request
+      require-body: false
+      timeout: 10
+
+script-providers:
+  spotify-proto:
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-proto.js
+    interval: 86400
+  spotify-feed:
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-feed.js
+    interval: 86400
+  spotify-gabo:
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-gabo.js
+    interval: 86400
+  spotify-json:
+    url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/spotify-json.js
+    interval: 86400
