@@ -1,0 +1,676 @@
+# ============================================================
+# Zika Panel
+# Stash 折叠面板 · 第三方服务可用性检测
+# 适配 Stash 5.1.0
+#
+# 安装：Stash → 第三方服务（折叠面板）→ 通过 URL 安装，
+#       粘贴本文件的 raw 地址即可。
+#
+# 说明：
+# - 出口信息与服务检测均走当前代理出口，结果反映出口视角。
+# - 每个格子的检测脚本互相独立，单个失败不影响其他格子。
+# ============================================================
+
+
+tiles:
+
+  # ----------------------------------------------------------
+  # 出口信息
+  # ----------------------------------------------------------
+
+  - name: tile-zika-exit
+    interval: 3600
+    title: "出口信息"
+    content: "检测中..."
+    icon: "globe.americas.fill"
+    backgroundColor: "#173B5E"
+
+
+  # ----------------------------------------------------------
+  # DNS 检测（DoH 查询 + 手动查漏入口）
+  # ----------------------------------------------------------
+
+  - name: tile-zika-dns
+    interval: 86400
+    title: "DNS 检测"
+    content: "检测中..."
+    icon: "network.badge.shield.half.filled"
+    backgroundColor: "#174A52"
+    url: "https://www.dnsleaktest.com/"
+
+
+  # ----------------------------------------------------------
+  # ChatGPT
+  # ----------------------------------------------------------
+
+  - name: tile-zika-chatgpt
+    interval: 86400
+    title: "ChatGPT"
+    content: "检测中..."
+    icon: "sparkles"
+    backgroundColor: "#1F4D3A"
+    collapsed: true
+
+
+  # ----------------------------------------------------------
+  # Claude
+  # ----------------------------------------------------------
+
+  - name: tile-zika-claude
+    interval: 86400
+    title: "Claude"
+    content: "检测中..."
+    icon: "sun.max.fill"
+    backgroundColor: "#6B3A1F"
+    collapsed: true
+
+
+  # ----------------------------------------------------------
+  # Gemini
+  # ----------------------------------------------------------
+
+  - name: tile-zika-gemini
+    interval: 86400
+    title: "Gemini"
+    content: "检测中..."
+    icon: "wand.and.stars"
+    backgroundColor: "#274B73"
+    collapsed: true
+
+
+  # ----------------------------------------------------------
+  # Netflix
+  # ----------------------------------------------------------
+
+  - name: tile-zika-netflix
+    interval: 604800
+    title: "Netflix"
+    content: "检测中..."
+    icon: "play.tv.fill"
+    backgroundColor: "#541F28"
+    collapsed: true
+
+
+  # ----------------------------------------------------------
+  # YouTube
+  # ----------------------------------------------------------
+
+  - name: tile-zika-youtube
+    interval: 86400
+    title: "YouTube"
+    content: "检测中..."
+    icon: "play.rectangle.fill"
+    backgroundColor: "#5A2424"
+    collapsed: true
+
+
+  # ----------------------------------------------------------
+  # Disney+
+  # ----------------------------------------------------------
+
+  - name: tile-zika-disney
+    interval: 604800
+    title: "Disney+"
+    content: "检测中..."
+    icon: "film.fill"
+    backgroundColor: "#1F2A5C"
+    collapsed: true
+
+
+  # ----------------------------------------------------------
+  # TikTok
+  # ----------------------------------------------------------
+
+  - name: tile-zika-tiktok
+    interval: 86400
+    title: "TikTok"
+    content: "检测中..."
+    icon: "music.note"
+    backgroundColor: "#333333"
+    collapsed: true
+
+
+# ============================================================
+# Tile Scripts
+# ============================================================
+
+script-providers:
+
+  # ----------------------------------------------------------
+  # 出口信息：ipinfo.io/json（与仓库原面板同接口）
+  # ----------------------------------------------------------
+
+  tile-zika-exit:
+    interval: 3600
+    payload: |
+
+      $httpClient.get(
+        "https://ipinfo.io/json",
+        function(error, response, data) {
+
+          if (
+            error ||
+            !response ||
+            response.status < 200 ||
+            response.status >= 300
+          ) {
+
+            $done({
+              content: "✕ 出口检测失败",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          try {
+
+            var x = JSON.parse(data);
+
+            $done({
+              content:
+                "IP · " + (x.ip || "Unknown") + "\n" +
+                "位置 · " +
+                (x.country || "Unknown") +
+                " · " +
+                (x.city || "Unknown") + "\n" +
+                "ISP · " +
+                (x.org || "Unknown"),
+              icon: "checkmark"
+            });
+
+          } catch (e) {
+
+            $done({
+              content: "✕ 出口数据解析失败",
+              icon: "xmark"
+            });
+
+          }
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # DNS 检测：Cloudflare DoH 查询 example.com
+  # ----------------------------------------------------------
+
+  tile-zika-dns:
+    interval: 86400
+    payload: |
+
+      var start = Date.now();
+      var finished = false;
+
+      function finish(content, icon) {
+        if (finished) {
+          return;
+        }
+        finished = true;
+        $done({
+          content: content,
+          icon: icon
+        });
+      }
+
+      setTimeout(function() {
+        finish(
+          "✕ DNS 查询超时\n" +
+          "DoH · Cloudflare\n" +
+          "点击手动查漏 →",
+          "xmark"
+        );
+      }, 6000);
+
+      $httpClient.get(
+        {
+          url:
+            "https://1.1.1.1/dns-query?name=example.com&type=A",
+          headers: {
+            "Accept": "application/dns-json"
+          },
+          timeout: 5
+        },
+        function(error, response, data) {
+
+          if (finished) {
+            return;
+          }
+
+          var ms = Date.now() - start;
+
+          if (
+            error ||
+            !response ||
+            response.status < 200 ||
+            response.status >= 300
+          ) {
+
+            finish(
+              "✕ DNS 查询失败\n" +
+              "DoH · Cloudflare\n" +
+              "点击手动查漏 →",
+              "xmark"
+            );
+
+            return;
+          }
+
+          try {
+
+            var json = JSON.parse(data);
+            var answers = json.Answer || [];
+
+            if (!answers.length) {
+
+              finish(
+                "⚠ DNS 无 Answer\n" +
+                "查询 · example.com\n" +
+                "耗时 · " + ms + "ms\n" +
+                "点击手动查漏 →",
+                "exclamationmark.triangle"
+              );
+
+              return;
+            }
+
+            finish(
+              "✓ DNS 查询正常\n" +
+              "DoH · Cloudflare\n" +
+              "Answer · " + answers.length + "\n" +
+              "耗时 · " + ms + "ms\n" +
+              "点击手动查漏 →",
+              "checkmark"
+            );
+
+          } catch (e) {
+
+            finish(
+              "✕ DNS 数据解析失败\n" +
+              "点击手动查漏 →",
+              "xmark"
+            );
+
+          }
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # ChatGPT：chatgpt.com 的 Cloudflare trace，看 loc 与状态码
+  # ----------------------------------------------------------
+
+  tile-zika-chatgpt:
+    interval: 86400
+    payload: |
+
+      var start = Date.now();
+
+      $httpClient.get(
+        "https://chatgpt.com/cdn-cgi/trace",
+        function(error, response, data) {
+
+          var ms = Date.now() - start;
+
+          if (error || !response) {
+
+            $done({
+              content: "✕ 不可用",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          if (response.status == 403) {
+
+            $done({
+              content:
+                "✕ 地区受限\n" +
+                "状态 · 403",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          if (
+            response.status >= 200 &&
+            response.status < 300 &&
+            data
+          ) {
+
+            var m = /loc=([A-Z]{2})/.exec(data);
+            var loc = m ? m[1] : "Unknown";
+
+            $done({
+              content:
+                "✓ 可用\n" +
+                "地区 · " + loc + "\n" +
+                "延迟 · " + ms + "ms",
+              icon: "checkmark"
+            });
+
+            return;
+          }
+
+          $done({
+            content:
+              "✕ 不可用\n" +
+              "状态 · " + response.status,
+            icon: "xmark"
+          });
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # Claude：claude.ai 的 Cloudflare trace，看 loc 与状态码
+  # ----------------------------------------------------------
+
+  tile-zika-claude:
+    interval: 86400
+    payload: |
+
+      var start = Date.now();
+
+      $httpClient.get(
+        "https://claude.ai/cdn-cgi/trace",
+        function(error, response, data) {
+
+          var ms = Date.now() - start;
+
+          if (error || !response) {
+
+            $done({
+              content: "✕ 不可用",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          if (response.status == 403) {
+
+            $done({
+              content:
+                "✕ 地区受限\n" +
+                "状态 · 403",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          if (
+            response.status >= 200 &&
+            response.status < 300 &&
+            data
+          ) {
+
+            var m = /loc=([A-Z]{2})/.exec(data);
+            var loc = m ? m[1] : "Unknown";
+
+            $done({
+              content:
+                "✓ 可用\n" +
+                "地区 · " + loc + "\n" +
+                "延迟 · " + ms + "ms",
+              icon: "checkmark"
+            });
+
+            return;
+          }
+
+          $done({
+            content:
+              "✕ 不可用\n" +
+              "状态 · " + response.status,
+            icon: "xmark"
+          });
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # Gemini：官网首页可达性 + 受限页面标记匹配
+  # ----------------------------------------------------------
+
+  tile-zika-gemini:
+    interval: 86400
+    payload: |
+
+      var start = Date.now();
+
+      $httpClient.get(
+        "https://gemini.google.com/",
+        function(error, response, data) {
+
+          var ms = Date.now() - start;
+
+          if (
+            error ||
+            !response ||
+            response.status < 200 ||
+            response.status >= 400
+          ) {
+
+            $done({
+              content: "✕ 不可用",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          if (
+            data &&
+            (data.indexOf("not available in your country") >= 0 ||
+              data.indexOf("isn't available in your country") >= 0)
+          ) {
+
+            $done({
+              content:
+                "✕ 地区受限\n" +
+                "官网返回受限页面",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          $done({
+            content:
+              "✓ 服务可达\n" +
+              "延迟 · " + ms + "ms",
+            icon: "checkmark"
+          });
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # Netflix：自制剧 title 页状态码（200 可看 / 403 受限）
+  # ----------------------------------------------------------
+
+  tile-zika-netflix:
+    interval: 604800
+    payload: |
+
+      var start = Date.now();
+
+      $httpClient.get(
+        "https://www.netflix.com/title/80018499",
+        function(error, response, data) {
+
+          var ms = Date.now() - start;
+
+          if (error || !response) {
+
+            $done({
+              content: "✕ 不可用",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          if (response.status == 200) {
+
+            $done({
+              content:
+                "✓ 已解锁\n" +
+                "自制剧 · 可看\n" +
+                "延迟 · " + ms + "ms",
+              icon: "checkmark"
+            });
+
+            return;
+          }
+
+          if (response.status == 403) {
+
+            $done({
+              content:
+                "✕ 地区受限\n" +
+                "状态 · 403",
+              icon: "xmark"
+            });
+
+            return;
+          }
+
+          $done({
+            content:
+              "✕ 不可用\n" +
+              "状态 · " + response.status,
+            icon: "xmark"
+          });
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # YouTube：generate_204 可达性
+  # ----------------------------------------------------------
+
+  tile-zika-youtube:
+    interval: 86400
+    payload: |
+
+      var start = Date.now();
+
+      $httpClient.get(
+        "https://www.youtube.com/generate_204",
+        function(error, response, data) {
+
+          var ms = Date.now() - start;
+
+          if (
+            !error &&
+            response &&
+            response.status >= 200 &&
+            response.status < 400
+          ) {
+
+            $done({
+              icon: "checkmark",
+              content:
+                "✓ 可用\n" +
+                "延迟 · " + ms + "ms"
+            });
+
+          } else {
+
+            $done({
+              icon: "xmark",
+              content: "✕ 不可用"
+            });
+
+          }
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # Disney+：robots.txt 可达性
+  # ----------------------------------------------------------
+
+  tile-zika-disney:
+    interval: 604800
+    payload: |
+
+      var start = Date.now();
+
+      $httpClient.get(
+        "https://www.disneyplus.com/robots.txt",
+        function(error, response, data) {
+
+          var ms = Date.now() - start;
+
+          if (
+            !error &&
+            response &&
+            response.status >= 200 &&
+            response.status < 400
+          ) {
+
+            $done({
+              icon: "checkmark",
+              content:
+                "✓ 服务可达\n" +
+                "延迟 · " + ms + "ms"
+            });
+
+          } else {
+
+            $done({
+              icon: "xmark",
+              content: "✕ 不可用"
+            });
+
+          }
+        }
+      );
+
+
+  # ----------------------------------------------------------
+  # TikTok：robots.txt 可达性
+  # ----------------------------------------------------------
+
+  tile-zika-tiktok:
+    interval: 86400
+    payload: |
+
+      var start = Date.now();
+
+      $httpClient.get(
+        "https://www.tiktok.com/robots.txt",
+        function(error, response, data) {
+
+          var ms = Date.now() - start;
+
+          if (
+            !error &&
+            response &&
+            response.status >= 200 &&
+            response.status < 400
+          ) {
+
+            $done({
+              icon: "checkmark",
+              content:
+                "✓ 可用\n" +
+                "延迟 · " + ms + "ms"
+            });
+
+          } else {
+
+            $done({
+              icon: "xmark",
+              content: "✕ 不可用"
+            });
+
+          }
+        }
+      );
