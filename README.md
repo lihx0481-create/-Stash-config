@@ -2,6 +2,8 @@
 
 Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合。
 
+![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?style=flat) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?style=flat) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?style=flat) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?style=flat)
+
 ![Stash Network Diagnostic](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/copy_DBB6470D-277A-44D3-9CDD-8EDCC0AC8DFC.GIF)
 
 ---
@@ -63,6 +65,12 @@ Zika 自维护的 Stash 配置、复写、规则集与网络检测工具集合�
 ---
 
 ## 📌 更新记录
+
+### 2026-12-05 · Stash 5.1.0
+
+- 整套配置重构上线（订阅版＋手动版）
+- DNS 改 follow-rule 真防泄漏设计
+- 订阅版新增国家地区分组
 
 持续维护中：
 
