@@ -1,3 +1,7 @@
+name: Zika Panel
+desc: 服务可用性与解锁检测面板 · 适配 Stash 5.1.0
+author: zika
+
 # ============================================================
 # Zika Panel
 # Stash 折叠面板 · 第三方服务可用性检测
@@ -20,7 +24,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-exit
-    interval: 3600
     title: "出口信息"
     content: "检测中..."
     icon: "globe.americas.fill"
@@ -33,7 +36,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-dns
-    interval: 86400
     title: "DNS 检测"
     content: "检测中..."
     icon: "network.badge.shield.half.filled"
@@ -46,7 +48,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-chatgpt
-    interval: 86400
     title: "ChatGPT"
     content: "检测中..."
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openai-light.png"
@@ -60,7 +61,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-claude
-    interval: 86400
     title: "Claude"
     content: "检测中..."
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/claude-light.png"
@@ -74,7 +74,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-gemini
-    interval: 86400
     title: "Gemini"
     content: "检测中..."
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/google-gemini-light.png"
@@ -88,7 +87,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-netflix
-    interval: 604800
     title: "Netflix"
     content: "检测中..."
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/netflix-light.png"
@@ -102,7 +100,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-youtube
-    interval: 86400
     title: "YouTube"
     content: "检测中..."
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/youtube-light.png"
@@ -116,7 +113,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-disney
-    interval: 604800
     title: "Disney+"
     content: "检测中..."
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/disney-plus-light.png"
@@ -130,7 +126,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-tiktok
-    interval: 86400
     title: "TikTok"
     content: "检测中..."
     icon: "https://raw.githubusercontent.com/selfhst/icons/main/png/tiktok-light.png"
@@ -143,7 +138,6 @@ tiles:
   # ----------------------------------------------------------
 
   - name: tile-zika-instagram
-    interval: 86400
     title: "Instagram"
     content: "检测中..."
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/instagram-light.png"
@@ -163,7 +157,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-exit:
-    interval: 3600
     payload: |
 
       $httpClient.get(
@@ -215,7 +208,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-dns:
-    interval: 86400
     payload: |
 
       var start = Date.now();
@@ -314,7 +306,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-chatgpt:
-    interval: 86400
     payload: |
 
       var start = Date.now();
@@ -377,7 +368,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-claude:
-    interval: 86400
     payload: |
 
       var start = Date.now();
@@ -440,7 +430,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-gemini:
-    interval: 86400
     payload: |
       var start = Date.now();
 
@@ -528,7 +517,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-netflix:
-    interval: 604800
     payload: |
 
       var start = Date.now();
@@ -585,7 +573,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-youtube:
-    interval: 86400
     payload: |
 
       var start = Date.now();
@@ -625,7 +612,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-disney:
-    interval: 604800
     payload: |
       var start = Date.now();
 
@@ -794,7 +780,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-tiktok:
-    interval: 86400
     payload: |
       var start = Date.now();
 
@@ -884,7 +869,6 @@ script-providers:
   # ----------------------------------------------------------
 
   tile-zika-instagram:
-    interval: 86400
     payload: |
       var start = Date.now();
 
