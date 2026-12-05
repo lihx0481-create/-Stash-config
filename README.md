@@ -169,7 +169,7 @@ Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广
 Zika 自维护的斗鱼去广告规则，针对优量汇 SDK 投放通道，不处理斗鱼业务接口
 
 **▶️ YouTube** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/YouTube-No-Ads-Zika-2026.stoverride)<br>
-Zika 自维护的 YouTube 去广告覆写：自写脚本改写 youtubei 全接口 JSON 响应，删除广告字段与广告渲染节点，拦截广告统计回传与 initplayback 广告请求，字幕自动译简中；参数全部显式写死，不隐藏任何按钮，不做域名级拦截
+Zika 自维护的 YouTube 去广告覆写：脚本按 youtubei 接口的 protobuf 消息结构解码响应，清除播放器广告投放与广告槽、信息流与搜索与 Shorts 中的广告条目，并拦截广告统计回传与 initplayback 广告请求。参数全部显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮；captionLang、lyricLang 为 zh-Hans，字幕自动译简中。不做域名级拦截
 
 **🎮 Twitch** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Twitch-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
@@ -278,6 +278,12 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 ---
 
 ## 📌 更新记录
+
+### 2026-12-06 · Spotify / YouTube 脚本重做
+
+- Spotify 与 YouTube 两个覆写的脚本按实测有效的处理方式重做：Spotify 账户属性改写改为按 protobuf 消息结构解码后写入完整 Premium 属性键集（含动态生成的订阅到期日）；YouTube 改为按 protobuf 结构解码 youtubei 响应，清除播放器广告投放与广告槽、信息流与搜索与 Shorts 中的广告条目
+- 两个覆写的脚本文件均改用新文件名（-v2），避免 Stash 的脚本缓存继续使用旧版
+- YouTube 参数不变：blockUpload、blockImmersive、blockShorts 均为 false，字幕自动译简中
 
 ### 2026-12-06 · YouTube 覆写升级
 
