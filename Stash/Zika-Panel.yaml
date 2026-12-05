@@ -444,6 +444,19 @@ script-providers:
     payload: |
       var start = Date.now();
 
+      var CC2 = {
+        "USA": "US", "CAN": "CA", "GBR": "GB", "JPN": "JP", "KOR": "KR",
+        "AUS": "AU", "DEU": "DE", "FRA": "FR", "SGP": "SG", "TWN": "TW",
+        "HKG": "HK", "CHN": "CN", "IND": "IN", "BRA": "BR", "MEX": "MX",
+        "NLD": "NL", "CHE": "CH", "ITA": "IT", "ESP": "ES", "SWE": "SE",
+        "NOR": "NO", "DNK": "DK", "FIN": "FI", "NZL": "NZ", "IRL": "IE",
+        "PRT": "PT", "AUT": "AT", "BEL": "BE", "POL": "PL", "RUS": "RU",
+        "UKR": "UA", "TUR": "TR", "ZAF": "ZA", "ARE": "AE", "SAU": "SA",
+        "ISR": "IL", "THA": "TH", "VNM": "VN", "IDN": "ID", "MYS": "MY",
+        "PHL": "PH", "ARG": "AR", "CHL": "CL", "COL": "CO", "PER": "PE",
+        "EGY": "EG", "NGA": "NG", "KEN": "KE"
+      };
+
       $httpClient.get(
         {
           url: "https://gemini.google.com",
@@ -479,9 +492,11 @@ script-providers:
 
           if (m) {
 
+            var code = CC2[m[1]] || m[1];
+
             $done({
               content:
-                "可用 · " + m[1] + "\n" +
+                "可用 · " + code + "\n" +
                 "延迟 · " + ms + "ms"
             });
 
