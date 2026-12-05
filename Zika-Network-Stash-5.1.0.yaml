@@ -19,6 +19,7 @@
 # 换成你自己的订阅链接即可，节点会从订阅自动拉取；
 # 手动选择 / 自动选择 / Meta / Google 等分组都走这份订阅，
 # 不需要再手动添加任何节点。
+# 地区组按节点名关键词自动筛选订阅节点（filter），节点命名不含地区关键词的不会进地区组，用手动选择/自动选择兜底。
 # ================================================================
 name: Stash 配置模板 · 订阅版（DNS 防泄漏）5.1.0
 mode: rule
@@ -304,6 +305,14 @@ proxy-groups:
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: 手动选择
     type: select
     use:
@@ -312,6 +321,70 @@ proxy-groups:
     type: url-test
     use:
       - 订阅节点
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇭🇰 香港节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(港|HK|Hong Kong|🇭🇰)"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇹🇼 台湾节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(台|TW|Taiwan|🇹🇼)"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇯🇵 日本节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(日|JP|Japan|🇯🇵)"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇰🇷 韩国节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(韩|KR|Korea|🇰🇷)"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇸🇬 新加坡节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(新加坡|狮城|SG|Singapore|🇸🇬)"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇺🇸 美国节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(美|US|USA|America|🇺🇸)"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇨🇦 加拿大节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(加拿大|CA|Canada|🇨🇦)"
+    url: https://www.gstatic.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇬🇧 英国节点
+    type: url-test
+    use:
+      - 订阅节点
+    filter: "(?i)(英|UK|Britain|🇬🇧)"
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -330,52 +403,132 @@ proxy-groups:
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: YouTube
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: Github
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: Telegram
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: TikTok
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: Netflix
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: Wallet
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: Steam
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: Apple
     type: select
     proxies:
       - 手动选择
       - 自动选择
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: Microsoft
     type: select
     proxies:
       - 手动选择
       - 自动选择
       - DIRECT
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
   - name: HTTPDNS
     type: select
     proxies:
@@ -395,6 +548,14 @@ proxy-groups:
       - 手动选择
       - 自动选择
       - DIRECT
+      - 🇭🇰 香港节点
+      - 🇹🇼 台湾节点
+      - 🇯🇵 日本节点
+      - 🇰🇷 韩国节点
+      - 🇸🇬 新加坡节点
+      - 🇺🇸 美国节点
+      - 🇨🇦 加拿大节点
+      - 🇬🇧 英国节点
 
 rule-providers:
   ads-all:
