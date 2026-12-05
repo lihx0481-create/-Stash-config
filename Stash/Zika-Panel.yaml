@@ -52,6 +52,7 @@ tiles:
     content: "检测中..."
     icon: "waveform.path.ecg"
     backgroundColor: "#FFFFFF24"
+    url: "https://ippure.com"
 
 
   # ----------------------------------------------------------
