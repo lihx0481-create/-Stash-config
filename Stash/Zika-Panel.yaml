@@ -25,6 +25,7 @@ tiles:
     content: "检测中..."
     icon: "globe.americas.fill"
     backgroundColor: "#FFFFFF24"
+    url: "https://ipinfo.io"
 
 
   # ----------------------------------------------------------
@@ -51,6 +52,7 @@ tiles:
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/openai-light.png"
     backgroundColor: "#76A89B"
     collapsed: true
+    url: "https://chatgpt.com"
 
 
   # ----------------------------------------------------------
@@ -64,6 +66,7 @@ tiles:
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/claude-light.png"
     backgroundColor: "#D97757"
     collapsed: true
+    url: "https://claude.ai"
 
 
   # ----------------------------------------------------------
@@ -77,6 +80,7 @@ tiles:
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/google-gemini-light.png"
     backgroundColor: "#4796E3"
     collapsed: true
+    url: "https://gemini.google.com"
 
 
   # ----------------------------------------------------------
@@ -90,6 +94,7 @@ tiles:
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/netflix-light.png"
     backgroundColor: "#E50914"
     collapsed: true
+    url: "https://www.netflix.com"
 
 
   # ----------------------------------------------------------
@@ -103,6 +108,7 @@ tiles:
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/youtube-light.png"
     backgroundColor: "#FF0000"
     collapsed: true
+    url: "https://www.youtube.com"
 
 
   # ----------------------------------------------------------
@@ -116,6 +122,7 @@ tiles:
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/disney-plus-light.png"
     backgroundColor: "#0C1B33"
     collapsed: true
+    url: "https://www.disneyplus.com"
 
 
   # ----------------------------------------------------------
@@ -129,6 +136,7 @@ tiles:
     icon: "https://raw.githubusercontent.com/selfhst/icons/main/png/tiktok-light.png"
     backgroundColor: "#000000"
     collapsed: true
+    url: "https://www.tiktok.com"
 
   # ----------------------------------------------------------
   # Instagram
@@ -141,6 +149,7 @@ tiles:
     icon: "https://cdn.jsdelivr.net/gh/selfhst/icons/png/instagram-light.png"
     backgroundColor: "#E1306C"
     collapsed: true
+    url: "https://www.instagram.com"
 
 
 # ============================================================
