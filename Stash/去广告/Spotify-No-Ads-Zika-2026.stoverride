@@ -43,7 +43,6 @@ http:
       type: response
       require-body: true
       binary-mode: true
-      max-size: 0
       timeout: 10
 
     # 搜索/浏览页广告段过滤
@@ -52,7 +51,6 @@ http:
       type: response
       require-body: true
       binary-mode: true
-      max-size: 0
       timeout: 10
 
     # 首页广告段过滤
@@ -61,7 +59,6 @@ http:
       type: response
       require-body: true
       binary-mode: true
-      max-size: 0
       timeout: 10
 
     # 滚动流广告段过滤
@@ -70,7 +67,6 @@ http:
       type: response
       require-body: true
       binary-mode: true
-      max-size: 0
       timeout: 10
 
     # gabo 事件回传本地应答
