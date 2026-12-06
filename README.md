@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/copy_DBB6470D-277A-44D3-9CDD-8EDCC0AC8DFC.GIF" width="720" alt="Stash Network Diagnostic">
+<img src="https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/assets/image.GIF" width="720" alt="Zika Nexus">
 
 ![Zika Nexus · Stash 配置中心](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/assets/banner.svg)
 
