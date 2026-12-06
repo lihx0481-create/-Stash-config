@@ -1,12 +1,12 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/copy_DBB6470D-277A-44D3-9CDD-8EDCC0AC8DFC.GIF" width="720" alt="Stash Network Diagnostic">
+
 ![Zika Nexus · Stash 配置中心](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/assets/banner.svg)
 
 ![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?color=A16207&style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?color=1E293B&style=flat-square)
 
 Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网络检测面板集合。
-
-<img src="https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/copy_DBB6470D-277A-44D3-9CDD-8EDCC0AC8DFC.GIF" width="720" alt="Stash Network Diagnostic">
 
 </div>
 
