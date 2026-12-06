@@ -279,33 +279,6 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 ## 📌 更新记录
 
-### 2026-12-06 · Spotify 覆写对齐重建
-
-- Spotify 覆写的配置改写脚本按实测有效的处理方式整体对齐重建：改写范围从 bootstrap/customize 扩展到 remote-config 与 nebula 两个配置刷新接口，四个接口统一由同一脚本按路径分路处理；配置改写改为整份 Premium 配置快照替换（按客户端版本自动选档），并同步修正账户属性表
-- 覆写绑定逐项对齐：补齐配置刷新接口的脚本绑定，修正一条删请求头规则的尾部锚点，信息流脚本的匹配形态同步对齐
-- 脚本文件改用新文件名（-v3），避免 Stash 的脚本缓存继续使用旧版
-
-### 2026-12-06 · Spotify / YouTube 脚本重做
-
-- Spotify 与 YouTube 两个覆写的脚本按实测有效的处理方式重做：Spotify 账户属性改写改为按 protobuf 消息结构解码后写入完整 Premium 属性键集（含动态生成的订阅到期日）；YouTube 改为按 protobuf 结构解码 youtubei 响应，清除播放器广告投放与广告槽、信息流与搜索与 Shorts 中的广告条目
-- 两个覆写的脚本文件均改用新文件名（-v2），避免 Stash 的脚本缓存继续使用旧版
-- YouTube 参数不变：blockUpload、blockImmersive、blockShorts 均为 false，字幕自动译简中
-
-### 2026-12-06 · YouTube 覆写升级
-
-- YouTube 覆写由播放器 jq 版升级为全接口脚本版：自写脚本改写 youtubei 八类接口（browse / next / player / search / reel / guide / get_setting / get_watch）的 JSON 响应，删除广告字段与广告渲染节点，拦截广告统计回传与 initplayback 广告请求，字幕自动译简中
-- 全部参数显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮
-- 脚本自托管于 Stash/Scripts/（youtube-remove-ads）
-
-### 2026-12-06 · Bilibili 脚本自托管
-
-- Bilibili 覆写的直播间网页脚本改为自写并自托管于 Stash/Scripts/（bilibili-live）：直播间网页版自动切最高画质，覆写不再依赖任何外部脚本
-
-### 2026-12-06 · Spotify 覆写升级
-
-- Spotify 覆写由域名版升级为部分解锁 Premium + 去广告：自写脚本改写 bootstrap/customize 账户属性，过滤首页/搜索/滚动流广告段，新增 Premium 校验拦截与 QUIC 拦截
-- 脚本自托管于 Stash/Scripts/（spotify-proto / spotify-feed / spotify-gabo / spotify-json）
-
 ### 2026-12-05 · Stash 5.1.0
 
 - 整套配置重构上线（订阅版＋手动版）
