@@ -1,50 +1,33 @@
 <div align="center">
 
-# 🚀 Zika Nexus · Stash 配置中心
+![Zika Nexus · Stash 配置中心](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/assets/banner.svg)
+
+![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?color=A16207&style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?color=1E293B&style=flat-square)
 
 Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网络检测面板集合。
 
-![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?style=flat-square)
-
-![Stash Network Diagnostic](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/copy_DBB6470D-277A-44D3-9CDD-8EDCC0AC8DFC.GIF)
+<img src="https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/copy_DBB6470D-277A-44D3-9CDD-8EDCC0AC8DFC.GIF" width="720" alt="Stash Network Diagnostic">
 
 </div>
 
 <div align="center">
 
-[📦 配置文件](#-配置文件) · [✨ 通用特性](#-通用特性) · [📊 面板](#-面板) · [🧭 分流规则集](#-分流规则集) · [🚫 去广告](#-去广告) · [📌 更新记录](#-更新记录) · [🧩 Zika 自维护原则](#-zika-自维护原则)
+[🚀 配置](#-配置) · [📊 面板](#-面板) · [🧭 分流规则集](#-分流规则集) · [🚫 去广告](#-去广告) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
 
 </div>
 
 ---
 
-## 📦 配置文件
+## 🚀 配置
 
-### 📡 订阅版 · Stash 5.1.0
-
-填入自己的订阅链接即可使用；按服务分流，并按国家地区自动分组，DNS 为 follow-rule 真防泄漏设计。
-
-👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml)
-
-### 🖥️ 手动版 · Stash 5.1.0
-
-在配置文件里手动填写自己的节点（适合自建节点），不使用订阅、不使用国家策略组。
-
-👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml)
-
----
-
-## ✨ 通用特性
-
-`🇨🇳 中国大陆域名与 IP 直连` · `🌎 国际服务分流` · `🍎 Apple 服务与 APNs 推送分流` · `🌐 DNS 分流与防泄漏（follow-rule）` · `🚫 QUIC 拦截（非国内 UDP 443 默认 REJECT）` · `📊 网络检测面板（Zika Panel）`
+| 版本 | 适合谁 | 入口 |
+| --- | --- | --- |
+| 📡 Stash 5.1.0 | 填入自己的订阅链接，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
+| 🖥️ Stash 5.1.0 | 手动填写自己的节点，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
 
 ---
 
 ## 📊 面板
-
-Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1.0。检测均走当前代理出口、按正在使用的节点实时判断，结果反映出口视角；每个格子独立检测，单个失败不影响其他格子；点击格子可跳转对应服务，IP 健康格子点击跳转 IPPure 深查。
-
-格子：出口信息、DNS 检测、IP 健康、ChatGPT、Claude、Gemini、Netflix、YouTube、Disney+、TikTok、Instagram
 
 - 📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
 - 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
@@ -55,27 +38,11 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 - 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
 - 🩺 **节点健康**：[IPPure](https://ippure.com)
 
-<details>
-<summary><strong>面板真实性说明（点开看）</strong></summary>
-
-<br>
-
-本项目只显示实际请求、实际检测以及实际存在的数据。
-
-- DNS 查询成功 ≠ DNS 无泄漏
-- WebRTC 服务可访问 ≠ WebRTC 无泄漏
-
-因此 DNS 和 WebRTC 检测均保留「手动检测」方式。无法可靠检测的项目不会伪造结果。
-
-检测结果受当前网络、节点、DNS 和目标服务器影响，仅代表检测时的实际状态。
-
-</details>
-
 ---
 
 ## 🧭 分流规则集
 
-Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，均为从自有配置、上游原始数据与官方域名自行筛选整理，引用时在配置里以 rule-providers 指向本仓库地址即可。
+引用时以 rule-providers 指向本仓库地址即可。每份适合什么、怎么用，见底部 [📖 说明](#-说明) 里的「规则集说明」。
 
 <details>
 <summary><strong>🌍 国外服务（19 个）</strong></summary>
@@ -134,7 +101,7 @@ Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，均为�
 
 ## 🚫 去广告
 
-以下为 Zika 自维护的去广告覆写，按分类折叠，点击分类展开，点「一键导入」即可直接装进 Stash：
+Zika 自维护的去广告覆写，按分类折叠，点击分类展开，点「一键导入」即可直接装进 Stash：
 
 <details>
 <summary><strong>🎬 视频娱乐（11 个）</strong></summary>
@@ -160,7 +127,7 @@ Zika 自维护的红果短剧广告过滤规则｜开屏、插播、全屏、信
 Zika 自维护的抖音去广告规则
 
 **⚡ 快手** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Kuaishou-No-Ads-Zika.stoverride)<br>
-Zika 自维护的快手去广告规则，拦截明确广告请求及广告素材，避免影响正常视频、直播与内容加载
+Zika 自维护的快手去广告规则，只拦截明确的广告请求与素材，不影响正常视频与直播
 
 **🐯 虎牙直播** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Huya-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广告素材接口与广告监测上报，不处理拉流与业务接口
@@ -169,7 +136,7 @@ Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广
 Zika 自维护的斗鱼去广告规则，针对优量汇 SDK 投放通道，不处理斗鱼业务接口
 
 **▶️ YouTube** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/YouTube-No-Ads-Zika-2026.stoverride)<br>
-Zika 自维护的 YouTube 去广告覆写：脚本按 youtubei 接口的 protobuf 消息结构解码响应，清除播放器广告投放与广告槽、信息流与搜索与 Shorts 中的广告条目，并拦截广告统计回传与 initplayback 广告请求。参数全部显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮；captionLang、lyricLang 为 zh-Hans，字幕自动译简中。不做域名级拦截
+Zika 自维护的 YouTube 去广告覆写：清除播放器、信息流、搜索与 Shorts 中的广告，拦截广告统计回传与 initplayback 广告请求；不隐藏任何按钮，字幕自动译简中，不做域名级拦截
 
 **🎮 Twitch** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Twitch-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
@@ -212,13 +179,13 @@ Zika 自维护的知乎去广告规则｜开屏优先
 Zika 自维护的今日头条广告拦截规则
 
 **📰 网易新闻** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NeteaseNews-No-Ads-Zika.stoverride)<br>
-Zika 自维护的网易新闻去广告规则，拦截已识别的广告投放请求，尽量避免影响新闻、视频及正常内容加载
+Zika 自维护的网易新闻去广告规则，只拦截已识别的广告投放请求，不影响新闻与视频内容
 
 **🏮 百度贴吧** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Tieba-No-Ads-Zika.stoverride)<br>
 Zika 自维护的百度贴吧 2026 去广告规则，优先处理开屏、Feed 广告及明确广告请求
 
 **🎬 豆瓣** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douban-No-Ads-Zika.stoverride)<br>
-Zika 自维护的豆瓣去广告规则，拦截已确认的广告请求，尽量避免影响正常内容、评论、电影及小组功能
+Zika 自维护的豆瓣去广告规则，只拦截已确认的广告请求，不影响内容、评论、电影与小组功能
 
 **💬 微信** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/WeChat-Zika-2026.stoverride)<br>
 Zika 自维护｜微信朋友圈与小程序广告过滤｜2026
@@ -230,7 +197,7 @@ Zika 自维护的酷安去广告规则，只处理联盟 SDK 的广告接口，�
 Zika 自维护的 NGA 去广告规则，只处理已有实证的联盟广告接口，论坛内容域不做处理
 
 **💜 Soul** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Soul-No-Ads-Zika-2026.stoverride)<br>
-Zika 自维护的 Soul 去广告规则，拦截已确认的 Soul 自有广告域名与广告接口，避免影响广场、聊天等正常功能
+Zika 自维护的 Soul 去广告规则，只拦截已确认的自有广告域名与接口，不影响广场、聊天等功能
 
 **𝕏 X** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/X-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 X 去广告规则，仅适用于浏览器 / PWA 打开的 x.com；原生 App 存在证书锁定，对其无效
@@ -295,16 +262,119 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 持续维护中：
 
-- Stash 配置（订阅版 / 手动版）
+- Stash 配置（订阅 / 自建）
 - 去广告复写（33 个）
 - 国内流量直连分流（两份配置内置规则）
 - 检测链接整理（DNS / WebRTC / 节点健康，均为外部站点）
 
 ---
 
-## 🧩 Zika 自维护原则
+## 📖 说明
 
-- 自己维护，自己测试
-- 不伪造检测结果，不隐藏未知问题
-- 规则尽量针对实际请求编写
-- 保持配置结构清晰
+**通用特性**
+
+`🇨🇳 中国大陆域名与 IP 直连` · `🌎 国际服务分流` · `🍎 Apple 服务与 APNs 推送分流` · `🌐 DNS 分流与防泄漏（follow-rule）` · `🚫 QUIC 拦截（非国内 UDP 443 默认 REJECT）` · `📊 网络检测面板（Zika Panel）`
+
+<details>
+<summary><strong>通用特性逐条说明（点开看）</strong></summary>
+
+<br>
+
+- 🇨🇳 中国大陆域名与 IP 直连：国内域名与 IP 段走直连，不绕代理节点
+- 🌎 国际服务分流：国外服务按服务各自成组，分别选择出口策略
+- 🍎 Apple 服务与 APNs 推送分流：苹果服务与系统推送单独分流，推送不中断
+- 🌐 DNS 分流与防泄漏（follow-rule）：DNS 解析跟随分流规则走，国内域名用国内解析、国外域名用国外解析，不经本地运营商 DNS
+- 🚫 QUIC 拦截：非国内 UDP 443 默认 REJECT，防止 QUIC 流量绕过分流规则
+- 📊 网络检测面板（Zika Panel）：折叠面板实时检测当前出口状态与第三方服务可用性
+
+</details>
+
+**配置说明**
+
+订阅版：填入自己的订阅链接即可使用；按服务分流，并按国家地区自动分组，DNS 为 follow-rule 真防泄漏设计。适合已经有订阅、想导入后直接用的人。
+
+手动版：在配置文件里手动填写自己的节点（适合自建节点），不使用订阅、不使用国家策略组。节点信息直接写在配置文件里，适合节点固定、不想依赖订阅链接的人。
+
+两个版本共用同一套分流规则与 DNS 防泄漏设计，区别只在节点来源。
+
+**规则集说明**
+
+Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，由自有配置、上游原始数据与官方域名筛选整理。其中：国外服务 19 份（Meta、Google 为全量版，各含域名与 IP 两份）、国内直连 8 份、广告与隐私 4 份。内容只来自三类来源：自己配置里已有的名单、上游原始数据（MetaCubeX geosite / geoip）自己筛选、各服务官方域名。
+
+用法都一样：在配置里以 rule-providers 引用，再挂到对应策略组——国外服务挂代理出口、国内挂直连、广告类挂 REJECT。每份的用途：
+
+<details>
+<summary><strong>规则集逐份说明（点开看）</strong></summary>
+
+<br>
+
+**国外服务（19 份）**
+
+- **Meta.list**：Meta 全家桶（Facebook、Instagram、WhatsApp 等）域名，与 MetaIP 配套用
+- **MetaIP.list**：Meta 的 IP 段，补上直接以 IP 访问 Meta 的情况
+- **Google.list**：Google 全系服务域名，与 GoogleIP 配套用
+- **GoogleIP.list**：Google 的 IP 段，配合 Google.list
+- **AI.list**：AI 服务合集，不想细分时用这一份即可
+- **OpenAI.list**：OpenAI / ChatGPT 专用，只想单独分流 ChatGPT 时用
+- **Claude.list**：Claude 专用
+- **YouTube.list**：YouTube 域名，挂流媒体出口
+- **Netflix.list**：Netflix 域名
+- **DisneyPlus.list**：Disney+ 域名
+- **TikTok.list**：TikTok 国际版域名
+- **Telegram.list**：Telegram 域名
+- **TelegramIP.list**：Telegram 的 IP 段，配合 Telegram.list
+- **Github.list**：GitHub 域名
+- **Apple.list**：苹果国外服务域名（App Store、iCloud 等）
+- **Microsoft.list**：微软国外服务域名
+- **Steam.list**：Steam 国际版域名
+- **PayPal.list**：PayPal 域名
+- **Crypto.list**：加密货币相关站点域名
+
+**国内直连（8 份）**
+
+- **ChinaDomain.list**：中国大陆域名合集，判断直连的主力
+- **ChinaIP.list**：中国大陆 IP 段，配合 ChinaDomain 一起判直连
+- **Douyin.list**：抖音相关域名，直连用
+- **AppleCN.list**：苹果国内服务域名，直连
+- **MicrosoftCN.list**：微软国内服务域名，直连
+- **SteamCN.list**：Steam 国内域名，直连
+- **LanDomain.list**：局域网与本地域名（路由器、家里设备等），直连
+- **LanIP.list**：局域网 IP 段，直连
+
+**基础与兜底（4 份）**
+
+- **Global.list**：国外兜底合集，没被前面规则命中的国外流量走这一份
+- **HTTPDNS.list**：常见 HTTPDNS 域名，防止 App 用 HTTPDNS 绕过分流
+- **APNs.list**：苹果推送 APNs 专用域名，保障推送分流
+- **AntiADSupplement.list**：去广告补充域名，在覆写之外再加一层域名级拦截
+
+</details>
+
+**面板说明**
+
+Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1.0。检测走当前代理出口、按正在使用的节点实时判断，结果为出口视角；每个格子独立检测、互不影响，点击格子可跳转对应服务，IP 健康格子点击跳转 IPPure 深查。
+
+格子：出口信息、DNS 检测、IP 健康、ChatGPT、Claude、Gemini、Netflix、YouTube、Disney+、TikTok、Instagram
+
+其中 IP 健康格子会动态查询当前出口 IP 的类型与黑名单收录情况，换节点后测的就是新出口；Disney+、TikTok 等格子做的是真实解锁检测，而不是简单的网页能不能打开。
+
+<details>
+<summary><strong>面板真实性说明（点开看）</strong></summary>
+
+<br>
+
+本项目只显示实际检测到的数据，不伪造结果。
+
+- DNS 查询成功 ≠ DNS 无泄漏
+- WebRTC 服务可访问 ≠ WebRTC 无泄漏
+
+因此 DNS 和 WebRTC 均保留「手动检测」方式。检测结果受当前网络、节点、DNS 与目标服务器影响，仅代表检测时的实际状态。
+
+</details>
+
+**自维护原则**
+
+- 自己维护，自己测试：配置与规则先在自己的设备上实测通过，再更新到仓库
+- 不伪造检测结果，不隐藏未知问题：面板只显示实际检测到的数据，测不准的如实标注
+- 规则尽量针对实际请求编写：按真实请求与官方域名整理，不整段套用现成规则
+- 保持配置结构清晰：分组与命名保持清楚，方便长期维护
