@@ -204,7 +204,7 @@
     },
     {
       "name": "ChatGPT·透明",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chatgpt-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png"
     },
     {
       "name": "YouTube·透明",
@@ -212,7 +212,7 @@
     },
     {
       "name": "GitHub·透明",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph-v2.png"
     },
     {
       "name": "Telegram·透明",
@@ -220,7 +220,7 @@
     },
     {
       "name": "TikTok·透明",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tiktok-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tiktok-glyph-v2.png"
     },
     {
       "name": "Netflix·透明",
@@ -228,7 +228,7 @@
     },
     {
       "name": "Steam·透明",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/steam-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/steam-glyph-v2.png"
     },
     {
       "name": "Facebook·透明",
@@ -256,15 +256,15 @@
     },
     {
       "name": "OKX·透明",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/okx-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/okx-glyph-v2.png"
     },
     {
       "name": "X·透明",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/x-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/x-glyph-v2.png"
     },
     {
       "name": "Apple·透明",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/apple-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/apple-glyph-v2.png"
     },
     {
       "name": "Microsoft·透明",
@@ -300,11 +300,11 @@
     },
     {
       "name": "Notion",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/notion-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/notion-glyph-v2.png"
     },
     {
       "name": "Slack",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/slack-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/slack-glyph-v2.png"
     },
     {
       "name": "Line",
@@ -320,7 +320,7 @@
     },
     {
       "name": "Patreon",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/patreon-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/patreon-glyph-v2.png"
     },
     {
       "name": "Perplexity",
@@ -396,7 +396,7 @@
     },
     {
       "name": "TIDAL",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tidal-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tidal-glyph-v2.png"
     },
     {
       "name": "Crunchyroll",
@@ -404,7 +404,7 @@
     },
     {
       "name": "Epic Games",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/epicgames-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/epicgames-glyph-v2.png"
     },
     {
       "name": "Xbox",
@@ -424,7 +424,7 @@
     },
     {
       "name": "Chrome",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/googlechrome-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/googlechrome-glyph-v2.png"
     },
     {
       "name": "Google Drive",
@@ -444,7 +444,7 @@
     },
     {
       "name": "Wikipedia",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wikipedia-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wikipedia-glyph-v2.png"
     },
     {
       "name": "Firefox",
@@ -600,111 +600,111 @@
     },
     {
       "name": "全球",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/globe-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/globe-glyph-v2.png"
     },
     {
       "name": "测速",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/speed-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/speed-glyph-v2.png"
     },
     {
       "name": "下载",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/download-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/download-glyph-v2.png"
     },
     {
       "name": "盾牌",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shield-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shield-glyph-v2.png"
     },
     {
       "name": "锁定",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/lock-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/lock-glyph-v2.png"
     },
     {
       "name": "解锁",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/unlock-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/unlock-glyph-v2.png"
     },
     {
       "name": "WiFi",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wifi-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wifi-glyph-v2.png"
     },
     {
       "name": "邮件",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/mail-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/mail-glyph-v2.png"
     },
     {
       "name": "音乐",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/music-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/music-glyph-v2.png"
     },
     {
       "name": "影视",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/film-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/film-glyph-v2.png"
     },
     {
       "name": "购物",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shopping-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shopping-glyph-v2.png"
     },
     {
       "name": "聊天",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chat-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chat-glyph-v2.png"
     },
     {
       "name": "服务器",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/server-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/server-glyph-v2.png"
     },
     {
       "name": "云",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/cloud-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/cloud-glyph-v2.png"
     },
     {
       "name": "指南针",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/compass-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/compass-glyph-v2.png"
     },
     {
       "name": "星标",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/star-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/star-glyph-v2.png"
     },
     {
       "name": "过滤",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/filter-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/filter-glyph-v2.png"
     },
     {
       "name": "拦截",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/reject-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/reject-glyph-v2.png"
     },
     {
       "name": "主页",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/home-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/home-glyph-v2.png"
     },
     {
       "name": "手机",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/phone-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/phone-glyph-v2.png"
     },
     {
       "name": "电视",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tv-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tv-glyph-v2.png"
     },
     {
       "name": "书本",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/book-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/book-glyph-v2.png"
     },
     {
       "name": "钱包",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wallet-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wallet-glyph-v2.png"
     },
     {
       "name": "目标",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/game-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/game-glyph-v2.png"
     },
     {
       "name": "代理",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/rocket-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/rocket-glyph-v2.png"
     },
     {
       "name": "直连",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/direct-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/direct-glyph-v2.png"
     },
     {
       "name": "兜底",
-      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/final-glyph.png?v=2"
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/final-glyph-v2.png"
     }
   ]
 }
