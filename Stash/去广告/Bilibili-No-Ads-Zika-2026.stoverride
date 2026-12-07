@@ -19,7 +19,7 @@ desc: |-
 
 category: 去广告
 
-icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/bilibili.png
+icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/bilibili.png
 
 http:
     mitm:
@@ -117,5 +117,5 @@ http:
 
 script-providers:
     bilibili:
-        url: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Scripts/bilibili-live.js
+        url: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Scripts/bilibili-live.js
         interval: 86400
