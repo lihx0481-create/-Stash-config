@@ -15,11 +15,11 @@
 #   5. STUN 端口（3478/3479/5349/19302）一律 REJECT，
 #      UDP 443 对非 CN 流量兜底 REJECT，堵 WebRTC / QUIC 泄漏。
 #
-# 使用方法（手动版，面向自建节点用户）：把 proxies 里
-# 的示例条目换成你自己的节点即可——协议不限，vless /
-# hysteria2 / trojan / socks5 等，按自己的节点信息填；
-# 手动选择 / 自动选择引用 proxies 里的节点，
-# 其余分组再引用这两个分组。
+# 使用方法（手动版，面向自建节点用户）：在 proxies 里
+# 添加你自己的节点即可——协议不限，vless / hysteria2 /
+# trojan / socks5 等，按自己的节点信息填；再把节点名
+# 加进手动选择 / 自动选择两个分组，其余分组引用这两个
+# 分组。未添加节点时全部分组默认 DIRECT，可直接导入。
 # ================================================================
 name: Stash 配置模板 · 手动版（DNS 防泄漏）5.1.0
 mode: rule
@@ -290,33 +290,9 @@ dns:
     - aqqmusic.tc.qq.com
     - music.migu.cn
 
-proxies:
-  - name: 节点1
-    type: socks5
-    server: proxy.example.com
-    port: 10001
-    username: username
-    password: password
-    udp: true
-  - name: 节点2
-    type: http
-    server: proxy.example.com
-    port: 10002
-    username: username
-    password: password
-  - name: 节点3
-    type: socks5
-    server: proxy2.example.com
-    port: 10003
-    username: username
-    password: password
-    udp: true
-  - name: 节点4
-    type: http
-    server: proxy2.example.com
-    port: 10004
-    username: username
-    password: password
+# 节点：在 proxies 里添加你自己的节点，并把节点名加进下方「手动选择」「自动选择」分组
+proxies: []
+
 proxy-groups:
   - name: 默认代理
     type: select
@@ -326,17 +302,11 @@ proxy-groups:
   - name: 手动选择
     type: select
     proxies:
-      - 节点1
-      - 节点2
-      - 节点3
-      - 节点4
+      - DIRECT
   - name: 自动选择
     type: url-test
     proxies:
-      - 节点1
-      - 节点2
-      - 节点3
-      - 节点4
+      - DIRECT
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
