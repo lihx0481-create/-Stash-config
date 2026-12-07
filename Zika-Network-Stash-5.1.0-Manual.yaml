@@ -17,9 +17,9 @@
 #
 # 使用方法（手动版，面向自建节点用户）：在 proxies 里
 # 添加你自己的节点即可——协议不限，vless / hysteria2 /
-# trojan / socks5 等，按自己的节点信息填；再把节点名
-# 加进手动选择 / 自动选择两个分组，其余分组引用这两个
-# 分组。未添加节点时全部分组默认 DIRECT，可直接导入。
+# trojan / socks5 等，按自己的节点信息填即可；
+# 手动选择 / 自动选择会自动包含 proxies 里的全部节点，
+# 其余分组引用这两个分组。默认走自动选择。
 # ================================================================
 name: Stash 配置模板 · 手动版（DNS 防泄漏）5.1.0
 mode: rule
@@ -290,23 +290,21 @@ dns:
     - aqqmusic.tc.qq.com
     - music.migu.cn
 
-# 节点：在 proxies 里添加你自己的节点，并把节点名加进下方「手动选择」「自动选择」分组
+# 节点：在 proxies 里添加你自己的节点，「手动选择」「自动选择」会自动包含全部节点
 proxies: []
 
 proxy-groups:
   - name: 默认代理
     type: select
     proxies:
-      - 手动选择
       - 自动选择
+      - 手动选择
   - name: 手动选择
     type: select
-    proxies:
-      - DIRECT
+    include-all: true
   - name: 自动选择
     type: url-test
-    proxies:
-      - DIRECT
+    include-all: true
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
