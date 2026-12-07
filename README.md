@@ -8,6 +8,8 @@
 
 Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网络检测面板集合。
 
+简体中文 | [English](./README_en.md)
+
 </div>
 
 <div align="center">
