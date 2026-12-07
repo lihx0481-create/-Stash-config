@@ -53,13 +53,13 @@ Zika 自维护的软件图标合集，图标取自各 App 在 App Store 的官�
 | Steam | `steam.png` |
 | Google | `google.png` |
 
-在 Stash 中添加整个图标集：打开 Stash → 图标集 → 添加图标集，粘贴图标集地址 `https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json`。
+在 Stash 中添加整个图标集：打开 Stash → 图标集 → 添加图标集，粘贴图标集地址 `https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/icons.json`。
 
-引用方式：`https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/<文件名>`
+引用方式：`https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/<文件名>`
 
 ## 透明底图标（128 个，文件名后缀 -glyph）
 
-引用方式：`https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/<文件名>`
+引用方式：`https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/<文件名>`
 
 - 品牌服务（70）：meta、google、chatgpt、youtube、github、telegram、tiktok、netflix、steam、facebook、instagram、claude、gemini、paypal、binance、okx、x、apple、microsoft、whatsapp、spotify、reddit、twitch、pinterest、zoom、dropbox、notion、slack、line、vimeo、soundcloud、patreon、perplexity、primevideo、wechat、weibo、bilibili、alipay、zhihu、baidu、netease-music、taobao、meituan、kuaishou、xiaohongshu、douban、appletv、applemusic、appstore、icloud、tidal、crunchyroll、epicgames、xbox、playstation、nintendo、gmail、googlechrome、googledrive、amazon、ebay、shopify、wikipedia、firefox、duckduckgo、brave、discord、linkedin、paramountplus
 - 国旗（32）：flag-hk、flag-tw、flag-jp、flag-kr、flag-sg、flag-us、flag-ca、flag-gb、flag-cn、flag-de、flag-fr、flag-au、flag-br、flag-in、flag-ru、flag-tr、flag-th、flag-my、flag-ph、flag-id、flag-vn、flag-nl、flag-es、flag-it、flag-ch、flag-se、flag-mx、flag-nz、flag-ae、flag-za、flag-eg、flag-ar
