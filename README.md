@@ -42,7 +42,7 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 
 ## 🎨 图标合集
 
-自维护的软件图标合集，共 48 个（33 个覆写应用 + 15 个常用服务），持续完善中。
+自维护的软件图标合集，共 176 个（48 个方形应用图标 + 128 个透明底图标），持续完善中。
 
 - 📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json)
 - 安装方式：打开 Stash → 图标集 → 添加图标集，粘贴上面的地址即可。
