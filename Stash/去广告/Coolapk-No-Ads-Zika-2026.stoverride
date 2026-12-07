@@ -1,6 +1,7 @@
 name: '酷安综合去广告 · Zika'
 desc: 'Zika 自维护的酷安去广告规则。酷安广告由穿山甲、优量汇等联盟 SDK 投放（酷安官方隐私政策），本覆写只处理联盟 SDK 的广告接口；酷安自有 API 的广告策略与初始化配置同接口下发，不做处理以免影响功能'
 author: 'zika'
+icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/coolapk.png'
 category: '去广告'
 
 http:
