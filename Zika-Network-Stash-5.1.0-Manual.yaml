@@ -295,17 +295,17 @@ proxies: []
 
 proxy-groups:
   - name: 默认代理
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/globe-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/globe-glyph-v2.png
     type: select
     proxies:
       - 自动选择
       - 手动选择
   - name: 手动选择
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/compass-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/compass-glyph-v2.png
     type: select
     include-all: true
   - name: 自动选择
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/speed-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/speed-glyph-v2.png
     type: url-test
     include-all: true
     url: https://www.gstatic.com/generate_204
@@ -324,7 +324,7 @@ proxy-groups:
       - 自动选择
       - 手动选择
   - name: AI
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chatgpt-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -336,7 +336,7 @@ proxy-groups:
       - 手动选择
       - 自动选择
   - name: Github
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -348,7 +348,7 @@ proxy-groups:
       - 手动选择
       - 自动选择
   - name: TikTok
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tiktok-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tiktok-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -360,13 +360,13 @@ proxy-groups:
       - 手动选择
       - 自动选择
   - name: Wallet
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wallet-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wallet-glyph-v2.png
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Steam
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/steam-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/steam-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -385,21 +385,21 @@ proxy-groups:
       - 自动选择
       - DIRECT
   - name: HTTPDNS
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/server-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/server-glyph-v2.png
     type: select
     proxies:
       - 默认代理
       - DIRECT
       - REJECT
   - name: AntiAD
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shield-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shield-glyph-v2.png
     type: select
     proxies:
       - REJECT
       - 默认代理
       - DIRECT
   - name: 漏网之鱼
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/final-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/final-glyph-v2.png
     type: select
     proxies:
       - 默认代理
