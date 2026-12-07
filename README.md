@@ -12,7 +12,7 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 
 <div align="center">
 
-[🚀 配置](#-配置) · [📊 面板](#-面板) · [🧭 分流规则集](#-分流规则集) · [🚫 去广告](#-去广告) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
+[🚀 配置](#-配置) · [📊 面板](#-面板) · [🎨 图标合集](#-图标合集) · [🧭 分流规则集](#-分流规则集) · [🚫 去广告](#-去广告) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
 
 </div>
 
@@ -37,6 +37,15 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 - 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
 - 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
 - 🩺 **节点健康**：[IPPure](https://ippure.com)
+
+---
+
+## 🎨 图标合集
+
+自维护的软件图标合集，共 48 个（33 个覆写应用 + 15 个常用服务），持续完善中。
+
+- 📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json)
+- 安装方式：打开 Stash → 图标集 → 添加图标集，粘贴上面的地址即可。
 
 ---
 
