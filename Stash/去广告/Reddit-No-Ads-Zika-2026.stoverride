@@ -1,7 +1,7 @@
 name: 'Reddit 综合去广告 · Zika'
 desc: 'Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中 promoted 标记的推广帖，并拦截第一方追踪上报。GraphQL 形态的信息流不在本覆写覆盖内'
 author: 'zika'
-icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/reddit.png'
+icon: 'https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/reddit.png'
 category: '去广告'
 
 http:
