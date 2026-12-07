@@ -1,6 +1,7 @@
 name: 'Spotify 部分解锁 Premium + 去广告 · Zika'
 desc: 'Zika 自维护。部分解锁 Premium + 去广告：对 bootstrap/customize 与 remote-config/nebula 配置接口的返回做 Premium 配置改写，过滤首页/搜索/滚动流的广告段，拦截广告投放、广告追踪与 Premium 校验接口。建议启用后重新登录 Spotify 再使用；音质「超高」由服务端控制，本覆写不支持'
 author: 'zika'
+icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/spotify.png'
 category: '去广告'
 
 rules:
