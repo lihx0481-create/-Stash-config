@@ -658,7 +658,7 @@ rule-providers:
     type: http
     behavior: domain
     format: text
-    url: https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-cryptocurrency.list
+    url: https://gcore.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@meta/geo/geosite/category-cryptocurrency.list
     interval: 86400
   microsoft:
     type: http
