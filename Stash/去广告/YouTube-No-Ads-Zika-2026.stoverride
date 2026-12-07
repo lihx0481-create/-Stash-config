@@ -1,6 +1,7 @@
 name: 'YouTube 综合去广告 · Zika'
 desc: 'Zika 自维护的 YouTube 去广告覆写：脚本（托管于本仓库）按 youtubei 接口的 protobuf 消息结构解码响应，清除播放器广告投放与广告槽、信息流与搜索与 Shorts 中的广告条目，并拦截广告统计回传与 initplayback 广告请求。参数全部显式写死：blockUpload、blockImmersive、blockShorts 均为 false，不隐藏任何按钮；captionLang、lyricLang 为 zh-Hans，字幕自动译简中。不做域名级拦截。服务端缝合广告（SSAI）不在本覆写处理范围'
 author: 'zika'
+icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/youtube.png'
 category: '去广告'
 
 http:
