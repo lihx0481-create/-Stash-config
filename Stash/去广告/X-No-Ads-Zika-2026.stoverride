@@ -1,7 +1,7 @@
 name: 'X（Twitter）综合去广告 · Zika'
 desc: 'Zika 自维护的 X 去广告规则。仅适用于浏览器 / PWA 打开的 x.com：过滤主页时间线响应中的推广条目。原生 App 存在证书锁定，本覆写对其无效'
 author: 'zika'
-icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/x.png'
+icon: 'https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/x.png'
 category: '去广告'
 
 http:
