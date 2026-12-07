@@ -1,7 +1,7 @@
 name: '京东综合去广告 · Zika'
 desc: '移除京东 App 已确认的广告、开屏及营销请求，尽量避免影响正常功能'
 author: 'zika'
-icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/jd.png'
+icon: 'https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/jd.png'
 category: '去广告'
 
 http:
