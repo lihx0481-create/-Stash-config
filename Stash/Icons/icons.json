@@ -1,0 +1,198 @@
+{
+  "name": "Zika 图标合集",
+  "description": "Zika 自维护图标合集：48 个软件与服务图标，取自各 App 在 App Store 的官方图标，512×512 PNG。",
+  "icons": [
+    {
+      "name": "高德地图",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/amap.png"
+    },
+    {
+      "name": "百度网盘",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/baidu-netdisk.png"
+    },
+    {
+      "name": "哔哩哔哩",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/bilibili.png"
+    },
+    {
+      "name": "酷安",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/coolapk.png"
+    },
+    {
+      "name": "豆瓣",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/douban.png"
+    },
+    {
+      "name": "抖音",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/douyin.png"
+    },
+    {
+      "name": "斗鱼",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/douyu.png"
+    },
+    {
+      "name": "虎牙",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/huya.png"
+    },
+    {
+      "name": "爱奇艺",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/iqiyi.png"
+    },
+    {
+      "name": "京东",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/jd.png"
+    },
+    {
+      "name": "快手",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/kuaishou.png"
+    },
+    {
+      "name": "美团",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/meituan.png"
+    },
+    {
+      "name": "NGA玩家社区",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/nga.png"
+    },
+    {
+      "name": "网易云音乐",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/netease-music.png"
+    },
+    {
+      "name": "网易新闻",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/netease-news.png"
+    },
+    {
+      "name": "拼多多",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/pinduoduo.png"
+    },
+    {
+      "name": "汽水音乐",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/qishui.png"
+    },
+    {
+      "name": "红果短剧",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/hongguo.png"
+    },
+    {
+      "name": "Soul",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/soul.png"
+    },
+    {
+      "name": "淘宝",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/taobao.png"
+    },
+    {
+      "name": "腾讯视频",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tencent-video.png"
+    },
+    {
+      "name": "百度贴吧",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tieba.png"
+    },
+    {
+      "name": "今日头条",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/toutiao.png"
+    },
+    {
+      "name": "微信",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wechat.png"
+    },
+    {
+      "name": "微博",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/weibo.png"
+    },
+    {
+      "name": "小红书",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/xiaohongshu.png"
+    },
+    {
+      "name": "优酷视频",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/youku.png"
+    },
+    {
+      "name": "知乎",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/zhihu.png"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/reddit.png"
+    },
+    {
+      "name": "Spotify",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/spotify.png"
+    },
+    {
+      "name": "Twitch",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/twitch.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/x.png"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/youtube.png"
+    },
+    {
+      "name": "ChatGPT",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chatgpt.png"
+    },
+    {
+      "name": "Claude",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/claude.png"
+    },
+    {
+      "name": "Google Gemini",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/gemini.png"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/facebook.png"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/instagram.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tiktok.png"
+    },
+    {
+      "name": "Netflix",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/netflix.png"
+    },
+    {
+      "name": "Disney+",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/disneyplus.png"
+    },
+    {
+      "name": "Telegram",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/telegram.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github.png"
+    },
+    {
+      "name": "PayPal",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/paypal.png"
+    },
+    {
+      "name": "Binance",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/binance.png"
+    },
+    {
+      "name": "OKX",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/okx.png"
+    },
+    {
+      "name": "Steam",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/steam.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/google.png"
+    }
+  ]
+}
