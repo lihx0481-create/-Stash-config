@@ -1,7 +1,7 @@
 name: 'Soul 综合去广告 · Zika'
 desc: 'Zika 自维护的 Soul 去广告规则，拦截已确认的 Soul 自有广告域名与广告接口，避免影响广场、聊天等正常功能'
 author: 'zika'
-icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/soul.png'
+icon: 'https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/soul.png'
 category: '去广告'
 
 http:
