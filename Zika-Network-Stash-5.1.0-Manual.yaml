@@ -295,111 +295,111 @@ proxies: []
 
 proxy-groups:
   - name: 默认代理
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/globe-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/globe-glyph-v2.png
     type: select
     proxies:
       - 自动选择
       - 手动选择
   - name: 手动选择
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/compass-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/compass-glyph-v2.png
     type: select
     include-all: true
   - name: 自动选择
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/speed-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/speed-glyph-v2.png
     type: url-test
     include-all: true
     url: https://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
   - name: Meta
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/meta-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/meta-glyph.png?v=2
     type: select
     proxies:
       - 自动选择
       - 手动选择
   - name: Google
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/google-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/google-glyph.png?v=2
     type: select
     proxies:
       - 自动选择
       - 手动选择
   - name: AI
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: YouTube
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/youtube-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/youtube-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Github
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph-v3.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/github-glyph-v3.png
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Telegram
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/telegram-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/telegram-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: TikTok
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tiktok-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/tiktok-glyph-v2.png
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Netflix
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/netflix-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/netflix-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Wallet
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wallet-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/wallet-glyph-v2.png
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Steam
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/steam-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/steam-glyph-v2.png
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Apple
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/apple-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/apple-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
       - 自动选择
   - name: Microsoft
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/microsoft-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/microsoft-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
       - 自动选择
       - DIRECT
   - name: HTTPDNS
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/server-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/server-glyph-v2.png
     type: select
     proxies:
       - 默认代理
       - DIRECT
       - REJECT
   - name: AntiAD
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shield-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/shield-glyph-v2.png
     type: select
     proxies:
       - REJECT
       - 默认代理
       - DIRECT
   - name: 漏网之鱼
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/final-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/final-glyph-v2.png
     type: select
     proxies:
       - 默认代理
