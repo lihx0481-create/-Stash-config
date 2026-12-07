@@ -1,6 +1,7 @@
 name: '知乎综合去广告 · Zika 2026'
 desc: 'Zika 自维护的知乎去广告规则｜开屏优先'
 author: 'zika'
+icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/zhihu.png'
 category: '去广告'
 
 http:
