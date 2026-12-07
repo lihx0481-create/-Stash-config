@@ -71,7 +71,6 @@ Zika 自维护的 YouTube 去广告覆写：清除播放器、信息流、搜索
 **🎮 Twitch** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Twitch-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
 
-
 </details>
 
 <details>
@@ -87,7 +86,6 @@ Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的
 
 **🎧 Spotify** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Spotify-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤信息流广告段、拦截广告投放与追踪接口；音质「超高」不支持
-
 
 </details>
 
@@ -135,7 +133,6 @@ Zika 自维护的 X 去广告规则，仅适用于浏览器 / PWA 打开的 x.co
 **👽 Reddit** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Reddit-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推广帖，并拦截第一方追踪上报
 
-
 </details>
 
 <details>
@@ -155,7 +152,6 @@ Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推�
 **🛍️ 拼多多** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Pinduoduo-No-Ads.stoverride)<br>
 移除拼多多 App 可直接拦截的广告请求
 
-
 </details>
 
 <details>
@@ -168,7 +164,6 @@ Zika 自维护的百度网盘去广告规则｜2026
 
 **📍 高德地图** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Amap-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的高德地图推广内容过滤规则｜2026
-
 
 </details>
 
@@ -235,14 +230,17 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 ## 📊 面板
 
-- 📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
-- 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
+📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
+
+安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
 
 **配套检测链接**
 
-- 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
-- 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
-- 🩺 **节点健康**：[IPPure](https://ippure.com)
+🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
+
+🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
+
+🩺 **节点健康**：[IPPure](https://ippure.com)
 
 ---
 
@@ -250,8 +248,9 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 自维护的软件图标合集，共 176 个（48 个方形应用图标 + 128 个透明底图标），持续完善中。
 
-- 📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json)
-- 安装方式：打开 Stash → 图标集 → 添加图标集，粘贴上面的地址即可。
+📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json)
+
+安装方式：打开 Stash → 图标集 → 添加图标集，粘贴上面的地址即可。
 
 ---
 
@@ -259,25 +258,35 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 ### 2026-12-07 · 图标合集上线
 
-- 新增自维护图标合集（Stash/Icons/），共 176 个图标
-- 48 个方形应用图标，覆盖全部去广告覆写应用与常用服务
-- 128 个透明底图标（品牌服务、圆形国旗与通用线条图标），已做浅色模式适配
-- 提供 icons.json，支持在 Stash 中一键导入整个图标集
-- 33 个去广告覆写与两份配置模板的策略组已全部换用自有图标
+新增自维护图标合集（Stash/Icons/），共 176 个图标
+
+48 个方形应用图标，覆盖全部去广告覆写应用与常用服务
+
+128 个透明底图标（品牌服务、圆形国旗与通用线条图标），已做浅色模式适配
+
+提供 icons.json，支持在 Stash 中一键导入整个图标集
+
+33 个去广告覆写与两份配置模板的策略组已全部换用自有图标
 
 ### 2026-12-05 · 去广告覆写修复与扩充
 
-- 修复 21 个已有覆写的 MITM 配套问题：补齐 http.mitm 名单、纠正 mitm 位置与格式、清理重复与冗余规则
-- 新增 10 个覆写：虎牙、斗鱼、酷安、NGA、Soul、YouTube、X、Reddit、Spotify、Twitch
-- 覆写总数增至 33 个
+修复 21 个已有覆写的 MITM 配套问题：补齐 http.mitm 名单、纠正 mitm 位置与格式、清理重复与冗余规则
+
+新增 10 个覆写：虎牙、斗鱼、酷安、NGA、Soul、YouTube、X、Reddit、Spotify、Twitch
+
+覆写总数增至 33 个
 
 ### 2026-12-05 · Stash 5.1.0
 
-- 整套配置重构上线（订阅版＋手动版）
-- DNS 改 follow-rule 真防泄漏设计
-- 订阅版新增国家地区分组
-- Zika 的折叠面板 Zika Panel 上线（出口信息、DNS 检测、IP 健康与第三方服务可用性检测）
-- 自建分流规则集 31 份上线（Stash/Rules/）
+整套配置重构上线（订阅版＋手动版）
+
+DNS 改 follow-rule 真防泄漏设计
+
+订阅版新增国家地区分组
+
+Zika 的折叠面板 Zika Panel 上线（出口信息、DNS 检测、IP 健康与第三方服务可用性检测）
+
+自建分流规则集 31 份上线（Stash/Rules/）
 
 ---
 
@@ -292,12 +301,17 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 <br>
 
-- 🇨🇳 中国大陆域名与 IP 直连：国内域名与 IP 段走直连，不绕代理节点
-- 🌎 国际服务分流：国外服务按服务各自成组，分别选择出口策略
-- 🍎 Apple 服务与 APNs 推送分流：苹果服务与系统推送单独分流，推送不中断
-- 🌐 DNS 分流与防泄漏（follow-rule）：DNS 解析跟随分流规则走，国内域名用国内解析、国外域名用国外解析，不经本地运营商 DNS
-- 🚫 QUIC 拦截：非国内 UDP 443 默认 REJECT，防止 QUIC 流量绕过分流规则
-- 📊 网络检测面板（Zika Panel）：折叠面板实时检测当前出口状态与第三方服务可用性
+🇨🇳 中国大陆域名与 IP 直连：国内域名与 IP 段走直连，不绕代理节点
+
+🌎 国际服务分流：国外服务按服务各自成组，分别选择出口策略
+
+🍎 Apple 服务与 APNs 推送分流：苹果服务与系统推送单独分流，推送不中断
+
+🌐 DNS 分流与防泄漏（follow-rule）：DNS 解析跟随分流规则走，国内域名用国内解析、国外域名用国外解析，不经本地运营商 DNS
+
+🚫 QUIC 拦截：非国内 UDP 443 默认 REJECT，防止 QUIC 流量绕过分流规则
+
+📊 网络检测面板（Zika Panel）：折叠面板实时检测当前出口状态与第三方服务可用性
 
 </details>
 
@@ -311,7 +325,7 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 **规则集说明**
 
-Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，由自有配置、上游原始数据与官方域名筛选整理。其中：国外服务 19 份（Meta、Google 为全量版，各含域名与 IP 两份）、国内直连 8 份、广告与隐私 4 份。内容只来自三类来源：自己配置里已有的名单、上游原始数据（MetaCubeX geosite / geoip）自己筛选、各服务官方域名。
+Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，由自有配置、上游原始数据与官方域名筛选整理。其中：国外服务 19 份（Meta、Google 为全量版，各含域名与 IP 两份）、国内直连 8 份、基础与兜底 4 份。内容只来自三类来源：自己配置里已有的名单、上游原始数据（MetaCubeX geosite / geoip）自己筛选、各服务官方域名。
 
 用法都一样：在配置里以 rule-providers 引用，再挂到对应策略组——国外服务挂代理出口、国内挂直连、广告类挂 REJECT。每份的用途：
 
@@ -322,43 +336,71 @@ Zika 自维护的分流规则集共 31 份，存放在 `Stash/Rules/`，由自�
 
 **国外服务（19 份）**
 
-- **Meta.list**：Meta 全家桶（Facebook、Instagram、WhatsApp 等）域名，与 MetaIP 配套用
-- **MetaIP.list**：Meta 的 IP 段，补上直接以 IP 访问 Meta 的情况
-- **Google.list**：Google 全系服务域名，与 GoogleIP 配套用
-- **GoogleIP.list**：Google 的 IP 段，配合 Google.list
-- **AI.list**：AI 服务合集，不想细分时用这一份即可
-- **OpenAI.list**：OpenAI / ChatGPT 专用，只想单独分流 ChatGPT 时用
-- **Claude.list**：Claude 专用
-- **YouTube.list**：YouTube 域名，挂流媒体出口
-- **Netflix.list**：Netflix 域名
-- **DisneyPlus.list**：Disney+ 域名
-- **TikTok.list**：TikTok 国际版域名
-- **Telegram.list**：Telegram 域名
-- **TelegramIP.list**：Telegram 的 IP 段，配合 Telegram.list
-- **Github.list**：GitHub 域名
-- **Apple.list**：苹果国外服务域名（App Store、iCloud 等）
-- **Microsoft.list**：微软国外服务域名
-- **Steam.list**：Steam 国际版域名
-- **PayPal.list**：PayPal 域名
-- **Crypto.list**：加密货币相关站点域名
+**Meta.list**：Meta 全家桶（Facebook、Instagram、WhatsApp 等）域名，与 MetaIP 配套用
+
+**MetaIP.list**：Meta 的 IP 段，补上直接以 IP 访问 Meta 的情况
+
+**Google.list**：Google 全系服务域名，与 GoogleIP 配套用
+
+**GoogleIP.list**：Google 的 IP 段，配合 Google.list
+
+**AI.list**：AI 服务合集，不想细分时用这一份即可
+
+**OpenAI.list**：OpenAI / ChatGPT 专用，只想单独分流 ChatGPT 时用
+
+**Claude.list**：Claude 专用
+
+**YouTube.list**：YouTube 域名，挂流媒体出口
+
+**Netflix.list**：Netflix 域名
+
+**DisneyPlus.list**：Disney+ 域名
+
+**TikTok.list**：TikTok 国际版域名
+
+**Telegram.list**：Telegram 域名
+
+**TelegramIP.list**：Telegram 的 IP 段，配合 Telegram.list
+
+**Github.list**：GitHub 域名
+
+**Apple.list**：苹果国外服务域名（App Store、iCloud 等）
+
+**Microsoft.list**：微软国外服务域名
+
+**Steam.list**：Steam 国际版域名
+
+**PayPal.list**：PayPal 域名
+
+**Crypto.list**：加密货币相关站点域名
 
 **国内直连（8 份）**
 
-- **ChinaDomain.list**：中国大陆域名合集，判断直连的主力
-- **ChinaIP.list**：中国大陆 IP 段，配合 ChinaDomain 一起判直连
-- **Douyin.list**：抖音相关域名，直连用
-- **AppleCN.list**：苹果国内服务域名，直连
-- **MicrosoftCN.list**：微软国内服务域名，直连
-- **SteamCN.list**：Steam 国内域名，直连
-- **LanDomain.list**：局域网与本地域名（路由器、家里设备等），直连
-- **LanIP.list**：局域网 IP 段，直连
+**ChinaDomain.list**：中国大陆域名合集，判断直连的主力
+
+**ChinaIP.list**：中国大陆 IP 段，配合 ChinaDomain 一起判直连
+
+**Douyin.list**：抖音相关域名，直连用
+
+**AppleCN.list**：苹果国内服务域名，直连
+
+**MicrosoftCN.list**：微软国内服务域名，直连
+
+**SteamCN.list**：Steam 国内域名，直连
+
+**LanDomain.list**：局域网与本地域名（路由器、家里设备等），直连
+
+**LanIP.list**：局域网 IP 段，直连
 
 **基础与兜底（4 份）**
 
-- **Global.list**：国外兜底合集，没被前面规则命中的国外流量走这一份
-- **HTTPDNS.list**：常见 HTTPDNS 域名，防止 App 用 HTTPDNS 绕过分流
-- **APNs.list**：苹果推送 APNs 专用域名，保障推送分流
-- **AntiADSupplement.list**：去广告补充域名，在覆写之外再加一层域名级拦截
+**Global.list**：国外兜底合集，没被前面规则命中的国外流量走这一份
+
+**HTTPDNS.list**：常见 HTTPDNS 域名，防止 App 用 HTTPDNS 绕过分流
+
+**APNs.list**：苹果推送 APNs 专用域名，保障推送分流
+
+**AntiADSupplement.list**：去广告补充域名，在覆写之外再加一层域名级拦截
 
 </details>
 
@@ -377,8 +419,9 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 
 本项目只显示实际检测到的数据，不伪造结果。
 
-- DNS 查询成功 ≠ DNS 无泄漏
-- WebRTC 服务可访问 ≠ WebRTC 无泄漏
+DNS 查询成功 ≠ DNS 无泄漏
+
+WebRTC 服务可访问 ≠ WebRTC 无泄漏
 
 因此 DNS 和 WebRTC 均保留「手动检测」方式。检测结果受当前网络、节点、DNS 与目标服务器影响，仅代表检测时的实际状态。
 
@@ -386,9 +429,12 @@ Zika 的 Stash 折叠面板 · 第三方服务可用性检测，适配 Stash 5.1
 
 **自维护原则**
 
-- 自己维护，自己测试：配置与规则先在自己的设备上实测通过，再更新到仓库
-- 不伪造检测结果，不隐藏未知问题：面板只显示实际检测到的数据，测不准的如实标注
-- 规则尽量针对实际请求编写：按真实请求与官方域名整理，不整段套用现成规则
-- 保持配置结构清晰：分组与命名保持清楚，方便长期维护
+自己维护，自己测试：配置与规则先在自己的设备上实测通过，再更新到仓库
+
+不伪造检测结果，不隐藏未知问题：面板只显示实际检测到的数据，测不准的如实标注
+
+规则尽量针对实际请求编写：按真实请求与官方域名整理，不整段套用现成规则
+
+保持配置结构清晰：分组与命名保持清楚，方便长期维护
 
 </div>
