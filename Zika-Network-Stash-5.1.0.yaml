@@ -301,7 +301,7 @@ proxy-providers:
       interval: 300
 proxy-groups:
   - name: 默认代理
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/globe-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/globe-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -315,12 +315,12 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: 手动选择
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/compass-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/compass-glyph-v2.png
     type: select
     use:
       - 订阅节点
   - name: 自动选择
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/speed-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/speed-glyph-v2.png
     type: url-test
     use:
       - 订阅节点
@@ -328,7 +328,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇭🇰 香港节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-hk-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-hk-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -337,7 +337,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇹🇼 台湾节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-tw-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-tw-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -346,7 +346,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇯🇵 日本节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-jp-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-jp-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -355,7 +355,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇰🇷 韩国节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-kr-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-kr-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -364,7 +364,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇸🇬 新加坡节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-sg-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-sg-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -373,7 +373,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇺🇸 美国节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-us-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-us-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -382,7 +382,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇨🇦 加拿大节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-ca-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-ca-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -391,7 +391,7 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: 🇬🇧 英国节点
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/flag-gb-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-gb-glyph.png?v=2
     type: url-test
     use:
       - 订阅节点
@@ -400,19 +400,19 @@ proxy-groups:
     interval: 300
     tolerance: 50
   - name: Meta
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/meta-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/meta-glyph.png?v=2
     type: select
     proxies:
       - 自动选择
       - 手动选择
   - name: Google
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/google-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/google-glyph.png?v=2
     type: select
     proxies:
       - 自动选择
       - 手动选择
   - name: AI
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -426,7 +426,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: YouTube
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/youtube-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/youtube-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
@@ -440,7 +440,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: Github
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph-v3.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/github-glyph-v3.png
     type: select
     proxies:
       - 手动选择
@@ -454,7 +454,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: Telegram
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/telegram-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/telegram-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
@@ -468,7 +468,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: TikTok
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/tiktok-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/tiktok-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -482,7 +482,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: Netflix
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/netflix-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/netflix-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
@@ -496,7 +496,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: Wallet
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/wallet-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/wallet-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -510,7 +510,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: Steam
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/steam-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/steam-glyph-v2.png
     type: select
     proxies:
       - 手动选择
@@ -524,7 +524,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: Apple
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/apple-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/apple-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
@@ -538,7 +538,7 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: Microsoft
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/microsoft-glyph.png?v=2
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/microsoft-glyph.png?v=2
     type: select
     proxies:
       - 手动选择
@@ -553,21 +553,21 @@ proxy-groups:
       - 🇨🇦 加拿大节点
       - 🇬🇧 英国节点
   - name: HTTPDNS
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/server-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/server-glyph-v2.png
     type: select
     proxies:
       - 默认代理
       - DIRECT
       - REJECT
   - name: AntiAD
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/shield-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/shield-glyph-v2.png
     type: select
     proxies:
       - REJECT
       - 默认代理
       - DIRECT
   - name: 漏网之鱼
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/final-glyph-v2.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/final-glyph-v2.png
     type: select
     proxies:
       - 默认代理
