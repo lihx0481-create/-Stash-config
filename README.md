@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/assets/image.GIF" width="720" alt="Zika Nexus">
+<img src="https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/assets/image.GIF" width="720" alt="Zika Nexus">
 
-![Zika Nexus · Stash 配置中心](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/assets/banner.svg)
+![Zika Nexus · Stash 配置中心](https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/assets/banner.svg)
 
-![](https://img.shields.io/github/stars/lihx0481-create/-Stash-config?color=A16207&style=flat-square) ![](https://img.shields.io/github/forks/lihx0481-create/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/last-commit/lihx0481-create/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/license/lihx0481-create/-Stash-config?color=1E293B&style=flat-square)
+![](https://img.shields.io/github/stars/iZikaLi/-Stash-config?color=A16207&style=flat-square) ![](https://img.shields.io/github/forks/iZikaLi/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/last-commit/iZikaLi/-Stash-config?color=1E293B&style=flat-square) ![](https://img.shields.io/github/license/iZikaLi/-Stash-config?color=1E293B&style=flat-square)
 
 Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网络检测面板集合。
 
@@ -24,8 +24,8 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 
 | 版本 | 适合谁 | 入口 |
 | --- | --- | --- |
-| 📡 Stash 5.1.0 | 填入自己的订阅链接，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
-| 🖥️ Stash 5.1.0 | 手动填写自己的节点，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
+| 📡 Stash 5.1.0 | 填入自己的订阅链接，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
+| 🖥️ Stash 5.1.0 | 手动填写自己的节点，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
 
 ---
 
@@ -38,37 +38,37 @@ Zika 自维护的去广告覆写，按分类折叠，点击分类展开，点「
 
 <br>
 
-**哔哩哔哩** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Bilibili-No-Ads-Zika-2026.stoverride)<br>
+**哔哩哔哩** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Bilibili-No-Ads-Zika-2026.stoverride)<br>
 Zika Bilibili 去广告：开屏广告、首页推荐广告、首页 Banner、直播间 Banner、商品悬浮窗等
 
-**🥝 爱奇艺** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/IQiyi-No-Ads.stoverride)<br>
+**🥝 爱奇艺** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/IQiyi-No-Ads.stoverride)<br>
 移除爱奇艺 App 可直接拦截的开屏相关、信息流、贴片、Banner、弹窗及广告请求
 
-**▶️ 优酷** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Youku-No-Ads.stoverride)<br>
+**▶️ 优酷** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Youku-No-Ads.stoverride)<br>
 移除优酷 App 开屏、信息流、贴片、Banner、弹窗及广告资源
 
-**🎬 腾讯视频** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/TencentVideo-No-Ads-Zika.stoverride)<br>
+**🎬 腾讯视频** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/TencentVideo-No-Ads-Zika.stoverride)<br>
 Zika 自维护的腾讯视频去广告规则
 
-**🍅 红果短剧** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/RedFruit-No-Ads-Zika-2026.stoverride)<br>
+**🍅 红果短剧** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/RedFruit-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的红果短剧广告过滤规则｜开屏、插播、全屏、信息流及广告回传｜2026
 
-**🎵 抖音** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douyin-No-Ads-Zika.stoverride)<br>
+**🎵 抖音** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douyin-No-Ads-Zika.stoverride)<br>
 Zika 自维护的抖音去广告规则
 
-**⚡ 快手** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Kuaishou-No-Ads-Zika.stoverride)<br>
+**⚡ 快手** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Kuaishou-No-Ads-Zika.stoverride)<br>
 Zika 自维护的快手去广告规则，只拦截明确的广告请求与素材，不影响正常视频与直播
 
-**🐯 虎牙直播** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Huya-No-Ads-Zika-2026.stoverride)<br>
+**🐯 虎牙直播** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Huya-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的虎牙直播去广告规则，拦截已确认的广告域、广告素材接口与广告监测上报，不处理拉流与业务接口
 
-**🐟 斗鱼** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douyu-No-Ads-Zika-2026.stoverride)<br>
+**🐟 斗鱼** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douyu-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的斗鱼去广告规则，针对优量汇 SDK 投放通道，不处理斗鱼业务接口
 
-**▶️ YouTube** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/YouTube-No-Ads-Zika-2026.stoverride)<br>
+**▶️ YouTube** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/YouTube-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 YouTube 去广告覆写：清除播放器、信息流、搜索与 Shorts 中的广告，拦截广告统计回传与 initplayback 广告请求；不隐藏任何按钮，字幕自动译简中，不做域名级拦截
 
-**🎮 Twitch** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Twitch-No-Ads-Zika-2026.stoverride)<br>
+**🎮 Twitch** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Twitch-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广告边缘域；直播流内缝合广告网络层不可拦截
 
 </details>
@@ -78,13 +78,13 @@ Zika 自维护的 Twitch 去广告规则（域名版），只处理显示类广�
 
 <br>
 
-**🎵 网易云音乐** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NeteaseCloudMusic-No-Ads-Zika.stoverride)<br>
+**🎵 网易云音乐** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NeteaseCloudMusic-No-Ads-Zika.stoverride)<br>
 Zika 自维护的网易云音乐广告拦截规则
 
-**🥤 汽水音乐** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Qishui-No-Ads-Zika-2026.stoverride)<br>
+**🥤 汽水音乐** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Qishui-No-Ads-Zika-2026.stoverride)<br>
 Zika 汽水音乐去广告：视频广告、通用广告、广告弹窗、我的页面推广、热门搜索等
 
-**🎧 Spotify** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Spotify-No-Ads-Zika-2026.stoverride)<br>
+**🎧 Spotify** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Spotify-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤信息流广告段、拦截广告投放与追踪接口；音质「超高」不支持
 
 </details>
@@ -94,43 +94,43 @@ Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤�
 
 <br>
 
-**📕 小红书** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/XiaoHongShu-No-Ads-Zika-2026.stoverride)<br>
+**📕 小红书** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/XiaoHongShu-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的小红书去广告规则｜开屏优先
 
-**🟥 微博** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Weibo-No-Ads-Zika-2026.stoverride)<br>
+**🟥 微博** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Weibo-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的微博 2026 去广告规则｜开屏优先
 
-**🟦 知乎** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Zhihu-No-Ads-Zika-2026.stoverride)<br>
+**🟦 知乎** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Zhihu-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的知乎去广告规则｜开屏优先
 
-**📰 今日头条** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Toutiao-No-Ads-Zika.stoverride)<br>
+**📰 今日头条** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Toutiao-No-Ads-Zika.stoverride)<br>
 Zika 自维护的今日头条广告拦截规则
 
-**📰 网易新闻** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NeteaseNews-No-Ads-Zika.stoverride)<br>
+**📰 网易新闻** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NeteaseNews-No-Ads-Zika.stoverride)<br>
 Zika 自维护的网易新闻去广告规则，只拦截已识别的广告投放请求，不影响新闻与视频内容
 
-**🏮 百度贴吧** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Tieba-No-Ads-Zika.stoverride)<br>
+**🏮 百度贴吧** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Tieba-No-Ads-Zika.stoverride)<br>
 Zika 自维护的百度贴吧 2026 去广告规则，优先处理开屏、Feed 广告及明确广告请求
 
-**🎬 豆瓣** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douban-No-Ads-Zika.stoverride)<br>
+**🎬 豆瓣** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Douban-No-Ads-Zika.stoverride)<br>
 Zika 自维护的豆瓣去广告规则，只拦截已确认的广告请求，不影响内容、评论、电影与小组功能
 
-**💬 微信** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/WeChat-Zika-2026.stoverride)<br>
+**💬 微信** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/WeChat-Zika-2026.stoverride)<br>
 Zika 自维护｜微信朋友圈与小程序广告过滤｜2026
 
-**🆒 酷安** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Coolapk-No-Ads-Zika-2026.stoverride)<br>
+**🆒 酷安** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Coolapk-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的酷安去广告规则，只处理联盟 SDK 的广告接口，酷安自有 API 不做处理以免影响功能
 
-**🗡️ NGA** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NGA-No-Ads-Zika-2026.stoverride)<br>
+**🗡️ NGA** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/NGA-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 NGA 去广告规则，只处理已有实证的联盟广告接口，论坛内容域不做处理
 
-**💜 Soul** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Soul-No-Ads-Zika-2026.stoverride)<br>
+**💜 Soul** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Soul-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Soul 去广告规则，只拦截已确认的自有广告域名与接口，不影响广场、聊天等功能
 
-**𝕏 X** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/X-No-Ads-Zika-2026.stoverride)<br>
+**𝕏 X** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/X-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 X 去广告规则，仅适用于浏览器 / PWA 打开的 x.com；原生 App 存在证书锁定，对其无效
 
-**👽 Reddit** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Reddit-No-Ads-Zika-2026.stoverride)<br>
+**👽 Reddit** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Reddit-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推广帖，并拦截第一方追踪上报
 
 </details>
@@ -140,16 +140,16 @@ Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推�
 
 <br>
 
-**🍔 美团** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Meituan-No-Opening-Ads.stoverride)<br>
+**🍔 美团** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Meituan-No-Opening-Ads.stoverride)<br>
 移除美团 App 开屏、信息流、Banner、弹窗及广告资源
 
-**🛒 京东** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/JD-No-Opening-Ads.stoverride)<br>
+**🛒 京东** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/JD-No-Opening-Ads.stoverride)<br>
 移除京东 App 已确认的广告、开屏及营销请求，尽量避免影响正常功能
 
-**🛍️ 淘宝** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Taobao-No-Ads.stoverride)<br>
+**🛍️ 淘宝** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Taobao-No-Ads.stoverride)<br>
 移除淘宝 App 开屏、信息流、弹窗及广告请求
 
-**🛍️ 拼多多** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Pinduoduo-No-Ads.stoverride)<br>
+**🛍️ 拼多多** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Pinduoduo-No-Ads.stoverride)<br>
 移除拼多多 App 可直接拦截的广告请求
 
 </details>
@@ -159,10 +159,10 @@ Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推�
 
 <br>
 
-**☁️ 百度网盘** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/BaiduNetDisk-No-Ads-Zika.stoverride)<br>
+**☁️ 百度网盘** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/BaiduNetDisk-No-Ads-Zika.stoverride)<br>
 Zika 自维护的百度网盘去广告规则｜2026
 
-**📍 高德地图** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Amap-No-Ads-Zika-2026.stoverride)<br>
+**📍 高德地图** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Amap-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的高德地图推广内容过滤规则｜2026
 
 </details>
@@ -179,25 +179,25 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 <br>
 
 **Meta** · 557 条<br>
-[Meta.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Meta.list) · [MetaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/MetaIP.list)（81 条）
+[Meta.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Meta.list) · [MetaIP.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/MetaIP.list)（81 条）
 
 **Google** · 1,086 条<br>
-[Google.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Google.list) · [GoogleIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/GoogleIP.list)（68 条）
+[Google.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Google.list) · [GoogleIP.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/GoogleIP.list)（68 条）
 
 **AI** · 223 条<br>
-[AI.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AI.list) · [OpenAI.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/OpenAI.list)（28 条） · [Claude.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Claude.list)（21 条）
+[AI.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/AI.list) · [OpenAI.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/OpenAI.list)（28 条） · [Claude.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Claude.list)（21 条）
 
 **流媒体**<br>
-[YouTube.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/YouTube.list)（178 条） · [Netflix.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Netflix.list)（23 条） · [DisneyPlus.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/DisneyPlus.list)（224 条） · [TikTok.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/TikTok.list)（40 条）
+[YouTube.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/YouTube.list)（178 条） · [Netflix.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Netflix.list)（23 条） · [DisneyPlus.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/DisneyPlus.list)（224 条） · [TikTok.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/TikTok.list)（40 条）
 
 **社交与工具**<br>
-[Telegram.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Telegram.list)（21 条） · [TelegramIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/TelegramIP.list)（12 条） · [Github.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Github.list)（66 条）
+[Telegram.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Telegram.list)（21 条） · [TelegramIP.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/TelegramIP.list)（12 条） · [Github.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Github.list)（66 条）
 
 **系统与平台**<br>
-[Apple.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Apple.list)（1,672 条） · [Microsoft.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Microsoft.list)（758 条） · [Steam.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Steam.list)（61 条）
+[Apple.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Apple.list)（1,672 条） · [Microsoft.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Microsoft.list)（758 条） · [Steam.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Steam.list)（61 条）
 
 **支付与加密**<br>
-[PayPal.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/PayPal.list)（245 条） · [Crypto.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Crypto.list)（247 条）
+[PayPal.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/PayPal.list)（245 条） · [Crypto.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Crypto.list)（247 条）
 
 </details>
 
@@ -207,13 +207,13 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 <br>
 
 **国内域名与 IP**<br>
-[ChinaDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaDomain.list)（128 条，精简版） · [ChinaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaIP.list)（5,402 条） · [Douyin.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Douyin.list)（81 条）
+[ChinaDomain.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/ChinaDomain.list)（128 条，精简版） · [ChinaIP.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/ChinaIP.list)（5,402 条） · [Douyin.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Douyin.list)（81 条）
 
 **国内分区**<br>
-[AppleCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AppleCN.list)（302 条） · [MicrosoftCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/MicrosoftCN.list)（189 条） · [SteamCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/SteamCN.list)（19 条）
+[AppleCN.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/AppleCN.list)（302 条） · [MicrosoftCN.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/MicrosoftCN.list)（189 条） · [SteamCN.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/SteamCN.list)（19 条）
 
 **局域网**<br>
-[LanDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanDomain.list)（132 条） · [LanIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanIP.list)（28 条）
+[LanDomain.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/LanDomain.list)（132 条） · [LanIP.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/LanIP.list)（28 条）
 
 </details>
 
@@ -222,7 +222,7 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 <br>
 
-[Global.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Global.list)（27,249 条，国外兜底） · [HTTPDNS.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/HTTPDNS.list)（14 条） · [APNs.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/APNs.list)（3 条） · [AntiADSupplement.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AntiADSupplement.list)（13 条，去广告自维护补充）
+[Global.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/Global.list)（27,249 条，国外兜底） · [HTTPDNS.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/HTTPDNS.list)（14 条） · [APNs.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/APNs.list)（3 条） · [AntiADSupplement.list](https://github.com/iZikaLi/-Stash-config/blob/main/Stash/Rules/AntiADSupplement.list)（13 条，去广告自维护补充）
 
 </details>
 
@@ -230,7 +230,7 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 ## 📊 面板
 
-📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
+📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Zika-Panel.yaml)
 
 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
 
@@ -248,7 +248,7 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 自维护的软件图标合集，共 176 个（48 个方形应用图标 + 128 个透明底图标），持续完善中。
 
-📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json)
+📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/icons.json)
 
 安装方式：打开 Stash → 图标集 → 添加图标集，粘贴上面的地址即可。
 
