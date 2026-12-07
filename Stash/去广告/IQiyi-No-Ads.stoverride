@@ -1,7 +1,7 @@
 name: '爱奇艺综合去广告 · Zika'
 desc: '移除爱奇艺 App 可直接拦截的开屏相关、信息流、贴片、Banner、弹窗及广告请求'
 author: 'zika'
-icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/iqiyi.png'
+icon: 'https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/iqiyi.png'
 category: '去广告'
 
 http:
