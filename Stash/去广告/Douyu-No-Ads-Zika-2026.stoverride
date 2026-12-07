@@ -1,6 +1,7 @@
 name: '斗鱼综合去广告 · Zika'
 desc: 'Zika 自维护的斗鱼去广告规则。斗鱼广告主要由优量汇 SDK 通道投放（斗鱼官方第三方共享清单），本覆写针对优量汇投放接口与素材，不处理斗鱼业务接口'
 author: 'zika'
+icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/douyu.png'
 category: '去广告'
 
 http:
