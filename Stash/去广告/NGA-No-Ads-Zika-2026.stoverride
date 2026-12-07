@@ -1,6 +1,7 @@
 name: 'NGA 综合去广告 · Zika'
 desc: 'Zika 自维护的 NGA 去广告规则。NGA 广告由聚合 SDK 经穿山甲、优量汇、百度联盟等通道轮换投放（NGA 官方信息收集说明），本覆写只处理已有实证的联盟广告接口，论坛内容域不做处理'
 author: 'zika'
+icon: 'https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/nga.png'
 category: '去广告'
 
 http:
