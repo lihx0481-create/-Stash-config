@@ -12,7 +12,7 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 
 <div align="center">
 
-[🚀 配置](#-配置) · [🧭 分流规则集](#-分流规则集) · [🚫 去广告](#-去广告) · [📊 面板](#-面板) · [🎨 图标合集](#-图标合集) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
+[🚀 配置](#-配置) · [🚫 去广告](#-去广告) · [🧭 分流规则集](#-分流规则集) · [📊 面板](#-面板) · [🎨 图标合集](#-图标合集) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
 
 </div>
 
@@ -24,65 +24,6 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 | --- | --- | --- |
 | 📡 Stash 5.1.0 | 填入自己的订阅链接，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
 | 🖥️ Stash 5.1.0 | 手动填写自己的节点，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
-
----
-
-## 🧭 分流规则集
-
-引用时以 rule-providers 指向本仓库地址即可。每份适合什么、怎么用，见底部 [📖 说明](#-说明) 里的「规则集说明」。
-
-<details>
-<summary><strong>🌍 国外服务（19 个）</strong></summary>
-
-<br>
-
-**Meta** · 557 条<br>
-[Meta.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Meta.list) · [MetaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/MetaIP.list)（81 条）
-
-**Google** · 1,086 条<br>
-[Google.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Google.list) · [GoogleIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/GoogleIP.list)（68 条）
-
-**AI** · 223 条<br>
-[AI.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AI.list) · [OpenAI.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/OpenAI.list)（28 条） · [Claude.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Claude.list)（21 条）
-
-**流媒体**<br>
-[YouTube.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/YouTube.list)（178 条） · [Netflix.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Netflix.list)（23 条） · [DisneyPlus.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/DisneyPlus.list)（224 条） · [TikTok.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/TikTok.list)（40 条）
-
-**社交与工具**<br>
-[Telegram.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Telegram.list)（21 条） · [TelegramIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/TelegramIP.list)（12 条） · [Github.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Github.list)（66 条）
-
-**系统与平台**<br>
-[Apple.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Apple.list)（1,672 条） · [Microsoft.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Microsoft.list)（758 条） · [Steam.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Steam.list)（61 条）
-
-**支付与加密**<br>
-[PayPal.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/PayPal.list)（245 条） · [Crypto.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Crypto.list)（247 条）
-
-</details>
-
-<details>
-<summary><strong>🇨🇳 国内直连（8 个）</strong></summary>
-
-<br>
-
-**国内域名与 IP**<br>
-[ChinaDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaDomain.list)（128 条，精简版） · [ChinaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaIP.list)（5,402 条） · [Douyin.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Douyin.list)（81 条）
-
-**国内分区**<br>
-[AppleCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AppleCN.list)（302 条） · [MicrosoftCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/MicrosoftCN.list)（189 条） · [SteamCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/SteamCN.list)（19 条）
-
-**局域网**<br>
-[LanDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanDomain.list)（132 条） · [LanIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanIP.list)（28 条）
-
-</details>
-
-<details>
-<summary><strong>🧰 基础与兜底（4 个）</strong></summary>
-
-<br>
-
-[Global.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Global.list)（27,249 条，国外兜底） · [HTTPDNS.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/HTTPDNS.list)（14 条） · [APNs.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/APNs.list)（3 条） · [AntiADSupplement.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AntiADSupplement.list)（13 条，去广告自维护补充）
-
-</details>
 
 ---
 
@@ -226,6 +167,65 @@ Zika 自维护的百度网盘去广告规则｜2026
 **📍 高德地图** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Amap-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的高德地图推广内容过滤规则｜2026
 
+
+</details>
+
+---
+
+## 🧭 分流规则集
+
+引用时以 rule-providers 指向本仓库地址即可。每份适合什么、怎么用，见底部 [📖 说明](#-说明) 里的「规则集说明」。
+
+<details>
+<summary><strong>🌍 国外服务（19 个）</strong></summary>
+
+<br>
+
+**Meta** · 557 条<br>
+[Meta.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Meta.list) · [MetaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/MetaIP.list)（81 条）
+
+**Google** · 1,086 条<br>
+[Google.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Google.list) · [GoogleIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/GoogleIP.list)（68 条）
+
+**AI** · 223 条<br>
+[AI.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AI.list) · [OpenAI.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/OpenAI.list)（28 条） · [Claude.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Claude.list)（21 条）
+
+**流媒体**<br>
+[YouTube.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/YouTube.list)（178 条） · [Netflix.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Netflix.list)（23 条） · [DisneyPlus.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/DisneyPlus.list)（224 条） · [TikTok.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/TikTok.list)（40 条）
+
+**社交与工具**<br>
+[Telegram.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Telegram.list)（21 条） · [TelegramIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/TelegramIP.list)（12 条） · [Github.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Github.list)（66 条）
+
+**系统与平台**<br>
+[Apple.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Apple.list)（1,672 条） · [Microsoft.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Microsoft.list)（758 条） · [Steam.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Steam.list)（61 条）
+
+**支付与加密**<br>
+[PayPal.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/PayPal.list)（245 条） · [Crypto.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Crypto.list)（247 条）
+
+</details>
+
+<details>
+<summary><strong>🇨🇳 国内直连（8 个）</strong></summary>
+
+<br>
+
+**国内域名与 IP**<br>
+[ChinaDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaDomain.list)（128 条，精简版） · [ChinaIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/ChinaIP.list)（5,402 条） · [Douyin.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Douyin.list)（81 条）
+
+**国内分区**<br>
+[AppleCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AppleCN.list)（302 条） · [MicrosoftCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/MicrosoftCN.list)（189 条） · [SteamCN.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/SteamCN.list)（19 条）
+
+**局域网**<br>
+[LanDomain.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanDomain.list)（132 条） · [LanIP.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/LanIP.list)（28 条）
+
+</details>
+
+<details>
+<summary><strong>🧰 基础与兜底（4 个）</strong></summary>
+
+<br>
+
+[Global.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/Global.list)（27,249 条，国外兜底） · [HTTPDNS.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/HTTPDNS.list)（14 条） · [APNs.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/APNs.list)（3 条） · [AntiADSupplement.list](https://github.com/lihx0481-create/-Stash-config/blob/main/Stash/Rules/AntiADSupplement.list)（13 条，去广告自维护补充）
 
 </details>
 
