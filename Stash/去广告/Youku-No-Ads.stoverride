@@ -1,7 +1,6 @@
 name: '优酷综合去广告'
 desc: '移除优酷 App 开屏、信息流、贴片、Banner、弹窗及广告资源'
 author: 'zika'
-icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Youku.png'
 category: '去广告'
 
 http:
