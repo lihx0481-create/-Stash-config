@@ -336,7 +336,7 @@ proxy-groups:
       - 手动选择
       - 自动选择
   - name: Github
-    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph-v2.png
+    icon: https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/github-glyph-v3.png
     type: select
     proxies:
       - 手动选择
