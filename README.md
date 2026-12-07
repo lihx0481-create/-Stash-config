@@ -12,7 +12,7 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 
 <div align="center">
 
-[🚀 配置](#-配置) · [📊 面板](#-面板) · [🎨 图标合集](#-图标合集) · [🧭 分流规则集](#-分流规则集) · [🚫 去广告](#-去广告) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
+[🚀 配置](#-配置) · [🧭 分流规则集](#-分流规则集) · [🚫 去广告](#-去广告) · [📊 面板](#-面板) · [🎨 图标合集](#-图标合集) · [📌 更新记录](#-更新记录) · [📖 说明](#-说明)
 
 </div>
 
@@ -24,28 +24,6 @@ Zika 自维护的 Stash 配置模板、分流规则集、去广告覆写与网�
 | --- | --- | --- |
 | 📡 Stash 5.1.0 | 填入自己的订阅链接，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0.yaml) |
 | 🖥️ Stash 5.1.0 | 手动填写自己的节点，一键导入即可 | 👉 [**一键导入**](https://link.stash.ws/install-config/raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Zika-Network-Stash-5.1.0-Manual.yaml) |
-
----
-
-## 📊 面板
-
-- 📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
-- 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
-
-**配套检测链接**
-
-- 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
-- 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
-- 🩺 **节点健康**：[IPPure](https://ippure.com)
-
----
-
-## 🎨 图标合集
-
-自维护的软件图标合集，共 176 个（48 个方形应用图标 + 128 个透明底图标），持续完善中。
-
-- 📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json)
-- 安装方式：打开 Stash → 图标集 → 添加图标集，粘贴上面的地址即可。
 
 ---
 
@@ -250,6 +228,28 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 
 </details>
+
+---
+
+## 📊 面板
+
+- 📥 **面板地址**：[Zika-Panel.yaml](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Zika-Panel.yaml)
+- 安装方式：打开 Stash → 第三方服务（折叠面板）→ 通过 URL 安装，粘贴上面的地址即可。
+
+**配套检测链接**
+
+- 🧠 **DNS 泄漏**：[DNS Leak Test](https://dnsleaktest.com/)
+- 🛡️ **WebRTC 泄漏**：[BrowserLeaks WebRTC Test](https://browserleaks.com/webrtc)
+- 🩺 **节点健康**：[IPPure](https://ippure.com)
+
+---
+
+## 🎨 图标合集
+
+自维护的软件图标合集，共 176 个（48 个方形应用图标 + 128 个透明底图标），持续完善中。
+
+- 📥 **图标集地址**：[icons.json](https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json)
+- 安装方式：打开 Stash → 图标集 → 添加图标集，粘贴上面的地址即可。
 
 ---
 
