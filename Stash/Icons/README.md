@@ -53,4 +53,6 @@ Zika 自维护的软件图标合集，图标取自各 App 在 App Store 的官�
 | Steam | `steam.png` |
 | Google | `google.png` |
 
+在 Stash 中添加整个图标集：打开 Stash → 图标集 → 添加图标集，粘贴图标集地址 `https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/icons.json`。
+
 引用方式：`https://raw.githubusercontent.com/lihx0481-create/-Stash-config/main/Stash/Icons/<文件名>`
