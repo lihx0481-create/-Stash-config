@@ -1,0 +1,22 @@
+name: 'Instagram 去广告 · Zika'
+desc: 'Zika 自维护的 Instagram 去广告覆写：信息流、Reels、快拍的广告与正常内容混在同一接口响应里下发，广告条目带明确标记字段；脚本（托管于本仓库）递归过滤带标记的条目，其余内容原样保留。响应不是 JSON 时直接放行。不做域名级拦截。'
+author: 'zika'
+icon: 'https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/instagram.png'
+category: '去广告'
+
+http:
+  mitm:
+    - i.instagram.com
+    - graph.instagram.com
+
+  script:
+    - match: ^https:\/\/(i|graph)\.instagram\.com\/.*$
+      name: Instagram去广告
+      type: response
+      require-body: true
+      timeout: 20
+
+script-providers:
+  Instagram去广告:
+    url: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Scripts/instagram-remove-ads.js
+    interval: 86400
