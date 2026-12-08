@@ -92,7 +92,7 @@ Zika 自维护。部分解锁 Premium + 去广告：改写账户属性、过滤�
 </details>
 
 <details>
-<summary><strong>💬 社交资讯（13 个）</strong></summary>
+<summary><strong>💬 社交资讯（14 个）</strong></summary>
 
 <br>
 
@@ -134,6 +134,9 @@ Zika 自维护的 X 去广告规则，仅适用于浏览器 / PWA 打开的 x.co
 
 **👽 Reddit** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Reddit-No-Ads-Zika-2026.stoverride)<br>
 Zika 自维护的 Reddit 去广告规则，过滤经典 Listing 响应中的推广帖，并拦截第一方追踪上报
+
+**📷 Instagram** · [**一键导入**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Instagram-No-Ads-Zika-2026.stoverride)<br>
+Zika 自维护的 Instagram 去广告覆写，过滤信息流、Reels 与快拍响应中带广告标记的条目；响应非 JSON 时直接放行，不做域名级拦截
 
 </details>
 
@@ -268,7 +271,7 @@ Zika 自维护的高德地图推广内容过滤规则｜2026
 
 提供 icons.json，支持在 Stash 中一键导入整个图标集
 
-33 个去广告覆写与两份配置模板的策略组已全部换用自有图标
+34 个去广告覆写与两份配置模板的策略组已全部换用自有图标
 
 ### 2026-12-05 · 去广告覆写修复与扩充
 

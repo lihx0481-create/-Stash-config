@@ -92,7 +92,7 @@ Maintained by Zika. Partial Premium unlock + ad blocking: rewrites account attri
 </details>
 
 <details>
-<summary><strong>💬 Social & News (13)</strong></summary>
+<summary><strong>💬 Social & News (14)</strong></summary>
 
 <br>
 
@@ -134,6 +134,9 @@ X ad-blocking rules maintained by Zika; only works for x.com opened in a browser
 
 **👽 Reddit** · [**One-tap import**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Reddit-No-Ads-Zika-2026.stoverride)<br>
 Reddit ad-blocking rules maintained by Zika; filters promoted posts from classic Listing responses and blocks first-party tracking beacons
+
+**📷 Instagram** · [**One-tap import**](https://link.stash.ws/install-override/raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/%E5%8E%BB%E5%B9%BF%E5%91%8A/Instagram-No-Ads-Zika-2026.stoverride)<br>
+Instagram ad-blocking override maintained by Zika; filters ad-marked items from feed, Reels and Stories responses, passes non-JSON responses through untouched, and does no domain-level blocking
 
 </details>
 
@@ -268,7 +271,7 @@ New self-maintained icon collection (Stash/Icons/), 176 icons in total
 
 icons.json provided, so the whole set imports into Stash in one tap
 
-All 33 ad-blocking overrides and both config templates' policy groups now use the custom icons
+All 34 ad-blocking overrides and both config templates' policy groups now use the custom icons
 
 ### 2026-12-05 · Override fixes and expansion
 
