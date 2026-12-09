@@ -325,7 +325,7 @@ proxy-groups:
   # ==========================================================
 
   - name: AI
-    icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/OpenAI.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/chatgpt-glyph-v2.png
     type: select
     proxies:
       - 自动选择
@@ -402,7 +402,7 @@ proxy-groups:
 
 
   - name: KR 韩国
-    icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/South_Korea.png
+    icon: https://raw.githubusercontent.com/iZikaLi/-Stash-config/main/Stash/Icons/flag-kr-glyph.png?v=2
     type: url-test
     filter: "韩|韩国|南韩|🇰🇷|KR|Korea|KOR"
     include-all: true
